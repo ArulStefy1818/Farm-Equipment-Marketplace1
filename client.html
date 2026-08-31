@@ -1,0 +1,1183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Stackly Farm Equipment Marketplace Client Dashboard"
+    >
+
+    <title>
+        Stackly | Client Dashboard
+    </title>
+
+
+    <!-- =========================================================
+         GOOGLE FONTS
+    ========================================================== -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <!-- =========================================================
+         FONT AWESOME
+    ========================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    >
+
+
+    <!-- =========================================================
+         CLIENT CSS
+    ========================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="client.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================================================
+         MOBILE SIDEBAR OVERLAY
+    ========================================================== -->
+
+    <div
+        class="sidebar-overlay"
+        id="sidebarOverlay"
+    ></div>
+
+
+
+    <!-- =========================================================
+         CLIENT LAYOUT
+    ========================================================== -->
+
+    <div class="client-layout">
+
+
+        <!-- =====================================================
+             SIDEBAR
+        ====================================================== -->
+
+        <aside
+            class="client-sidebar"
+            id="clientSidebar"
+        >
+
+
+            <!-- =================================================
+                 LOGO
+            ================================================== -->
+
+            <div class="sidebar-logo">
+
+                <a
+                    href="client.html"
+                    class="client-logo"
+                >
+
+                    <img
+                        src="Stackly-logo-Blue.webp"
+                        alt="Stackly Farm Equipment Marketplace Logo"
+                    >
+
+                </a>
+
+
+                <!-- MOBILE CLOSE -->
+
+                <button
+                    type="button"
+                    class="sidebar-close"
+                    id="sidebarClose"
+                    aria-label="Close menu"
+                >
+
+                    <i class="fa-solid fa-xmark"></i>
+
+                </button>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 CLIENT PROFILE
+            ================================================== -->
+
+            <div class="client-profile">
+
+                <div class="client-avatar">
+
+                    <i class="fa-solid fa-user"></i>
+
+                </div>
+
+                <div>
+
+                    <strong>
+                        Client Account
+                    </strong>
+
+                    <span>
+                        Farm Equipment Buyer
+                    </span>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 SIDEBAR NAVIGATION
+            ================================================== -->
+
+            <nav class="sidebar-nav">
+
+
+                <!-- MAIN MENU -->
+
+                <p class="nav-title">
+                    MAIN MENU
+                </p>
+
+
+                <!-- DASHBOARD -->
+
+                <a
+                    href="client.html"
+                    class="sidebar-link active"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-chart-pie"></i>
+
+                    </span>
+
+                    <span>
+                        Dashboard
+                    </span>
+
+                </a>
+
+
+                <!-- EQUIPMENT -->
+
+                <a
+                    href="client-equipment.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-tractor"></i>
+
+                    </span>
+
+                    <span>
+                        Browse Equipment
+                    </span>
+
+                </a>
+
+
+                <!-- MY ORDERS -->
+
+                <a
+                    href="client-orders.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-cart-shopping"></i>
+
+                    </span>
+
+                    <span>
+                        My Orders
+                    </span>
+
+                    <span class="nav-badge">
+                        3
+                    </span>
+
+                </a>
+
+
+                <!-- WISHLIST -->
+
+                <a
+                    href="client-wishlist.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-regular fa-heart"></i>
+
+                    </span>
+
+                    <span>
+                        Wishlist
+                    </span>
+
+                </a>
+
+
+
+                <!-- MANAGEMENT -->
+
+                <p class="nav-title second-title">
+                    MANAGEMENT
+                </p>
+
+
+                <!-- REQUESTS -->
+
+                <a
+                    href="client-requests.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-clipboard-list"></i>
+
+                    </span>
+
+                    <span>
+                        My Requests
+                    </span>
+
+                </a>
+
+
+                <!-- NOTIFICATIONS -->
+
+                <a
+                    href="client-notifications.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-regular fa-bell"></i>
+
+                    </span>
+
+                    <span>
+                        Notifications
+                    </span>
+
+                    <span class="nav-badge">
+                        4
+                    </span>
+
+                </a>
+
+
+                <!-- ACCOUNT -->
+
+                <a
+                    href="client-account.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-user-gear"></i>
+
+                    </span>
+
+                    <span>
+                        My Account
+                    </span>
+
+                </a>
+
+            </nav>
+
+
+
+            <!-- =================================================
+                 SIDEBAR BOTTOM
+            ================================================== -->
+
+            <div class="sidebar-bottom">
+
+
+                <!-- HELP -->
+
+                <a
+                    href="client-support.html"
+                    class="sidebar-help"
+                >
+
+                    <i class="fa-solid fa-headset"></i>
+
+                    <span>
+                        Help & Support
+                    </span>
+
+                </a>
+
+
+                <!-- EXIT / LOGOUT -->
+
+                <button
+                    type="button"
+                    class="sidebar-exit"
+                    id="logoutButton"
+                >
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    <span>
+                        Exit
+                    </span>
+
+                </button>
+
+            </div>
+
+        </aside>
+
+
+
+        <!-- =====================================================
+             MAIN CONTENT
+        ====================================================== -->
+
+        <main class="client-main">
+
+
+            <!-- =================================================
+                 TOPBAR
+            ================================================== -->
+
+            <header class="client-topbar">
+
+
+                <!-- MOBILE HAMBURGER -->
+
+                <button
+                    type="button"
+                    class="hamburger"
+                    id="hamburger"
+                    aria-label="Open menu"
+                >
+
+                    <i class="fa-solid fa-bars"></i>
+
+                </button>
+
+
+
+                <!-- PAGE TITLE -->
+
+                <div class="topbar-title">
+
+                    <span>
+                        FARM EQUIPMENT MARKETPLACE
+                    </span>
+
+                    <h1>
+                        Client Dashboard
+                    </h1>
+
+                </div>
+
+
+
+                <!-- =================================================
+                     TOP RIGHT
+                ================================================== -->
+
+                <div class="topbar-right">
+
+
+                    <!-- NOTIFICATION -->
+
+                    <a
+                        href="404-client.html"
+                        class="topbar-icon"
+                        title="Notifications"
+                    >
+
+                        <i class="fa-regular fa-bell"></i>
+
+                        <span class="notification-dot"></span>
+
+                    </a>
+
+
+
+                    <!-- EMAIL -->
+
+                    <div class="user-email">
+
+                        <div class="email-avatar">
+
+                            <i class="fa-regular fa-user"></i>
+
+                        </div>
+
+                        <div class="email-info">
+
+                            <span>
+                                Logged in as
+                            </span>
+
+                            <strong id="clientEmail">
+                                client@example.com
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+
+
+            <!-- =================================================
+                 DASHBOARD CONTENT
+            ================================================== -->
+
+            <section class="client-dashboard-page">
+
+
+                <!-- =================================================
+                     WELCOME HERO
+                ================================================== -->
+
+                <div class="client-welcome-card">
+
+                    <div class="client-welcome-content">
+
+                        <span class="client-label">
+
+                            <i class="fa-solid fa-seedling"></i>
+
+                            FARM EQUIPMENT MARKETPLACE
+
+                        </span>
+
+                        <h2>
+
+                            Welcome back,
+                            <strong>Farmer!</strong>
+
+                        </h2>
+
+                        <p>
+
+                            Discover reliable agricultural equipment,
+                            manage your orders and track your marketplace
+                            activity from one place.
+
+                        </p>
+
+                        <a
+                            href="404-client.html"
+                            class="browse-equipment-btn"
+                        >
+
+                            <i class="fa-solid fa-tractor"></i>
+
+                            Browse Equipment
+
+                        </a>
+
+                    </div>
+
+
+                    <div class="client-welcome-icon">
+
+                        <i class="fa-solid fa-tractor"></i>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- =================================================
+                     OVERVIEW CARDS
+                ================================================== -->
+
+                <div class="client-overview-grid">
+
+
+                    <!-- ORDERS -->
+
+                    <div class="client-overview-card">
+
+                        <div class="overview-icon overview-green">
+
+                            <i class="fa-solid fa-cart-shopping"></i>
+
+                        </div>
+
+                        <div>
+
+                            <span>
+                                MY ORDERS
+                            </span>
+
+                            <strong>
+                                08
+                            </strong>
+
+                            <small>
+                                Total orders
+                            </small>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- ACTIVE ORDERS -->
+
+                    <div class="client-overview-card">
+
+                        <div class="overview-icon overview-blue">
+
+                            <i class="fa-solid fa-truck"></i>
+
+                        </div>
+
+                        <div>
+
+                            <span>
+                                ACTIVE ORDERS
+                            </span>
+
+                            <strong>
+                                03
+                            </strong>
+
+                            <small>
+                                Currently processing
+                            </small>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- WISHLIST -->
+
+                    <div class="client-overview-card">
+
+                        <div class="overview-icon overview-yellow">
+
+                            <i class="fa-regular fa-heart"></i>
+
+                        </div>
+
+                        <div>
+
+                            <span>
+                                WISHLIST
+                            </span>
+
+                            <strong>
+                                12
+                            </strong>
+
+                            <small>
+                                Saved equipment
+                            </small>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- REQUESTS -->
+
+                    <div class="client-overview-card">
+
+                        <div class="overview-icon overview-red">
+
+                            <i class="fa-solid fa-clipboard-list"></i>
+
+                        </div>
+
+                        <div>
+
+                            <span>
+                                REQUESTS
+                            </span>
+
+                            <strong>
+                                04
+                            </strong>
+
+                            <small>
+                                Equipment requests
+                            </small>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- =================================================
+                     DASHBOARD GRID
+                ================================================== -->
+
+                <div class="client-dashboard-grid">
+
+
+                    <!-- =================================================
+                         RECENT ORDERS
+                    ================================================== -->
+
+                    <div class="client-card recent-orders-card">
+
+                        <div class="client-card-header">
+
+                            <div>
+
+                                <span class="client-card-label">
+                                    ORDER ACTIVITY
+                                </span>
+
+                                <h2>
+                                    Recent Orders
+                                </h2>
+
+                            </div>
+
+                            <a
+                                href="404-client.html"
+                                class="view-all-link"
+                            >
+                                View All
+                            </a>
+
+                        </div>
+
+
+
+                        <div class="order-list">
+
+
+                            <!-- ORDER 1 -->
+
+                            <div class="order-item">
+
+                                <div class="order-icon order-green">
+
+                                    <i class="fa-solid fa-tractor"></i>
+
+                                </div>
+
+                                <div class="order-details">
+
+                                    <strong>
+                                        John Deere Tractor
+                                    </strong>
+
+                                    <span>
+                                        Order #STK-10245
+                                    </span>
+
+                                </div>
+
+                                <div class="order-status status-processing">
+
+                                    Processing
+
+                                </div>
+
+                            </div>
+
+
+
+                            <!-- ORDER 2 -->
+
+                            <div class="order-item">
+
+                                <div class="order-icon order-blue">
+
+                                    <i class="fa-solid fa-seedling"></i>
+
+                                </div>
+
+                                <div class="order-details">
+
+                                    <strong>
+                                        Seed Drill Machine
+                                    </strong>
+
+                                    <span>
+                                        Order #STK-10231
+                                    </span>
+
+                                </div>
+
+                                <div class="order-status status-shipped">
+
+                                    Shipped
+
+                                </div>
+
+                            </div>
+
+
+
+                            <!-- ORDER 3 -->
+
+                            <div class="order-item">
+
+                                <div class="order-icon order-yellow">
+
+                                    <i class="fa-solid fa-wheat-awn"></i>
+
+                                </div>
+
+                                <div class="order-details">
+
+                                    <strong>
+                                        Rotary Cultivator
+                                    </strong>
+
+                                    <span>
+                                        Order #STK-10198
+                                    </span>
+
+                                </div>
+
+                                <div class="order-status status-delivered">
+
+                                    Delivered
+
+                                </div>
+
+                            </div>
+
+
+
+                            <!-- ORDER 4 -->
+
+                            <div class="order-item">
+
+                                <div class="order-icon order-red">
+
+                                    <i class="fa-solid fa-droplet"></i>
+
+                                </div>
+
+                                <div class="order-details">
+
+                                    <strong>
+                                        Irrigation Pump
+                                    </strong>
+
+                                    <span>
+                                        Order #STK-10176
+                                    </span>
+
+                                </div>
+
+                                <div class="order-status status-delivered">
+
+                                    Delivered
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- =================================================
+                         QUICK ACTIONS
+                    ================================================== -->
+
+                    <div class="client-card quick-actions-card">
+
+                        <div class="client-card-header">
+
+                            <div>
+
+                                <span class="client-card-label">
+                                    QUICK ACCESS
+                                </span>
+
+                                <h2>
+                                    Quick Actions
+                                </h2>
+
+                            </div>
+
+                            <div class="client-header-icon">
+
+                                <i class="fa-solid fa-bolt"></i>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <div class="quick-actions">
+
+
+                            <a
+                                href="404-client.html"
+                                class="quick-action"
+                            >
+
+                                <div class="quick-action-icon">
+                                    <i class="fa-solid fa-tractor"></i>
+                                </div>
+
+                                <div>
+                                    <strong>
+                                        Browse Equipment
+                                    </strong>
+
+                                    <span>
+                                        Find farm machinery
+                                    </span>
+                                </div>
+
+                                <i class="fa-solid fa-chevron-right"></i>
+
+                            </a>
+
+
+
+                            <a
+                                href="404-client.html"
+                                class="quick-action"
+                            >
+
+                                <div class="quick-action-icon">
+                                    <i class="fa-solid fa-box"></i>
+                                </div>
+
+                                <div>
+                                    <strong>
+                                        Track Orders
+                                    </strong>
+
+                                    <span>
+                                        Check delivery status
+                                    </span>
+                                </div>
+
+                                <i class="fa-solid fa-chevron-right"></i>
+
+                            </a>
+
+
+
+                            <a
+                                href="404-client.html"
+                                class="quick-action"
+                            >
+
+                                <div class="quick-action-icon">
+                                    <i class="fa-solid fa-clipboard-list"></i>
+                                </div>
+
+                                <div>
+                                    <strong>
+                                        Submit Request
+                                    </strong>
+
+                                    <span>
+                                        Request equipment
+                                    </span>
+                                </div>
+
+                                <i class="fa-solid fa-chevron-right"></i>
+
+                            </a>
+
+
+
+                            <a
+                                href="404-client.html"
+                                class="quick-action"
+                            >
+
+                                <div class="quick-action-icon">
+                                    <i class="fa-solid fa-headset"></i>
+                                </div>
+
+                                <div>
+                                    <strong>
+                                        Contact Support
+                                    </strong>
+
+                                    <span>
+                                        Get marketplace help
+                                    </span>
+                                </div>
+
+                                <i class="fa-solid fa-chevron-right"></i>
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- =================================================
+     RECOMMENDED EQUIPMENT
+================================================== -->
+
+<div class="client-card recommended-card">
+
+    <div class="client-card-header">
+
+        <div>
+
+            <span class="client-card-label">
+                RECOMMENDED FOR YOU
+            </span>
+
+            <h2>
+                Popular Farm Equipment
+            </h2>
+
+        </div>
+
+        <a
+            href="404-client.html"
+            class="view-all-link"
+        >
+            Explore All
+        </a>
+
+    </div>
+
+
+    <div class="equipment-grid">
+
+
+        <!-- =================================================
+             EQUIPMENT 1
+        ================================================== -->
+
+        <div class="equipment-item">
+
+            <div class="equipment-image">
+
+                <img
+                    src="farm tractor.webp"
+                    alt="Utility Tractor"
+                >
+
+                <span class="equipment-tag">
+                    Popular
+                </span>
+
+            </div>
+
+            <div class="equipment-content">
+
+                <span>
+                    TRACTORS
+                </span>
+
+                <h3>
+                    Utility Tractor
+                </h3>
+
+                <strong>
+                    ₹8,50,000
+                </strong>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- =================================================
+             EQUIPMENT 2
+        ================================================== -->
+
+        <div class="equipment-item">
+
+            <div class="equipment-image">
+
+                <img
+                    src="seed drill.webp"
+                    alt="Seed Drill Machine"
+                >
+
+                <span class="equipment-tag">
+                    New
+                </span>
+
+            </div>
+
+            <div class="equipment-content">
+
+                <span>
+                    PLANTING
+                </span>
+
+                <h3>
+                    Seed Drill
+                </h3>
+
+                <strong>
+                    ₹2,40,000
+                </strong>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- =================================================
+             EQUIPMENT 3
+        ================================================== -->
+
+        <div class="equipment-item">
+
+            <div class="equipment-image">
+
+                <img
+                    src="rotary-cultivator.webp"
+                    alt="Rotary Cultivator"
+                >
+
+                <span class="equipment-tag">
+                    Featured
+                </span>
+
+            </div>
+
+            <div class="equipment-content">
+
+                <span>
+                    CULTIVATION
+                </span>
+
+                <h3>
+                    Rotary Cultivator
+                </h3>
+
+                <strong>
+                    ₹1,85,000
+                </strong>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- =================================================
+             EQUIPMENT 4
+        ================================================== -->
+
+        <div class="equipment-item">
+
+            <div class="equipment-image">
+
+                <img
+                    src="water-pump.webp"
+                    alt="Agricultural Water Pump"
+                >
+
+                <span class="equipment-tag">
+                    Best Seller
+                </span>
+
+            </div>
+
+            <div class="equipment-content">
+
+                <span>
+                    IRRIGATION
+                </span>
+
+                <h3>
+                    Water Pump
+                </h3>
+
+                <strong>
+                    ₹75,000
+                </strong>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</div>
+
+                    
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+
+    <!-- =========================================================
+         JAVASCRIPT
+    ========================================================== -->
+
+    <script src="client.js"></script>
+
+
+</body>
+
+</html>
+

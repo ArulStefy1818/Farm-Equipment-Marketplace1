@@ -1,0 +1,1416 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Stackly Farm Equipment Marketplace Admin Dashboard"
+    >
+
+    <title>
+        Stackly | Admin Dashboard
+    </title>
+
+
+    <!-- =========================================================
+         GOOGLE FONTS
+    ========================================================== -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <!-- =========================================================
+         FONT AWESOME
+    ========================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    >
+
+
+    <!-- =========================================================
+         CSS
+    ========================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="admin.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================================================
+         MOBILE OVERLAY
+    ========================================================== -->
+
+    <div
+        class="sidebar-overlay"
+        id="sidebarOverlay"
+    ></div>
+
+
+
+    <!-- =========================================================
+         ADMIN LAYOUT
+    ========================================================== -->
+
+    <div class="admin-layout">
+
+
+        <!-- =====================================================
+             SIDEBAR
+        ====================================================== -->
+
+        <aside
+            class="admin-sidebar"
+            id="adminSidebar"
+        >
+
+
+            <!-- LOGO -->
+
+            <div class="sidebar-logo">
+
+                <a
+                    href="admin.html"
+                    class="admin-logo"
+                >
+
+                    <img
+                        src="Stackly-logo-Blue.webp"
+                        alt="Stackly Logo"
+                    >
+
+                </a>
+
+
+                <!-- MOBILE CLOSE -->
+
+                <button
+    type="button"
+    class="sidebar-close"
+    id="sidebarClose"
+    aria-label="Close menu"
+>
+    <i class="fa-solid fa-xmark"></i>
+</button>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 ADMIN PROFILE
+            ================================================== -->
+
+            <div class="admin-profile">
+
+                <div class="admin-avatar">
+
+                    <i class="fa-solid fa-user-shield"></i>
+
+                </div>
+
+                <div>
+
+                    <strong>
+                        Administrator
+                    </strong>
+
+                    <span>
+                        Marketplace Admin
+                    </span>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 SIDEBAR NAVIGATION
+            ================================================== -->
+
+            <nav class="sidebar-nav">
+
+
+                <p class="nav-title">
+                    MAIN MENU
+                </p>
+
+
+                <a
+                    href="admin.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-chart-pie"></i>
+
+                    </span>
+
+                    <span>
+                        Dashboard
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="admin-equipment.html"
+                    class="sidebar-link active"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-tractor"></i>
+
+                    </span>
+
+                    <span>
+                        Equipment
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="admin-sellers.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-store"></i>
+
+                    </span>
+
+                    <span>
+                        Sellers
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="admin-clients.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-users"></i>
+
+                    </span>
+
+                    <span>
+                        Clients
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="admin-orders.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-cart-shopping"></i>
+
+                    </span>
+
+                    <span>
+                        Orders
+                    </span>
+
+                </a>
+
+ 
+                <p class="nav-title second-title">
+                    MANAGEMENT
+                </p>
+
+
+                <a
+                    href="admin-requests.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-clipboard-list"></i>
+
+                    </span>
+
+                    <span>
+                        Requests
+                    </span>
+
+                    <span class="nav-badge">
+                        8
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="admin-notifications.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-regular fa-bell"></i>
+
+                    </span>
+
+                    <span>
+                        Notifications
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="admin-settings.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-gear"></i>
+
+                    </span>
+
+                    <span>
+                        Settings
+                    </span>
+
+                </a>
+
+            </nav>
+
+
+
+            <!-- =================================================
+                 SIDEBAR BOTTOM
+            ================================================== -->
+
+            <div class="sidebar-bottom">
+
+                <!-- EXIT -->
+
+                <button
+                    type="button"
+                    class="sidebar-exit"
+                    id="logoutButton"
+                >
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    <span>
+                        Logout
+                    </span>
+
+                </button>
+
+            </div>
+
+        </aside>
+
+
+
+        <!-- =====================================================
+             MAIN CONTENT
+        ====================================================== -->
+
+        <main class="admin-main">
+
+
+            <!-- =================================================
+                 TOPBAR
+            ================================================== -->
+
+            <header class="admin-topbar">
+
+
+                <!-- MOBILE HAMBURGER -->
+
+                <button
+    type="button"
+    class="hamburger"
+    id="hamburger"
+    aria-label="Open menu"
+>
+    <i class="fa-solid fa-bars"></i>
+</button>
+
+
+                <!-- PAGE TITLE -->
+
+                <div class="topbar-title">
+
+                    <span>
+                        FARM EQUIPMENT MARKETPLACE
+                    </span>
+
+                    <h1>
+                        Admin Dashboard
+                    </h1>
+
+                </div>
+
+
+
+                <!-- =================================================
+                     TOP RIGHT
+                ================================================== -->
+
+                <div class="topbar-right">
+
+
+                    <!-- NOTIFICATION -->
+
+                    <a
+    href="404-admin.html"
+    class="topbar-icon"
+    title="Notifications"
+>
+    <i class="fa-regular fa-bell"></i>
+    <span class="notification-dot"></span>
+</a>
+
+
+
+                    <!-- EMAIL -->
+
+                    <div class="user-email">
+
+                        <div class="email-avatar">
+
+                            <i class="fa-regular fa-user"></i>
+
+                        </div>
+
+                        <div class="email-info">
+
+                            <span>
+                                Logged in as
+                            </span>
+
+                            <strong
+                                id="adminEmail"
+                            >
+                                admin@example.com
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+<!-- =========================================================
+     EQUIPMENT PAGE CONTENT
+========================================================= -->
+
+<section class="equipment-page-content">
+
+
+    <!-- =====================================================
+         PAGE INTRO
+    ====================================================== -->
+
+    <div
+        class="equipment-page-header"
+        data-aos="fade-up"
+    >
+
+        <div>
+
+            <span class="section-label">
+
+                <i class="fa-solid fa-tractor"></i>
+
+                EQUIPMENT MANAGEMENT
+
+            </span>
+
+            <h2>
+
+                Manage your
+                <strong>farm equipment.</strong>
+
+            </h2>
+
+            <p>
+
+                Review, approve, update and monitor all
+                agricultural equipment listed on the marketplace.
+
+            </p>
+
+        </div>
+
+
+        <a
+            href="404-admin.html"
+            class="primary-btn equipment-add-btn"
+        >
+
+            <i class="fa-solid fa-plus"></i>
+
+            Add Equipment
+
+        </a>
+
+    </div>
+
+    <!-- =====================================================
+         EQUIPMENT LIST CARD
+    ====================================================== -->
+
+    <div
+        class="equipment-management-card"
+        data-aos="fade-up"
+    >
+
+
+        <!-- CARD HEADER -->
+
+        <div class="card-header">
+
+            <div>
+
+                <span class="card-label">
+                    INVENTORY
+                </span>
+
+                <h3>
+                    Equipment Listings
+                </h3>
+
+            </div>
+
+
+            <a
+                href="404-admin.html"
+                class="view-all"
+            >
+
+                Export
+
+                <i class="fa-solid fa-download"></i>
+
+            </a>
+
+        </div>
+
+
+
+        <!-- =================================================
+             DESKTOP TABLE
+        ================================================== -->
+
+        <div class="equipment-table-wrapper">
+
+            <table class="equipment-table">
+
+                <thead>
+
+                    <tr>
+
+                        <th>
+                            Equipment
+                        </th>
+
+                        <th>
+                            Category
+                        </th>
+
+                        <th>
+                            Seller
+                        </th>
+
+                        <th>
+                            Location
+                        </th>
+
+                        <th>
+                            Price
+                        </th>
+
+                        <th>
+                            Status
+                        </th>
+
+                        <th>
+                            Action
+                        </th>
+
+                    </tr>
+
+                </thead>
+
+
+                <tbody>
+
+
+                    <!-- ROW 1 -->
+
+                    <tr>
+
+                        <td>
+
+                            <div class="table-equipment">
+
+                                <div class="table-equipment-icon">
+
+                                    <i class="fa-solid fa-tractor"></i>
+
+                                </div>
+
+                                <div>
+
+                                    <strong>
+                                        John Deere 5075E
+                                    </strong>
+
+                                    <span>
+                                        EQP-10284
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+                        </td>
+
+
+                        <td>
+                            Tractor
+                        </td>
+
+
+                        <td>
+                            Green Valley Farms
+                        </td>
+
+
+                        <td>
+                            Chennai
+                        </td>
+
+
+                        <td>
+                            <strong>
+                                ₹8.25L
+                            </strong>
+                        </td>
+
+
+                        <td>
+
+                            <span class="equipment-status approved">
+                                Approved
+                            </span>
+
+                        </td>
+
+
+                        <td>
+
+                            <a
+                                href="404-admin.html"
+                                class="table-action"
+                                title="View equipment"
+                            >
+
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                            </a>
+
+                        </td>
+
+                    </tr>
+
+
+
+                    <!-- ROW 2 -->
+
+                    <tr>
+
+                        <td>
+
+                            <div class="table-equipment">
+
+                                <div class="table-equipment-icon">
+
+                                    <i class="fa-solid fa-tractor"></i>
+
+                                </div>
+
+                                <div>
+
+                                    <strong>
+                                        Mahindra 575 DI
+                                    </strong>
+
+                                    <span>
+                                        EQP-10283
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+                        </td>
+
+
+                        <td>
+                            Tractor
+                        </td>
+
+
+                        <td>
+                            Tamil Agro Machines
+                        </td>
+
+
+                        <td>
+                            Coimbatore
+                        </td>
+
+
+                        <td>
+                            <strong>
+                                ₹7.80L
+                            </strong>
+                        </td>
+
+
+                        <td>
+
+                            <span class="equipment-status pending">
+                                Pending
+                            </span>
+
+                        </td>
+
+
+                        <td>
+
+                            <a
+                                href="404-admin.html"
+                                class="table-action"
+                            >
+
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                            </a>
+
+                        </td>
+
+                    </tr>
+
+
+
+                    <!-- ROW 3 -->
+
+                    <tr>
+
+                        <td>
+
+                            <div class="table-equipment">
+
+                                <div class="table-equipment-icon">
+
+                                    <i class="fa-solid fa-wheat-awn"></i>
+
+                                </div>
+
+                                <div>
+
+                                    <strong>
+                                        Paddy Harvester
+                                    </strong>
+
+                                    <span>
+                                        EQP-10282
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+                        </td>
+
+
+                        <td>
+                            Harvester
+                        </td>
+
+
+                        <td>
+                            Cauvery Agro
+                        </td>
+
+
+                        <td>
+                            Thanjavur
+                        </td>
+
+
+                        <td>
+                            <strong>
+                                ₹14.50L
+                            </strong>
+
+                        </td>
+
+
+                        <td>
+
+                            <span class="equipment-status approved">
+                                Approved
+                            </span>
+
+                        </td>
+
+
+                        <td>
+
+                            <a
+                                href="404-admin.html"
+                                class="table-action"
+                            >
+
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                            </a>
+
+                        </td>
+
+                    </tr>
+
+
+
+                    <!-- ROW 4 -->
+
+                    <tr>
+
+                        <td>
+
+                            <div class="table-equipment">
+
+                                <div class="table-equipment-icon">
+
+                                    <i class="fa-solid fa-gears"></i>
+
+                                </div>
+
+                                <div>
+
+                                    <strong>
+                                        Rotary Tiller
+                                    </strong>
+
+                                    <span>
+                                        EQP-10281
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+                        </td>
+
+
+                        <td>
+                            Implement
+                        </td>
+
+
+                        <td>
+                            FarmTech India
+                        </td>
+
+
+                        <td>
+                            Madurai
+                        </td>
+
+
+                        <td>
+                            <strong>
+                                ₹1.85L
+                            </strong>
+
+                        </td>
+
+
+                        <td>
+
+                            <span class="equipment-status review">
+                                Review
+                            </span>
+
+                        </td>
+
+
+                        <td>
+
+                            <a
+                                href="404-admin.html"
+                                class="table-action"
+                            >
+
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                            </a>
+
+                        </td>
+
+                    </tr>
+
+
+
+                    <!-- ROW 5 -->
+
+                    <tr>
+
+                        <td>
+
+                            <div class="table-equipment">
+
+                                <div class="table-equipment-icon">
+
+                                    <i class="fa-solid fa-truck"></i>
+
+                                </div>
+
+                                <div>
+
+                                    <strong>
+                                        New Holland 3630
+                                    </strong>
+
+                                    <span>
+                                        EQP-10280
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+                        </td>
+
+
+                        <td>
+                            Tractor
+                        </td>
+
+
+                        <td>
+                            Southern Farm Works
+                        </td>
+
+
+                        <td>
+                            Salem
+                        </td>
+
+
+                        <td>
+                            <strong>
+                                ₹6.95L
+                            </strong>
+
+                        </td>
+
+
+                        <td>
+
+                            <span class="equipment-status sold">
+                                Sold
+                            </span>
+
+                        </td>
+
+
+                        <td>
+
+                            <a
+                                href="404-admin.html"
+                                class="table-action"
+                            >
+
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                            </a>
+
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =====================================================
+         BOTTOM GRID
+    ====================================================== -->
+
+    <div class="equipment-bottom-grid">
+
+
+        <!-- =================================================
+             CATEGORY OVERVIEW
+        ================================================== -->
+
+        <div
+            class="equipment-panel"
+            data-aos="fade-up"
+        >
+
+            <div class="card-header">
+
+                <div>
+
+                    <span class="card-label">
+                        CATEGORIES
+                    </span>
+
+                    <h3>
+                        Equipment Categories
+                    </h3>
+
+                </div>
+
+            </div>
+
+
+            <div class="category-list">
+
+
+                <div class="category-item">
+
+                    <div class="category-icon green">
+
+                        <i class="fa-solid fa-tractor"></i>
+
+                    </div>
+
+                    <div class="category-info">
+
+                        <strong>
+                            Tractors
+                        </strong>
+
+                        <span>
+                            524 listings
+                        </span>
+
+                    </div>
+
+                    <strong>
+                        42%
+                    </strong>
+
+                </div>
+
+
+
+                <div class="category-item">
+
+                    <div class="category-icon blue">
+
+                        <i class="fa-solid fa-wheat-awn"></i>
+
+                    </div>
+
+                    <div class="category-info">
+
+                        <strong>
+                            Harvesters
+                        </strong>
+
+                        <span>
+                            286 listings
+                        </span>
+
+                    </div>
+
+                    <strong>
+                        23%
+                    </strong>
+
+                </div>
+
+
+
+                <div class="category-item">
+
+                    <div class="category-icon gold">
+
+                        <i class="fa-solid fa-gears"></i>
+
+                    </div>
+
+                    <div class="category-info">
+
+                        <strong>
+                            Implements
+                        </strong>
+
+                        <span>
+                            312 listings
+                        </span>
+
+                    </div>
+
+                    <strong>
+                        25%
+                    </strong>
+
+                </div>
+
+
+
+                <div class="category-item">
+
+                    <div class="category-icon orange">
+
+                        <i class="fa-solid fa-droplet"></i>
+
+                    </div>
+
+                    <div class="category-info">
+
+                        <strong>
+                            Irrigation
+                        </strong>
+
+                        <span>
+                            126 listings
+                        </span>
+
+                    </div>
+
+                    <strong>
+                        10%
+                    </strong>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- =================================================
+             RECENT APPROVALS
+        ================================================== -->
+
+        <div
+            class="equipment-panel"
+            data-aos="fade-up"
+            data-aos-delay="100"
+        >
+
+            <div class="card-header">
+
+                <div>
+
+                    <span class="card-label">
+                        APPROVALS
+                    </span>
+
+                    <h3>
+                        Recent Reviews
+                    </h3>
+
+                </div>
+
+                <a
+                    href="404-admin.html"
+                    class="view-all"
+                >
+                    View All
+                </a>
+
+            </div>
+
+
+            <div class="approval-list">
+
+
+                <div class="approval-item">
+
+                    <div class="approval-avatar">
+                        JD
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            John Deere 5075E
+                        </strong>
+
+                        <span>
+                            Green Valley Farms
+                        </span>
+
+                    </div>
+
+                    <span class="equipment-status approved">
+                        Approved
+                    </span>
+
+                </div>
+
+
+
+                <div class="approval-item">
+
+                    <div class="approval-avatar">
+                        MA
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            Mahindra 575 DI
+                        </strong>
+
+                        <span>
+                            Tamil Agro Machines
+                        </span>
+
+                    </div>
+
+                    <span class="equipment-status pending">
+                        Pending
+                    </span>
+
+                </div>
+
+
+
+                <div class="approval-item">
+
+                    <div class="approval-avatar">
+                        PH
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            Paddy Harvester
+                        </strong>
+
+                        <span>
+                            Cauvery Agro
+                        </span>
+
+                    </div>
+
+                    <span class="equipment-status approved">
+                        Approved
+                    </span>
+
+                </div>
+
+
+
+                <div class="approval-item">
+
+                    <div class="approval-avatar">
+                        RT
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            Rotary Tiller
+                        </strong>
+
+                        <span>
+                            FarmTech India
+                        </span>
+
+                    </div>
+
+                    <span class="equipment-status review">
+                        Review
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =====================================================
+         EQUIPMENT SALES PERFORMANCE
+    ====================================================== -->
+
+    <div
+        class="equipment-performance-card"
+        data-aos="fade-up"
+    >
+
+        <div class="card-header">
+
+            <div>
+
+                <span class="card-label">
+                    PERFORMANCE
+                </span>
+
+                <h3>
+                    Equipment Sales Performance
+                </h3>
+
+            </div>
+
+            <a
+                href="404-admin.html"
+                class="view-all"
+            >
+
+                View Reports
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </a>
+
+        </div>
+
+
+        <div class="equipment-performance-grid">
+
+
+            <div class="performance-box">
+
+                <span>
+                    TOTAL SALES
+                </span>
+
+                <strong>
+                    ₹2.84Cr
+                </strong>
+
+                <small>
+                    +18.4% this month
+                </small>
+
+            </div>
+
+
+            <div class="performance-box">
+
+                <span>
+                    AVERAGE PRICE
+                </span>
+
+                <strong>
+                    ₹6.42L
+                </strong>
+
+                <small>
+                    +5.8% from last month
+                </small>
+
+            </div>
+
+
+            <div class="performance-box">
+
+                <span>
+                    CONVERSION RATE
+                </span>
+
+                <strong>
+                    68.4%
+                </strong>
+
+                <small>
+                    +4.2% this month
+                </small>
+
+            </div>
+
+
+            <div class="performance-box">
+
+                <span>
+                    SELL-THROUGH
+                </span>
+
+                <strong>
+                    74.8%
+                </strong>
+
+                <small>
+                    +9.6% this month
+                </small>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+    
+
+        </main>
+
+    </div>
+
+
+
+    <!-- =========================================================
+         JAVASCRIPT
+    ========================================================== -->
+
+    <script src="admin.js"></script>
+
+</body>
+
+</html>

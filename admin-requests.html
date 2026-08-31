@@ -1,0 +1,2179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Stackly Farm Equipment Marketplace Admin Dashboard"
+    >
+
+    <title>
+        Stackly | Admin Dashboard
+    </title>
+
+
+    <!-- =========================================================
+         GOOGLE FONTS
+    ========================================================== -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <!-- =========================================================
+         FONT AWESOME
+    ========================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    >
+
+
+    <!-- =========================================================
+         CSS
+    ========================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="admin.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================================================
+         MOBILE OVERLAY
+    ========================================================== -->
+
+    <div
+        class="sidebar-overlay"
+        id="sidebarOverlay"
+    ></div>
+
+
+
+    <!-- =========================================================
+         ADMIN LAYOUT
+    ========================================================== -->
+
+    <div class="admin-layout">
+
+
+        <!-- =====================================================
+             SIDEBAR
+        ====================================================== -->
+
+        <aside
+            class="admin-sidebar"
+            id="adminSidebar"
+        >
+
+
+            <!-- LOGO -->
+
+            <div class="sidebar-logo">
+
+                <a
+                    href="admin.html"
+                    class="admin-logo"
+                >
+
+                    <img
+                        src="Stackly-logo-Blue.webp"
+                        alt="Stackly Logo"
+                    >
+
+                </a>
+
+
+                <!-- MOBILE CLOSE -->
+
+                <button
+    type="button"
+    class="sidebar-close"
+    id="sidebarClose"
+    aria-label="Close menu"
+>
+    <i class="fa-solid fa-xmark"></i>
+</button>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 ADMIN PROFILE
+            ================================================== -->
+
+            <div class="admin-profile">
+
+                <div class="admin-avatar">
+
+                    <i class="fa-solid fa-user-shield"></i>
+
+                </div>
+
+                <div>
+
+                    <strong>
+                        Administrator
+                    </strong>
+
+                    <span>
+                        Marketplace Admin
+                    </span>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 SIDEBAR NAVIGATION
+            ================================================== -->
+
+            <nav class="sidebar-nav">
+
+
+                <p class="nav-title">
+                    MAIN MENU
+                </p>
+
+
+                <a
+                    href="admin.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-chart-pie"></i>
+
+                    </span>
+
+                    <span>
+                        Dashboard
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="admin-equipment.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-tractor"></i>
+
+                    </span>
+
+                    <span>
+                        Equipment
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="admin-sellers.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-store"></i>
+
+                    </span>
+
+                    <span>
+                        Sellers
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="admin-clients.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-users"></i>
+
+                    </span>
+
+                    <span>
+                        Clients
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="admin-orders.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-cart-shopping"></i>
+
+                    </span>
+
+                    <span>
+                        Orders
+                    </span>
+
+                </a>
+
+ 
+                <p class="nav-title second-title">
+                    MANAGEMENT
+                </p>
+
+
+                <a
+                    href="admin-requests.html"
+                    class="sidebar-link active"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-clipboard-list"></i>
+
+                    </span>
+
+                    <span>
+                        Requests
+                    </span>
+
+                    <span class="nav-badge">
+                        8
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="admin-notifications.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-regular fa-bell"></i>
+
+                    </span>
+
+                    <span>
+                        Notifications
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="admin-settings.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-gear"></i>
+
+                    </span>
+
+                    <span>
+                        Settings
+                    </span>
+
+                </a>
+
+            </nav>
+
+
+
+            <!-- =================================================
+                 SIDEBAR BOTTOM
+            ================================================== -->
+
+            <div class="sidebar-bottom">
+
+                <!-- EXIT -->
+
+                <button
+                    type="button"
+                    class="sidebar-exit"
+                    id="logoutButton"
+                >
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    <span>
+                        Logout
+                    </span>
+
+                </button>
+
+            </div>
+
+        </aside>
+
+
+
+        <!-- =====================================================
+             MAIN CONTENT
+        ====================================================== -->
+
+        <main class="admin-main">
+
+
+            <!-- =================================================
+                 TOPBAR
+            ================================================== -->
+
+            <header class="admin-topbar">
+
+
+                <!-- MOBILE HAMBURGER -->
+
+                <button
+    type="button"
+    class="hamburger"
+    id="hamburger"
+    aria-label="Open menu"
+>
+    <i class="fa-solid fa-bars"></i>
+</button>
+
+
+                <!-- PAGE TITLE -->
+
+                <div class="topbar-title">
+
+                    <span>
+                        FARM EQUIPMENT MARKETPLACE
+                    </span>
+
+                    <h1>
+                        Admin Dashboard
+                    </h1>
+
+                </div>
+
+
+
+                <!-- =================================================
+                     TOP RIGHT
+                ================================================== -->
+
+                <div class="topbar-right">
+
+
+                    <!-- NOTIFICATION -->
+
+                    <a
+    href="404-admin.html"
+    class="topbar-icon"
+    title="Notifications"
+>
+    <i class="fa-regular fa-bell"></i>
+    <span class="notification-dot"></span>
+</a>
+
+
+
+                    <!-- EMAIL -->
+
+                    <div class="user-email">
+
+                        <div class="email-avatar">
+
+                            <i class="fa-regular fa-user"></i>
+
+                        </div>
+
+                        <div class="email-info">
+
+                            <span>
+                                Logged in as
+                            </span>
+
+                            <strong
+                                id="adminEmail"
+                            >
+                                admin@example.com
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+<!-- =========================================================
+     REQUEST MANAGEMENT CONTENT
+========================================================== -->
+
+<section class="market-request-page">
+
+
+<!-- =====================================================
+     REQUEST HERO
+====================================================== -->
+
+<div
+    class="market-request-hero"
+    data-aos="fade-up"
+    data-aos-duration="900"
+>
+
+    <div class="market-request-hero-content">
+
+        <span class="market-request-label">
+
+            <i class="fa-solid fa-clipboard-check"></i>
+
+            REQUEST CENTER
+
+        </span>
+
+        <h2>
+
+            Review, prioritize and
+            <strong>resolve marketplace requests.</strong>
+
+        </h2>
+
+        <p>
+
+            Manage equipment inquiries, seller approvals,
+            customer support requests and marketplace
+            exceptions from one intelligent workspace.
+
+        </p>
+
+    </div>
+
+
+    <div class="market-request-hero-actions">
+
+        <a
+            href="404-admin.html"
+            class="market-request-primary-btn"
+        >
+
+            <i class="fa-solid fa-plus"></i>
+
+            Create Request
+
+        </a>
+
+        <a
+            href="404-admin.html"
+            class="market-request-secondary-btn"
+        >
+
+            <i class="fa-solid fa-chart-simple"></i>
+
+            Request Analytics
+
+        </a>
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================================
+     REQUEST WORKFLOW
+====================================================== -->
+
+<div
+    class="market-request-workflow-card"
+    data-aos="fade-up"
+>
+
+    <div class="market-request-card-header">
+
+        <div>
+
+            <span class="market-request-card-label">
+                REQUEST WORKFLOW
+            </span>
+
+            <h3>
+                Current Request Pipeline
+            </h3>
+
+        </div>
+
+        <a
+            href="404-admin.html"
+            class="market-request-view-link"
+        >
+
+            Workflow Details
+
+            <i class="fa-solid fa-arrow-right"></i>
+
+        </a>
+
+    </div>
+
+
+    <div class="market-request-workflow">
+
+
+        <div class="market-request-workflow-step">
+
+            <div class="market-request-step-number market-blue">
+                01
+            </div>
+
+            <div class="market-request-workflow-info">
+
+                <strong>
+                    Submitted
+                </strong>
+
+                <span>
+                    428 requests
+                </span>
+
+            </div>
+
+            <div class="market-request-progress">
+
+                <span style="width:92%;"></span>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="market-request-workflow-arrow">
+
+            <i class="fa-solid fa-chevron-right"></i>
+
+        </div>
+
+
+
+        <div class="market-request-workflow-step">
+
+            <div class="market-request-step-number market-orange">
+                02
+            </div>
+
+            <div class="market-request-workflow-info">
+
+                <strong>
+                    Under Review
+                </strong>
+
+                <span>
+                    248 requests
+                </span>
+
+            </div>
+
+            <div class="market-request-progress">
+
+                <span style="width:68%;"></span>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="market-request-workflow-arrow">
+
+            <i class="fa-solid fa-chevron-right"></i>
+
+        </div>
+
+
+
+        <div class="market-request-workflow-step">
+
+            <div class="market-request-step-number market-purple">
+                03
+            </div>
+
+            <div class="market-request-workflow-info">
+
+                <strong>
+                    Processing
+                </strong>
+
+                <span>
+                    142 requests
+                </span>
+
+            </div>
+
+            <div class="market-request-progress">
+
+                <span style="width:48%;"></span>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="market-request-workflow-arrow">
+
+            <i class="fa-solid fa-chevron-right"></i>
+
+        </div>
+
+
+
+        <div class="market-request-workflow-step">
+
+            <div class="market-request-step-number market-green">
+                04
+            </div>
+
+            <div class="market-request-workflow-info">
+
+                <strong>
+                    Resolved
+                </strong>
+
+                <span>
+                    186 requests
+                </span>
+
+            </div>
+
+            <div class="market-request-progress">
+
+                <span style="width:86%;"></span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================================
+     PRIORITY QUEUE + CATEGORY BOARD
+====================================================== -->
+
+<div class="market-request-management-grid">
+
+
+    <!-- PRIORITY QUEUE -->
+
+    <div
+        class="market-request-queue-card"
+        data-aos="fade-up"
+    >
+
+        <div class="market-request-card-header">
+
+            <div>
+
+                <span class="market-request-card-label">
+                    PRIORITY QUEUE
+                </span>
+
+                <h3>
+                    Requests Requiring Attention
+                </h3>
+
+            </div>
+
+            <span class="market-request-queue-count">
+                24 urgent
+            </span>
+
+        </div>
+
+
+        <div class="market-request-priority-list">
+
+
+            <!-- REQUEST 1 -->
+
+            <div class="market-request-priority-item">
+
+                <div class="market-request-priority-icon market-danger">
+
+                    <i class="fa-solid fa-bolt"></i>
+
+                </div>
+
+                <div class="market-request-priority-content">
+
+                    <strong>
+                        Equipment verification
+                    </strong>
+
+                    <span>
+                        REQ-9284 · Rajesh Kumar
+                    </span>
+
+                    <small>
+                        John Deere 5075E · 12 minutes ago
+                    </small>
+
+                </div>
+
+                <span class="market-request-priority-badge market-urgent">
+                    Urgent
+                </span>
+
+                <a
+                    href="404-admin.html"
+                    class="market-request-open"
+                >
+
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                </a>
+
+            </div>
+
+
+
+            <!-- REQUEST 2 -->
+
+            <div class="market-request-priority-item">
+
+                <div class="market-request-priority-icon market-warning">
+
+                    <i class="fa-solid fa-store"></i>
+
+                </div>
+
+                <div class="market-request-priority-content">
+
+                    <strong>
+                        Seller verification
+                    </strong>
+
+                    <span>
+                        REQ-9271 · GreenField Machinery
+                    </span>
+
+                    <small>
+                        New seller application · 28 minutes ago
+                    </small>
+
+                </div>
+
+                <span class="market-request-priority-badge market-high">
+                    High
+                </span>
+
+                <a
+                    href="404-admin.html"
+                    class="market-request-open"
+                >
+
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                </a>
+
+            </div>
+
+
+
+            <!-- REQUEST 3 -->
+
+            <div class="market-request-priority-item">
+
+                <div class="market-request-priority-icon market-blue">
+
+                    <i class="fa-solid fa-credit-card"></i>
+
+                </div>
+
+                <div class="market-request-priority-content">
+
+                    <strong>
+                        Payment review
+                    </strong>
+
+                    <span>
+                        REQ-9258 · Arun Prakash
+                    </span>
+
+                    <small>
+                        Payment confirmation · 42 minutes ago
+                    </small>
+
+                </div>
+
+                <span class="market-request-priority-badge market-medium">
+                    Medium
+                </span>
+
+                <a
+                    href="404-admin.html"
+                    class="market-request-open"
+                >
+
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                </a>
+
+            </div>
+
+
+
+            <!-- REQUEST 4 -->
+
+            <div class="market-request-priority-item">
+
+                <div class="market-request-priority-icon market-purple">
+
+                    <i class="fa-solid fa-truck"></i>
+
+                </div>
+
+                <div class="market-request-priority-content">
+
+                    <strong>
+                        Delivery exception
+                    </strong>
+
+                    <span>
+                        REQ-9246 · Priya Kumari
+                    </span>
+
+                    <small>
+                        Delivery delayed · 1 hour ago
+                    </small>
+
+                </div>
+
+                <span class="market-request-priority-badge market-high">
+                    High
+                </span>
+
+                <a
+                    href="404-admin.html"
+                    class="market-request-open"
+                >
+
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- REQUEST CATEGORIES -->
+
+    <div
+        class="market-request-category-card"
+        data-aos="fade-up"
+        data-aos-delay="100"
+    >
+
+        <div class="market-request-card-header">
+
+            <div>
+
+                <span class="market-request-card-label">
+                    REQUEST CATEGORIES
+                </span>
+
+                <h3>
+                    Request Distribution
+                </h3>
+
+            </div>
+
+            <a
+                href="404-admin.html"
+                class="market-request-view-link"
+            >
+                Details
+            </a>
+
+        </div>
+
+
+        <div class="market-request-category-chart">
+
+
+            <div class="market-request-category-row">
+
+                <div class="market-request-category-icon market-green">
+
+                    <i class="fa-solid fa-tractor"></i>
+
+                </div>
+
+                <div class="market-request-category-info">
+
+                    <strong>
+                        Equipment Requests
+                    </strong>
+
+                    <span>
+                        42%
+                    </span>
+
+                </div>
+
+                <div class="market-request-category-bar">
+
+                    <span style="width:42%;"></span>
+
+                </div>
+
+                <b>
+                    1,284
+                </b>
+
+            </div>
+
+
+
+            <div class="market-request-category-row">
+
+                <div class="market-request-category-icon market-blue">
+
+                    <i class="fa-solid fa-user"></i>
+
+                </div>
+
+                <div class="market-request-category-info">
+
+                    <strong>
+                        Account Requests
+                    </strong>
+
+                    <span>
+                        26%
+                    </span>
+
+                </div>
+
+                <div class="market-request-category-bar">
+
+                    <span style="width:26%;"></span>
+
+                </div>
+
+                <b>
+                    846
+                </b>
+
+            </div>
+
+
+
+            <div class="market-request-category-row">
+
+                <div class="market-request-category-icon market-orange">
+
+                    <i class="fa-solid fa-wallet"></i>
+
+                </div>
+
+                <div class="market-request-category-info">
+
+                    <strong>
+                        Payment Requests
+                    </strong>
+
+                    <span>
+                        18%
+                    </span>
+
+                </div>
+
+                <div class="market-request-category-bar">
+
+                    <span style="width:18%;"></span>
+
+                </div>
+
+                <b>
+                    584
+                </b>
+
+            </div>
+
+
+
+            <div class="market-request-category-row">
+
+                <div class="market-request-category-icon market-purple">
+
+                    <i class="fa-solid fa-headset"></i>
+
+                </div>
+
+                <div class="market-request-category-info">
+
+                    <strong>
+                        Support Requests
+                    </strong>
+
+                    <span>
+                        14%
+                    </span>
+
+                </div>
+
+                <div class="market-request-category-bar">
+
+                    <span style="width:14%;"></span>
+
+                </div>
+
+                <b>
+                    428
+                </b>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================================
+     REQUEST DIRECTORY
+====================================================== -->
+
+<div
+    class="market-request-directory"
+    data-aos="fade-up"
+>
+
+    <div class="market-request-card-header">
+
+        <div>
+
+            <span class="market-request-card-label">
+                REQUEST DIRECTORY
+            </span>
+
+            <h3>
+                All Marketplace Requests
+            </h3>
+
+        </div>
+
+        <a
+            href="404-admin.html"
+            class="market-request-view-link"
+        >
+
+            Export Requests
+
+            <i class="fa-solid fa-file-export"></i>
+
+        </a>
+
+    </div>
+
+
+    <!-- REQUEST TABLE -->
+
+    <div class="market-request-table-wrapper">
+
+        <table class="market-request-table">
+
+            <thead>
+
+                <tr>
+
+                    <th>
+                        Request
+                    </th>
+
+                    <th>
+                        Submitted By
+                    </th>
+
+                    <th>
+                        Category
+                    </th>
+
+                    <th>
+                        Priority
+                    </th>
+
+                    <th>
+                        Submitted
+                    </th>
+
+                    <th>
+                        SLA
+                    </th>
+
+                    <th>
+                        Status
+                    </th>
+
+                    <th>
+                        Action
+                    </th>
+
+                </tr>
+
+            </thead>
+
+
+            <tbody>
+
+
+                <!-- REQUEST 1 -->
+
+                <tr>
+
+                    <td>
+
+                        <div class="market-request-id">
+
+                            <strong>
+                                #REQ-9284
+                            </strong>
+
+                            <span>
+                                Equipment Verification
+                            </span>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+
+                        <div class="market-request-user">
+
+                            <div class="market-request-avatar market-green">
+                                RK
+                            </div>
+
+                            <div>
+
+                                <strong>
+                                    Rajesh Kumar
+                                </strong>
+
+                                <span>
+                                    Chennai
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+
+                        <span class="market-request-category equipment">
+                            Equipment
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <span class="market-request-priority-status market-urgent">
+                            Urgent
+                        </span>
+
+                    </td>
+
+
+                    <td>
+                        12 min ago
+                    </td>
+
+
+                    <td>
+
+                        <span class="market-request-sla market-danger">
+                            01h 18m
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <span class="market-request-status market-review">
+                            In Review
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <a
+                            href="404-admin.html"
+                            class="market-request-table-action"
+                        >
+
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                        </a>
+
+                    </td>
+
+                </tr>
+
+
+
+                <!-- REQUEST 2 -->
+
+                <tr>
+
+                    <td>
+
+                        <div class="market-request-id">
+
+                            <strong>
+                                #REQ-9271
+                            </strong>
+
+                            <span>
+                                Seller Verification
+                            </span>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+
+                        <div class="market-request-user">
+
+                            <div class="market-request-avatar market-blue">
+                                GF
+                            </div>
+
+                            <div>
+
+                                <strong>
+                                    GreenField Machinery
+                                </strong>
+
+                                <span>
+                                    Coimbatore
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+
+                        <span class="market-request-category seller">
+                            Seller
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <span class="market-request-priority-status market-high">
+                            High
+                        </span>
+
+                    </td>
+
+
+                    <td>
+                        28 min ago
+                    </td>
+
+
+                    <td>
+
+                        <span class="market-request-sla market-warning">
+                            02h 42m
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <span class="market-request-status market-pending">
+                            Pending
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <a
+                            href="404-admin.html"
+                            class="market-request-table-action"
+                        >
+
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                        </a>
+
+                    </td>
+
+                </tr>
+
+
+
+                <!-- REQUEST 3 -->
+
+                <tr>
+
+                    <td>
+
+                        <div class="market-request-id">
+
+                            <strong>
+                                #REQ-9258
+                            </strong>
+
+                            <span>
+                                Payment Confirmation
+                            </span>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+
+                        <div class="market-request-user">
+
+                            <div class="market-request-avatar market-orange">
+                                AP
+                            </div>
+
+                            <div>
+
+                                <strong>
+                                    Arun Prakash
+                                </strong>
+
+                                <span>
+                                    Madurai
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+
+                        <span class="market-request-category payment">
+                            Payment
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <span class="market-request-priority-status market-medium">
+                            Medium
+                        </span>
+
+                    </td>
+
+
+                    <td>
+                        42 min ago
+                    </td>
+
+
+                    <td>
+
+                        <span class="market-request-sla market-safe">
+                            04h 26m
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <span class="market-request-status market-processing">
+                            Processing
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <a
+                            href="404-admin.html"
+                            class="market-request-table-action"
+                        >
+
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                        </a>
+
+                    </td>
+
+                </tr>
+
+
+
+                <!-- REQUEST 4 -->
+
+                <tr>
+
+                    <td>
+
+                        <div class="market-request-id">
+
+                            <strong>
+                                #REQ-9246
+                            </strong>
+
+                            <span>
+                                Delivery Exception
+                            </span>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+
+                        <div class="market-request-user">
+
+                            <div class="market-request-avatar market-purple">
+                                PK
+                            </div>
+
+                            <div>
+
+                                <strong>
+                                    Priya Kumari
+                                </strong>
+
+                                <span>
+                                    Salem
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+
+                        <span class="market-request-category delivery">
+                            Delivery
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <span class="market-request-priority-status market-high">
+                            High
+                        </span>
+
+                    </td>
+
+
+                    <td>
+                        1 hour ago
+                    </td>
+
+
+                    <td>
+
+                        <span class="market-request-sla market-warning">
+                            03h 12m
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <span class="market-request-status market-processing">
+                            Processing
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <a
+                            href="404-admin.html"
+                            class="market-request-table-action"
+                        >
+
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                        </a>
+
+                    </td>
+
+                </tr>
+
+
+
+                <!-- REQUEST 5 -->
+
+                <tr>
+
+                    <td>
+
+                        <div class="market-request-id">
+
+                            <strong>
+                                #REQ-9231
+                            </strong>
+
+                            <span>
+                                Account Access
+                            </span>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+
+                        <div class="market-request-user">
+
+                            <div class="market-request-avatar market-gold">
+                                VN
+                            </div>
+
+                            <div>
+
+                                <strong>
+                                    Vignesh Nathan
+                                </strong>
+
+                                <span>
+                                    Thanjavur
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+
+                        <span class="market-request-category account">
+                            Account
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <span class="market-request-priority-status market-low">
+                            Low
+                        </span>
+
+                    </td>
+
+
+                    <td>
+                        2 hours ago
+                    </td>
+
+
+                    <td>
+
+                        <span class="market-request-sla market-safe">
+                            06h 48m
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <span class="market-request-status market-resolved">
+                            Resolved
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <a
+                            href="404-admin.html"
+                            class="market-request-table-action"
+                        >
+
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                        </a>
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================================
+     SLA + LIVE ACTIVITY
+====================================================== -->
+
+<div class="market-request-bottom-grid">
+
+
+    <!-- SLA ANALYTICS -->
+
+    <div
+        class="market-request-sla-card"
+        data-aos="fade-up"
+    >
+
+        <div class="market-request-card-header">
+
+            <div>
+
+                <span class="market-request-card-label">
+                    SLA MONITOR
+                </span>
+
+                <h3>
+                    Resolution Performance
+                </h3>
+
+            </div>
+
+            <a
+                href="404-admin.html"
+                class="market-request-view-link"
+            >
+                Full Report
+            </a>
+
+        </div>
+
+
+        <div class="market-request-sla-score">
+
+            <div class="market-request-sla-circle">
+
+                <div>
+
+                    <strong>
+                        96.8%
+                    </strong>
+
+                    <span>
+                        SLA Score
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="market-request-sla-details">
+
+                <div>
+
+                    <span>
+                        Resolved on time
+                    </span>
+
+                    <strong>
+                        1,842
+                    </strong>
+
+                </div>
+
+                <div>
+
+                    <span>
+                        Nearing deadline
+                    </span>
+
+                    <strong>
+                        64
+                    </strong>
+
+                </div>
+
+                <div>
+
+                    <span>
+                        Breached SLA
+                    </span>
+
+                    <strong>
+                        18
+                    </strong>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- LIVE ACTIVITY -->
+
+    <div
+        class="market-request-activity-card"
+        data-aos="fade-up"
+        data-aos-delay="100"
+    >
+
+        <div class="market-request-card-header">
+
+            <div>
+
+                <span class="market-request-card-label">
+                    LIVE ACTIVITY
+                </span>
+
+                <h3>
+                    Request Timeline
+                </h3>
+
+            </div>
+
+            <button
+                type="button"
+                class="market-request-more"
+            >
+
+                <i class="fa-solid fa-ellipsis"></i>
+
+            </button>
+
+        </div>
+
+
+        <div class="market-request-timeline">
+
+
+            <div class="market-request-timeline-item">
+
+                <div class="market-request-timeline-dot market-green"></div>
+
+                <div>
+
+                    <strong>
+                        Request approved
+                    </strong>
+
+                    <span>
+                        REQ-9231 · Vignesh Nathan
+                    </span>
+
+                    <small>
+                        4 minutes ago
+                    </small>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="market-request-timeline-item">
+
+                <div class="market-request-timeline-dot market-blue"></div>
+
+                <div>
+
+                    <strong>
+                        New request assigned
+                    </strong>
+
+                    <span>
+                        REQ-9284 · Equipment verification
+                    </span>
+
+                    <small>
+                        12 minutes ago
+                    </small>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="market-request-timeline-item">
+
+                <div class="market-request-timeline-dot market-orange"></div>
+
+                <div>
+
+                    <strong>
+                        Priority increased
+                    </strong>
+
+                    <span>
+                        REQ-9246 · Delivery exception
+                    </span>
+
+                    <small>
+                        24 minutes ago
+                    </small>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="market-request-timeline-item">
+
+                <div class="market-request-timeline-dot market-purple"></div>
+
+                <div>
+
+                    <strong>
+                        Seller documents uploaded
+                    </strong>
+
+                    <span>
+                        REQ-9271 · GreenField Machinery
+                    </span>
+
+                    <small>
+                        31 minutes ago
+                    </small>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================================
+     REQUEST INTELLIGENCE
+====================================================== -->
+
+<div
+    class="market-request-insights"
+    data-aos="fade-up"
+>
+
+    <div class="market-request-card-header">
+
+        <div>
+
+            <span class="market-request-card-label">
+                REQUEST INTELLIGENCE
+            </span>
+
+            <h3>
+                Marketplace Request Insights
+            </h3>
+
+        </div>
+
+        <a
+            href="404-admin.html"
+            class="market-request-view-link"
+        >
+
+            View Analytics
+
+            <i class="fa-solid fa-arrow-right"></i>
+
+        </a>
+
+    </div>
+
+
+    <div class="market-request-insight-grid">
+
+
+        <div class="market-request-insight-box">
+
+            <div class="market-request-insight-icon market-green">
+
+                <i class="fa-solid fa-check-double"></i>
+
+            </div>
+
+            <span>
+                RESOLUTION RATE
+            </span>
+
+            <strong>
+                91.6%
+            </strong>
+
+            <small>
+
+                <i class="fa-solid fa-arrow-up"></i>
+
+                8.4% this month
+
+            </small>
+
+        </div>
+
+
+
+        <div class="market-request-insight-box">
+
+            <div class="market-request-insight-icon market-blue">
+
+                <i class="fa-solid fa-stopwatch"></i>
+
+            </div>
+
+            <span>
+                AVG. RESPONSE TIME
+            </span>
+
+            <strong>
+                42 min
+            </strong>
+
+            <small>
+
+                <i class="fa-solid fa-arrow-down"></i>
+
+                14.8% faster
+
+            </small>
+
+        </div>
+
+
+
+        <div class="market-request-insight-box">
+
+            <div class="market-request-insight-icon market-orange">
+
+                <i class="fa-solid fa-repeat"></i>
+
+            </div>
+
+            <span>
+                REOPEN RATE
+            </span>
+
+            <strong>
+                4.2%
+            </strong>
+
+            <small>
+
+                <i class="fa-solid fa-arrow-down"></i>
+
+                1.6% improvement
+
+            </small>
+
+        </div>
+
+
+
+        <div class="market-request-insight-box">
+
+            <div class="market-request-insight-icon market-purple">
+
+                <i class="fa-solid fa-face-smile"></i>
+
+            </div>
+
+            <span>
+                REQUEST SATISFACTION
+            </span>
+
+            <strong>
+                4.8/5
+            </strong>
+
+            <small>
+
+                <i class="fa-solid fa-star"></i>
+
+                Excellent service score
+
+            </small>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================================
+     MANAGEMENT BANNER
+====================================================== -->
+
+<div
+    class="market-request-banner"
+    data-aos="fade-up"
+>
+
+    <div class="market-request-banner-icon">
+
+        <i class="fa-solid fa-shield-halved"></i>
+
+    </div>
+
+
+    <div class="market-request-banner-content">
+
+        <span class="market-request-card-label">
+            ADMIN REQUEST CONTROL
+        </span>
+
+        <h3>
+            Keep every request moving forward.
+        </h3>
+
+        <p>
+
+            Prioritize urgent cases, assign requests to
+            your team and maintain fast response times
+            across the marketplace.
+
+        </p>
+
+    </div>
+
+
+    <div class="market-request-banner-actions">
+
+        <a
+            href="404-admin.html"
+            class="market-request-primary-btn"
+        >
+
+            <i class="fa-solid fa-user-check"></i>
+
+            Assign Requests
+
+        </a>
+
+        <a
+            href="404-admin.html"
+            class="market-request-secondary-btn"
+        >
+
+            Manage Workflow
+
+            <i class="fa-solid fa-arrow-right"></i>
+
+        </a>
+
+    </div>
+
+</div>
+
+
+</section>
+
+    
+
+        </main>
+
+    </div>
+
+
+
+    <!-- =========================================================
+         JAVASCRIPT
+    ========================================================== -->
+
+    <script src="admin.js"></script>
+
+</body>
+
+</html>

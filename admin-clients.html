@@ -1,0 +1,1845 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Stackly Farm Equipment Marketplace Admin Dashboard"
+    >
+
+    <title>
+        Stackly | Admin Dashboard
+    </title>
+
+
+    <!-- =========================================================
+         GOOGLE FONTS
+    ========================================================== -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <!-- =========================================================
+         FONT AWESOME
+    ========================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    >
+
+
+    <!-- =========================================================
+         CSS
+    ========================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="admin.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================================================
+         MOBILE OVERLAY
+    ========================================================== -->
+
+    <div
+        class="sidebar-overlay"
+        id="sidebarOverlay"
+    ></div>
+
+
+
+    <!-- =========================================================
+         ADMIN LAYOUT
+    ========================================================== -->
+
+    <div class="admin-layout">
+
+
+        <!-- =====================================================
+             SIDEBAR
+        ====================================================== -->
+
+        <aside
+            class="admin-sidebar"
+            id="adminSidebar"
+        >
+
+
+            <!-- LOGO -->
+
+            <div class="sidebar-logo">
+
+                <a
+                    href="admin.html"
+                    class="admin-logo"
+                >
+
+                    <img
+                        src="Stackly-logo-Blue.webp"
+                        alt="Stackly Logo"
+                    >
+
+                </a>
+
+
+                <!-- MOBILE CLOSE -->
+
+                <button
+    type="button"
+    class="sidebar-close"
+    id="sidebarClose"
+    aria-label="Close menu"
+>
+    <i class="fa-solid fa-xmark"></i>
+</button>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 ADMIN PROFILE
+            ================================================== -->
+
+            <div class="admin-profile">
+
+                <div class="admin-avatar">
+
+                    <i class="fa-solid fa-user-shield"></i>
+
+                </div>
+
+                <div>
+
+                    <strong>
+                        Administrator
+                    </strong>
+
+                    <span>
+                        Marketplace Admin
+                    </span>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 SIDEBAR NAVIGATION
+            ================================================== -->
+
+            <nav class="sidebar-nav">
+
+
+                <p class="nav-title">
+                    MAIN MENU
+                </p>
+
+
+                <a
+                    href="admin.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-chart-pie"></i>
+
+                    </span>
+
+                    <span>
+                        Dashboard
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="admin-equipment.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-tractor"></i>
+
+                    </span>
+
+                    <span>
+                        Equipment
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="admin-sellers.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-store"></i>
+
+                    </span>
+
+                    <span>
+                        Sellers
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="admin-clients.html"
+                    class="sidebar-link active"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-users"></i>
+
+                    </span>
+
+                    <span>
+                        Clients
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="admin-orders.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-cart-shopping"></i>
+
+                    </span>
+
+                    <span>
+                        Orders
+                    </span>
+
+                </a>
+
+ 
+                <p class="nav-title second-title">
+                    MANAGEMENT
+                </p>
+
+
+                <a
+                    href="admin-requests.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-clipboard-list"></i>
+
+                    </span>
+
+                    <span>
+                        Requests
+                    </span>
+
+                    <span class="nav-badge">
+                        8
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="admin-notifications.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-regular fa-bell"></i>
+
+                    </span>
+
+                    <span>
+                        Notifications
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="admin-settings.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-gear"></i>
+
+                    </span>
+
+                    <span>
+                        Settings
+                    </span>
+
+                </a>
+
+            </nav>
+
+
+
+            <!-- =================================================
+                 SIDEBAR BOTTOM
+            ================================================== -->
+
+            <div class="sidebar-bottom">
+
+                <!-- EXIT -->
+
+                <button
+                    type="button"
+                    class="sidebar-exit"
+                    id="logoutButton"
+                >
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    <span>
+                        Logout
+                    </span>
+
+                </button>
+
+            </div>
+
+        </aside>
+
+
+
+        <!-- =====================================================
+             MAIN CONTENT
+        ====================================================== -->
+
+        <main class="admin-main">
+
+
+            <!-- =================================================
+                 TOPBAR
+            ================================================== -->
+
+            <header class="admin-topbar">
+
+
+                <!-- MOBILE HAMBURGER -->
+
+                <button
+    type="button"
+    class="hamburger"
+    id="hamburger"
+    aria-label="Open menu"
+>
+    <i class="fa-solid fa-bars"></i>
+</button>
+
+
+                <!-- PAGE TITLE -->
+
+                <div class="topbar-title">
+
+                    <span>
+                        FARM EQUIPMENT MARKETPLACE
+                    </span>
+
+                    <h1>
+                        Admin Dashboard
+                    </h1>
+
+                </div>
+
+
+
+                <!-- =================================================
+                     TOP RIGHT
+                ================================================== -->
+
+                <div class="topbar-right">
+
+
+                    <!-- NOTIFICATION -->
+
+                    <a
+    href="404-admin.html"
+    class="topbar-icon"
+    title="Notifications"
+>
+    <i class="fa-regular fa-bell"></i>
+    <span class="notification-dot"></span>
+</a>
+
+
+
+                    <!-- EMAIL -->
+
+                    <div class="user-email">
+
+                        <div class="email-avatar">
+
+                            <i class="fa-regular fa-user"></i>
+
+                        </div>
+
+                        <div class="email-info">
+
+                            <span>
+                                Logged in as
+                            </span>
+
+                            <strong
+                                id="adminEmail"
+                            >
+                                admin@example.com
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+<!-- =========================================================
+     CLIENT PAGE CONTENT
+========================================================= -->
+
+<section class="clients-page-content">
+
+
+<!-- =====================================================
+     CLIENT HERO
+====================================================== -->
+
+<div
+    class="client-hero"
+    data-aos="fade-up"
+>
+
+    <div class="client-hero-content">
+
+        <span class="section-label">
+
+            <i class="fa-solid fa-users"></i>
+
+            CLIENT MANAGEMENT
+
+        </span>
+
+        <h2>
+
+            Understand your
+            <strong>customer community.</strong>
+
+        </h2>
+
+        <p>
+
+            Track customer engagement, purchasing activity,
+            account health and marketplace relationships
+            from one centralized workspace.
+
+        </p>
+
+    </div>
+
+
+    <div class="client-hero-actions">
+
+        <a
+            href="404-admin.html"
+            class="primary-btn"
+        >
+
+            <i class="fa-solid fa-user-plus"></i>
+
+            Add Client
+
+        </a>
+
+        <a
+            href="404-admin.html"
+            class="secondary-btn"
+        >
+
+            <i class="fa-solid fa-chart-line"></i>
+
+            Client Analytics
+
+        </a>
+
+    </div>
+
+</div>
+
+<!-- =====================================================
+     CLIENT INSIGHTS GRID
+====================================================== -->
+
+<div class="client-insights-grid">
+
+
+    <!-- CUSTOMER HEALTH -->
+
+    <div
+        class="client-panel client-health-panel"
+        data-aos="fade-up"
+    >
+
+        <div class="card-header">
+
+            <div>
+
+                <span class="card-label">
+                    CUSTOMER HEALTH
+                </span>
+
+                <h3>
+                    Client Engagement
+                </h3>
+
+            </div>
+
+            <a
+                href="404-admin.html"
+                class="view-all"
+            >
+
+                Details
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </a>
+
+        </div>
+
+
+        <div class="client-health-layout">
+
+
+            <div class="client-score-circle">
+
+                <div>
+
+                    <strong>
+                        88%
+                    </strong>
+
+                    <span>
+                        Healthy
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="client-health-details">
+
+
+                <div class="client-health-item">
+
+                    <div>
+
+                        <span>
+                            Highly Active
+                        </span>
+
+                        <strong>
+                            2,846
+                        </strong>
+
+                    </div>
+
+                    <div class="client-progress">
+
+                        <span style="width:82%;"></span>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="client-health-item">
+
+                    <div>
+
+                        <span>
+                            Regular Buyers
+                        </span>
+
+                        <strong>
+                            3,412
+                        </strong>
+
+                    </div>
+
+                    <div class="client-progress">
+
+                        <span style="width:76%;"></span>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="client-health-item">
+
+                    <div>
+
+                        <span>
+                            At Risk
+                        </span>
+
+                        <strong>
+                            486
+                        </strong>
+
+                    </div>
+
+                    <div class="client-progress warning">
+
+                        <span style="width:28%;"></span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- CLIENT SEGMENTS -->
+
+    <div
+        class="client-panel"
+        data-aos="fade-up"
+        data-aos-delay="100"
+    >
+
+        <div class="card-header">
+
+            <div>
+
+                <span class="card-label">
+                    CUSTOMER SEGMENTS
+                </span>
+
+                <h3>
+                    Client Distribution
+                </h3>
+
+            </div>
+
+        </div>
+
+
+        <div class="client-segment-list">
+
+
+            <div class="client-segment-item">
+
+                <div class="segment-icon green">
+
+                    <i class="fa-solid fa-crown"></i>
+
+                </div>
+
+                <div>
+
+                    <strong>
+                        Premium Buyers
+                    </strong>
+
+                    <span>
+                        High-value customers
+                    </span>
+
+                </div>
+
+                <b>
+                    1,284
+                </b>
+
+            </div>
+
+
+
+            <div class="client-segment-item">
+
+                <div class="segment-icon blue">
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+
+                </div>
+
+                <div>
+
+                    <strong>
+                        Regular Buyers
+                    </strong>
+
+                    <span>
+                        Frequent purchasers
+                    </span>
+
+                </div>
+
+                <b>
+                    3,412
+                </b>
+
+            </div>
+
+
+
+            <div class="client-segment-item">
+
+                <div class="segment-icon orange">
+
+                    <i class="fa-solid fa-user-clock"></i>
+
+                </div>
+
+                <div>
+
+                    <strong>
+                        New Customers
+                    </strong>
+
+                    <span>
+                        Joined recently
+                    </span>
+
+                </div>
+
+                <b>
+                    1,846
+                </b>
+
+            </div>
+
+
+
+            <div class="client-segment-item">
+
+                <div class="segment-icon purple">
+
+                    <i class="fa-solid fa-user-clock"></i>
+
+                </div>
+
+                <div>
+
+                    <strong>
+                        Inactive
+                    </strong>
+
+                    <span>
+                        Need re-engagement
+                    </span>
+
+                </div>
+
+                <b>
+                    842
+                </b>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================================
+     CLIENT DIRECTORY
+====================================================== -->
+
+<div
+    class="client-directory-card"
+    data-aos="fade-up"
+>
+
+    <div class="card-header">
+
+        <div>
+
+            <span class="card-label">
+                CLIENT DIRECTORY
+            </span>
+
+            <h3>
+                Marketplace Customers
+            </h3>
+
+        </div>
+
+        <a
+            href="404-admin.html"
+            class="view-all"
+        >
+
+            View All
+
+            <i class="fa-solid fa-arrow-right"></i>
+
+        </a>
+
+    </div>
+
+
+    <!-- CLIENT TABLE -->
+
+    <div class="client-table-wrapper">
+
+        <table class="client-table">
+
+            <thead>
+
+                <tr>
+
+                    <th>
+                        Client
+                    </th>
+
+                    <th>
+                        Location
+                    </th>
+
+                    <th>
+                        Orders
+                    </th>
+
+                    <th>
+                        Total Spend
+                    </th>
+
+                    <th>
+                        Last Activity
+                    </th>
+
+                    <th>
+                        Status
+                    </th>
+
+                    <th>
+                        Action
+                    </th>
+
+                </tr>
+
+            </thead>
+
+
+            <tbody>
+
+
+                <!-- CLIENT 1 -->
+
+                <tr>
+
+                    <td>
+
+                        <div class="client-table-user">
+
+                            <div class="client-avatar green">
+                                RS
+                            </div>
+
+                            <div>
+
+                                <strong>
+                                    Rajesh Kumar
+                                </strong>
+
+                                <span>
+                                    rajesh@example.com
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+                        Chennai
+                    </td>
+
+
+                    <td>
+                        <strong>
+                            24
+                        </strong>
+                    </td>
+
+
+                    <td>
+                        <strong>
+                            ₹18.6L
+                        </strong>
+                    </td>
+
+
+                    <td>
+                        Today
+                    </td>
+
+
+                    <td>
+
+                        <span class="client-status active">
+                            Active
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <a
+                            href="404-admin.html"
+                            class="table-action"
+                        >
+
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                        </a>
+
+                    </td>
+
+                </tr>
+
+
+
+                <!-- CLIENT 2 -->
+
+                <tr>
+
+                    <td>
+
+                        <div class="client-table-user">
+
+                            <div class="client-avatar blue">
+                                AP
+                            </div>
+
+                            <div>
+
+                                <strong>
+                                    Arun Prakash
+                                </strong>
+
+                                <span>
+                                    arun@example.com
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+                        Coimbatore
+                    </td>
+
+
+                    <td>
+                        <strong>
+                            18
+                        </strong>
+                    </td>
+
+
+                    <td>
+                        <strong>
+                            ₹12.4L
+                        </strong>
+                    </td>
+
+
+                    <td>
+                        Yesterday
+                    </td>
+
+
+                    <td>
+
+                        <span class="client-status premium">
+                            Premium
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <a
+                            href="404-admin.html"
+                            class="table-action"
+                        >
+
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                        </a>
+
+                    </td>
+
+                </tr>
+
+
+
+                <!-- CLIENT 3 -->
+
+                <tr>
+
+                    <td>
+
+                        <div class="client-table-user">
+
+                            <div class="client-avatar orange">
+                                SM
+                            </div>
+
+                            <div>
+
+                                <strong>
+                                    Suresh Mani
+                                </strong>
+
+                                <span>
+                                    suresh@example.com
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+                        Madurai
+                    </td>
+
+
+                    <td>
+                        <strong>
+                            12
+                        </strong>
+                    </td>
+
+
+                    <td>
+                        <strong>
+                            ₹8.7L
+                        </strong>
+                    </td>
+
+
+                    <td>
+                        2 days ago
+                    </td>
+
+
+                    <td>
+
+                        <span class="client-status active">
+                            Active
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <a
+                            href="404-admin.html"
+                            class="table-action"
+                        >
+
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                        </a>
+
+                    </td>
+
+                </tr>
+
+
+
+                <!-- CLIENT 4 -->
+
+                <tr>
+
+                    <td>
+
+                        <div class="client-table-user">
+
+                            <div class="client-avatar purple">
+                                PK
+                            </div>
+
+                            <div>
+
+                                <strong>
+                                    Priya Kumari
+                                </strong>
+
+                                <span>
+                                    priya@example.com
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+                        Salem
+                    </td>
+
+
+                    <td>
+                        <strong>
+                            7
+                        </strong>
+                    </td>
+
+
+                    <td>
+                        <strong>
+                            ₹4.2L
+                        </strong>
+                    </td>
+
+
+                    <td>
+                        5 days ago
+                    </td>
+
+
+                    <td>
+
+                        <span class="client-status new">
+                            New
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <a
+                            href="404-admin.html"
+                            class="table-action"
+                        >
+
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                        </a>
+
+                    </td>
+
+                </tr>
+
+
+
+                <!-- CLIENT 5 -->
+
+                <tr>
+
+                    <td>
+
+                        <div class="client-table-user">
+
+                            <div class="client-avatar gold">
+                                VN
+                            </div>
+
+                            <div>
+
+                                <strong>
+                                    Vignesh Nathan
+                                </strong>
+
+                                <span>
+                                    vignesh@example.com
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </td>
+
+
+                    <td>
+                        Thanjavur
+                    </td>
+
+
+                    <td>
+                        <strong>
+                            3
+                        </strong>
+                    </td>
+
+
+                    <td>
+                        <strong>
+                            ₹1.8L
+                        </strong>
+                    </td>
+
+
+                    <td>
+                        18 days ago
+                    </td>
+
+
+                    <td>
+
+                        <span class="client-status inactive">
+                            Inactive
+                        </span>
+
+                    </td>
+
+
+                    <td>
+
+                        <a
+                            href="404-admin.html"
+                            class="table-action"
+                        >
+
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                        </a>
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================================
+     CUSTOMER ACTIVITY + TOP CLIENTS
+====================================================== -->
+
+<div class="client-bottom-grid">
+
+
+    <!-- TOP CLIENTS -->
+
+    <div
+        class="client-panel"
+        data-aos="fade-up"
+    >
+
+        <div class="card-header">
+
+            <div>
+
+                <span class="card-label">
+                    CUSTOMER VALUE
+                </span>
+
+                <h3>
+                    Top Clients
+                </h3>
+
+            </div>
+
+            <a
+                href="404-admin.html"
+                class="view-all"
+            >
+                Reports
+            </a>
+
+        </div>
+
+
+        <div class="top-client-list">
+
+
+            <div class="top-client-item">
+
+                <span class="client-rank">
+                    01
+                </span>
+
+                <div class="client-avatar green">
+                    RK
+                </div>
+
+                <div class="top-client-info">
+
+                    <strong>
+                        Rajesh Kumar
+                    </strong>
+
+                    <span>
+                        24 completed orders
+                    </span>
+
+                </div>
+
+                <div class="top-client-value">
+
+                    <strong>
+                        ₹18.6L
+                    </strong>
+
+                    <span>
+                        Spend
+                    </span>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="top-client-item">
+
+                <span class="client-rank">
+                    02
+                </span>
+
+                <div class="client-avatar blue">
+                    AP
+                </div>
+
+                <div class="top-client-info">
+
+                    <strong>
+                        Arun Prakash
+                    </strong>
+
+                    <span>
+                        18 completed orders
+                    </span>
+
+                </div>
+
+                <div class="top-client-value">
+
+                    <strong>
+                        ₹12.4L
+                    </strong>
+
+                    <span>
+                        Spend
+                    </span>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="top-client-item">
+
+                <span class="client-rank">
+                    03
+                </span>
+
+                <div class="client-avatar orange">
+                    SM
+                </div>
+
+                <div class="top-client-info">
+
+                    <strong>
+                        Suresh Mani
+                    </strong>
+
+                    <span>
+                        12 completed orders
+                    </span>
+
+                </div>
+
+                <div class="top-client-value">
+
+                    <strong>
+                        ₹8.7L
+                    </strong>
+
+                    <span>
+                        Spend
+                    </span>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="top-client-item">
+
+                <span class="client-rank">
+                    04
+                </span>
+
+                <div class="client-avatar purple">
+                    PK
+                </div>
+
+                <div class="top-client-info">
+
+                    <strong>
+                        Priya Kumari
+                    </strong>
+
+                    <span>
+                        7 completed orders
+                    </span>
+
+                </div>
+
+                <div class="top-client-value">
+
+                    <strong>
+                        ₹4.2L
+                    </strong>
+
+                    <span>
+                        Spend
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- RECENT ACTIVITY -->
+
+    <div
+        class="client-panel"
+        data-aos="fade-up"
+        data-aos-delay="100"
+    >
+
+        <div class="card-header">
+
+            <div>
+
+                <span class="card-label">
+                    LIVE ACTIVITY
+                </span>
+
+                <h3>
+                    Recent Client Activity
+                </h3>
+
+            </div>
+
+             
+
+        </div>
+
+
+        <div class="client-activity-list">
+
+
+            <div class="client-activity-item">
+
+                <div class="activity-icon green">
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+
+                </div>
+
+                <div>
+
+                    <strong>
+                        New order completed
+                    </strong>
+
+                    <span>
+                        Rajesh Kumar · John Deere 5075E
+                    </span>
+
+                    <small>
+                        6 minutes ago
+                    </small>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="client-activity-item">
+
+                <div class="activity-icon blue">
+
+                    <i class="fa-solid fa-user-plus"></i>
+
+                </div>
+
+                <div>
+
+                    <strong>
+                        New client registered
+                    </strong>
+
+                    <span>
+                        Kavitha Farm Services
+                    </span>
+
+                    <small>
+                        18 minutes ago
+                    </small>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="client-activity-item">
+
+                <div class="activity-icon orange">
+
+                    <i class="fa-solid fa-heart"></i>
+
+                </div>
+
+                <div>
+
+                    <strong>
+                        Product added to wishlist
+                    </strong>
+
+                    <span>
+                        Arun Prakash · Tractor category
+                    </span>
+
+                    <small>
+                        32 minutes ago
+                    </small>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="client-activity-item">
+
+                <div class="activity-icon purple">
+
+                    <i class="fa-solid fa-star"></i>
+
+                </div>
+
+                <div>
+
+                    <strong>
+                        New customer review
+                    </strong>
+
+                    <span>
+                        Suresh Mani · 5 star rating
+                    </span>
+
+                    <small>
+                        54 minutes ago
+                    </small>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================================
+     CLIENT BUSINESS INSIGHTS
+====================================================== -->
+
+<div
+    class="client-insights-card"
+    data-aos="fade-up"
+>
+
+    <div class="card-header">
+
+        <div>
+
+            <span class="card-label">
+                CUSTOMER INSIGHTS
+            </span>
+
+            <h3>
+                Marketplace Customer Performance
+            </h3>
+
+        </div>
+
+        <a
+            href="404-admin.html"
+            class="view-all"
+        >
+
+            View Analytics
+
+            <i class="fa-solid fa-arrow-right"></i>
+
+        </a>
+
+    </div>
+
+
+    <div class="client-performance-grid">
+
+
+        <div class="client-performance-box">
+
+            <span>
+                CUSTOMER REVENUE
+            </span>
+
+            <strong>
+                ₹3.42Cr
+            </strong>
+
+            <small>
+
+                <i class="fa-solid fa-arrow-up"></i>
+
+                16.8% this month
+
+            </small>
+
+        </div>
+
+
+
+        <div class="client-performance-box">
+
+            <span>
+                AVG. ORDER VALUE
+            </span>
+
+            <strong>
+                ₹4.86L
+            </strong>
+
+            <small>
+
+                <i class="fa-solid fa-arrow-up"></i>
+
+                7.4% from last month
+
+            </small>
+
+        </div>
+
+
+
+        <div class="client-performance-box">
+
+            <span>
+                REPEAT PURCHASE
+            </span>
+
+            <strong>
+                64.8%
+            </strong>
+
+            <small>
+
+                <i class="fa-solid fa-arrow-up"></i>
+
+                5.6% this month
+
+            </small>
+
+        </div>
+
+
+
+        <div class="client-performance-box">
+
+            <span>
+                CUSTOMER RATING
+            </span>
+
+            <strong>
+                4.8/5
+            </strong>
+
+            <small>
+
+                <i class="fa-solid fa-star"></i>
+
+                Excellent satisfaction score
+
+            </small>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================================
+     CLIENT COMMUNICATION
+====================================================== -->
+
+<div
+    class="client-communication-card"
+    data-aos="fade-up"
+>
+
+    <div class="communication-content">
+
+        <div class="communication-icon">
+
+            <i class="fa-solid fa-comments"></i>
+
+        </div>
+
+        <div>
+
+            <span class="card-label">
+                CUSTOMER ENGAGEMENT
+            </span>
+
+            <h3>
+                Keep your clients connected.
+            </h3>
+
+            <p>
+                Review customer feedback, send marketplace
+                announcements and manage client communication
+                from the admin workspace.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="communication-actions">
+
+        <a
+            href="404-admin.html"
+            class="primary-btn"
+        >
+
+            <i class="fa-solid fa-paper-plane"></i>
+
+            Send Announcement
+
+        </a>
+
+        <a
+            href="404-admin.html"
+            class="secondary-btn"
+        >
+
+            View Feedback
+
+            <i class="fa-solid fa-arrow-right"></i>
+
+        </a>
+
+    </div>
+
+</div>
+
+
+</section>
+
+    
+
+        </main>
+
+    </div>
+
+
+
+    <!-- =========================================================
+         JAVASCRIPT
+    ========================================================== -->
+
+    <script src="admin.js"></script>
+
+</body>
+
+</html>

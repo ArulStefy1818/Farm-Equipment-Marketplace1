@@ -1,0 +1,1238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Stackly Farm Equipment Marketplace Admin Dashboard"
+    >
+
+    <title>
+        Stackly | Admin Dashboard
+    </title>
+
+
+    <!-- =========================================================
+         GOOGLE FONTS
+    ========================================================== -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <!-- =========================================================
+         FONT AWESOME
+    ========================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    >
+
+
+    <!-- =========================================================
+         CSS
+    ========================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="admin.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================================================
+         MOBILE OVERLAY
+    ========================================================== -->
+
+    <div
+        class="sidebar-overlay"
+        id="sidebarOverlay"
+    ></div>
+
+
+
+    <!-- =========================================================
+         ADMIN LAYOUT
+    ========================================================== -->
+
+    <div class="admin-layout">
+
+
+        <!-- =====================================================
+             SIDEBAR
+        ====================================================== -->
+
+        <aside
+            class="admin-sidebar"
+            id="adminSidebar"
+        >
+
+
+            <!-- LOGO -->
+
+            <div class="sidebar-logo">
+
+                <a
+                    href="admin.html"
+                    class="admin-logo"
+                >
+
+                    <img
+                        src="Stackly-logo-Blue.webp"
+                        alt="Stackly Logo"
+                    >
+
+                </a>
+
+
+                <!-- MOBILE CLOSE -->
+
+                <button
+    type="button"
+    class="sidebar-close"
+    id="sidebarClose"
+    aria-label="Close menu"
+>
+    <i class="fa-solid fa-xmark"></i>
+</button>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 ADMIN PROFILE
+            ================================================== -->
+
+            <div class="admin-profile">
+
+                <div class="admin-avatar">
+
+                    <i class="fa-solid fa-user-shield"></i>
+
+                </div>
+
+                <div>
+
+                    <strong>
+                        Administrator
+                    </strong>
+
+                    <span>
+                        Marketplace Admin
+                    </span>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 SIDEBAR NAVIGATION
+            ================================================== -->
+
+            <nav class="sidebar-nav">
+
+
+                <p class="nav-title">
+                    MAIN MENU
+                </p>
+
+
+                <a
+                    href="admin.html"
+                    class="sidebar-link active"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-chart-pie"></i>
+
+                    </span>
+
+                    <span>
+                        Dashboard
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="admin-equipment.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-tractor"></i>
+
+                    </span>
+
+                    <span>
+                        Equipment
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="admin-sellers.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-store"></i>
+
+                    </span>
+
+                    <span>
+                        Sellers
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="admin-clients.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-users"></i>
+
+                    </span>
+
+                    <span>
+                        Clients
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="admin-orders.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-cart-shopping"></i>
+
+                    </span>
+
+                    <span>
+                        Orders
+                    </span>
+
+                </a>
+
+ 
+                <p class="nav-title second-title">
+                    MANAGEMENT
+                </p>
+
+
+                <a
+                    href="admin-requests.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-clipboard-list"></i>
+
+                    </span>
+
+                    <span>
+                        Requests
+                    </span>
+
+                    <span class="nav-badge">
+                        8
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="admin-notifications.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-regular fa-bell"></i>
+
+                    </span>
+
+                    <span>
+                        Notifications
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="admin-settings.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-gear"></i>
+
+                    </span>
+
+                    <span>
+                        Settings
+                    </span>
+
+                </a>
+
+            </nav>
+
+
+
+            <!-- =================================================
+                 SIDEBAR BOTTOM
+            ================================================== -->
+
+            <div class="sidebar-bottom">
+
+                <!-- EXIT -->
+
+                <button
+                    type="button"
+                    class="sidebar-exit"
+                    id="logoutButton"
+                >
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    <span>
+                        Logout
+                    </span>
+
+                </button>
+
+            </div>
+
+        </aside>
+
+
+
+        <!-- =====================================================
+             MAIN CONTENT
+        ====================================================== -->
+
+        <main class="admin-main">
+
+
+            <!-- =================================================
+                 TOPBAR
+            ================================================== -->
+
+            <header class="admin-topbar">
+
+
+                <!-- MOBILE HAMBURGER -->
+
+                <button
+    type="button"
+    class="hamburger"
+    id="hamburger"
+    aria-label="Open menu"
+>
+    <i class="fa-solid fa-bars"></i>
+</button>
+
+
+                <!-- PAGE TITLE -->
+
+                <div class="topbar-title">
+
+                    <span>
+                        FARM EQUIPMENT MARKETPLACE
+                    </span>
+
+                    <h1>
+                        Admin Dashboard
+                    </h1>
+
+                </div>
+
+
+
+                <!-- =================================================
+                     TOP RIGHT
+                ================================================== -->
+
+                <div class="topbar-right">
+
+
+                    <!-- NOTIFICATION -->
+
+                    <a
+    href="404-admin.html"
+    class="topbar-icon"
+    title="Notifications"
+>
+    <i class="fa-regular fa-bell"></i>
+    <span class="notification-dot"></span>
+</a>
+
+
+
+                    <!-- EMAIL -->
+
+                    <div class="user-email">
+
+                        <div class="email-avatar">
+
+                            <i class="fa-regular fa-user"></i>
+
+                        </div>
+
+                        <div class="email-info">
+
+                            <span>
+                                Logged in as
+                            </span>
+
+                            <strong
+                                id="adminEmail"
+                            >
+                                admin@example.com
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+
+
+            <!-- =================================================
+                 DASHBOARD CONTENT
+            ================================================== -->
+
+            <section class="dashboard-content">
+
+
+                <!-- =================================================
+                     WELCOME
+                ================================================== -->
+
+                <div class="welcome-section">
+
+                    <div>
+
+                        <span class="section-label">
+
+                            <i class="fa-solid fa-seedling"></i>
+
+                            MARKETPLACE OVERVIEW
+
+                        </span>
+
+                        <h2>
+                            Manage your
+                            <strong>
+                                farm marketplace.
+                            </strong>
+                        </h2>
+
+                        <p>
+                            Monitor equipment, sellers,
+                            customers and marketplace activity
+                            from one place.
+                        </p>
+
+                    </div>
+
+
+                    <a
+                        href="404-admin.html"
+                        class="primary-btn"
+                    >
+
+                        <i class="fa-solid fa-plus"></i>
+
+                        Add Equipment
+
+                    </a>
+
+                </div>
+
+                <!-- =================================================
+                     CONTENT GRID
+                ================================================== -->
+
+                <div class="dashboard-grid">
+
+
+                    <!-- =================================================
+                         RECENT EQUIPMENT
+                    ================================================== -->
+
+                    <div class="dashboard-card equipment-card">
+
+
+                        <div class="card-header">
+
+                            <div>
+
+                                <span class="card-label">
+                                    EQUIPMENT
+                                </span>
+
+                                <h3>
+                                    Recent Listings
+                                </h3>
+
+                            </div>
+
+
+                            <a
+                                href="404-admin.html"
+                                class="view-all"
+                            >
+
+                                View All
+
+                                <i class="fa-solid fa-arrow-right"></i>
+
+                            </a>
+
+                        </div>
+
+
+
+                        <div class="equipment-list">
+
+
+                            <!-- ITEM -->
+
+                            <div class="equipment-item">
+
+                                <div class="equipment-image">
+
+                                    <i class="fa-solid fa-tractor"></i>
+
+                                </div>
+
+                                <div class="equipment-info">
+
+                                    <strong>
+                                        John Deere 5075E
+                                    </strong>
+
+                                    <span>
+                                        Tractor · Chennai
+                                    </span>
+
+                                </div>
+
+                                <div class="equipment-price">
+
+                                    <strong>
+                                        ₹8.25L
+                                    </strong>
+
+                                    <span class="status approved">
+                                        Approved
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+
+                            <!-- ITEM -->
+
+                            <div class="equipment-item">
+
+                                <div class="equipment-image">
+
+                                    <i class="fa-solid fa-truck"></i>
+
+                                </div>
+
+                                <div class="equipment-info">
+
+                                    <strong>
+                                        Mahindra 575 DI
+                                    </strong>
+
+                                    <span>
+                                        Tractor · Coimbatore
+                                    </span>
+
+                                </div>
+
+                                <div class="equipment-price">
+
+                                    <strong>
+                                        ₹7.80L
+                                    </strong>
+
+                                    <span class="status pending">
+                                        Pending
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+
+                            <!-- ITEM -->
+
+                            <div class="equipment-item">
+
+                                <div class="equipment-image">
+
+                                    <i class="fa-solid fa-wheat-awn"></i>
+
+                                </div>
+
+                                <div class="equipment-info">
+
+                                    <strong>
+                                        Paddy Harvester
+                                    </strong>
+
+                                    <span>
+                                        Harvester · Thanjavur
+                                    </span>
+
+                                </div>
+
+                                <div class="equipment-price">
+
+                                    <strong>
+                                        ₹14.50L
+                                    </strong>
+
+                                    <span class="status approved">
+                                        Approved
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+
+
+                            <!-- ITEM -->
+
+                            <div class="equipment-item">
+
+                                <div class="equipment-image">
+
+                                    <i class="fa-solid fa-gears"></i>
+
+                                </div>
+
+                                <div class="equipment-info">
+
+                                    <strong>
+                                        Rotary Tiller
+                                    </strong>
+
+                                    <span>
+                                        Implement · Madurai
+                                    </span>
+
+                                </div>
+
+                                <div class="equipment-price">
+
+                                    <strong>
+                                        ₹1.85L
+                                    </strong>
+
+                                    <span class="status review">
+                                        Review
+                                    </span>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- =================================================
+                         ACTIVITY
+                    ================================================== -->
+
+                    <div class="dashboard-card activity-card">
+
+
+                        <div class="card-header">
+
+                            <div>
+
+                                <span class="card-label">
+                                    ACTIVITY
+                                </span>
+
+                                <h3>
+                                    Recent Activity
+                                </h3>
+
+                            </div>
+
+                            <button
+                                type="button"
+                                class="more-btn"
+                            >
+
+                                <i class="fa-solid fa-ellipsis"></i>
+
+                            </button>
+
+                        </div>
+
+
+
+                        <div class="activity-list">
+
+
+                            <div class="activity-item">
+
+                                <div class="activity-icon green">
+
+                                    <i class="fa-solid fa-plus"></i>
+
+                                </div>
+
+                                <div>
+
+                                    <strong>
+                                        New equipment listed
+                                    </strong>
+
+                                    <span>
+                                        John Deere 5075E
+                                    </span>
+
+                                    <small>
+                                        12 minutes ago
+                                    </small>
+
+                                </div>
+
+                            </div>
+
+
+
+                            <div class="activity-item">
+
+                                <div class="activity-icon gold">
+
+                                    <i class="fa-solid fa-user-plus"></i>
+
+                                </div>
+
+                                <div>
+
+                                    <strong>
+                                        New seller registered
+                                    </strong>
+
+                                    <span>
+                                        Green Valley Farms
+                                    </span>
+
+                                    <small>
+                                        38 minutes ago
+                                    </small>
+
+                                </div>
+
+                            </div>
+
+
+
+                            <div class="activity-item">
+
+                                <div class="activity-icon blue">
+
+                                    <i class="fa-solid fa-cart-check"></i>
+
+                                </div>
+
+                                <div>
+
+                                    <strong>
+                                        Order completed
+                                    </strong>
+
+                                    <span>
+                                        Order #STK-2841
+                                    </span>
+
+                                    <small>
+                                        1 hour ago
+                                    </small>
+
+                                </div>
+
+                            </div>
+
+
+
+                            <div class="activity-item">
+
+                                <div class="activity-icon orange">
+
+                                    <i class="fa-solid fa-file-circle-check"></i>
+
+                                </div>
+
+                                <div>
+
+                                    <strong>
+                                        Seller verification
+                                    </strong>
+
+                                    <span>
+                                        Tamil Agro Machines
+                                    </span>
+
+                                    <small>
+                                        2 hours ago
+                                    </small>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- =================================================
+                     QUICK ACTIONS
+                ================================================== -->
+
+                <div class="dashboard-card quick-card">
+
+
+                    <div class="card-header">
+
+                        <div>
+
+                            <span class="card-label">
+                                QUICK ACTIONS
+                            </span>
+
+                            <h3>
+                                Marketplace Management
+                            </h3>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="quick-actions">
+
+
+                        <a
+                            href="404-admin.html"
+                            class="quick-action"
+                        >
+
+                            <span>
+
+                                <i class="fa-solid fa-tractor"></i>
+
+                            </span>
+
+                            <div>
+
+                                <strong>
+                                    Manage Equipment
+                                </strong>
+
+                                <small>
+                                    Review and update listings
+                                </small>
+
+                            </div>
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </a>
+
+
+
+                        <a
+                            href="404-admin.html"
+                            class="quick-action"
+                        >
+
+                            <span>
+
+                                <i class="fa-solid fa-store"></i>
+
+                            </span>
+
+                            <div>
+
+                                <strong>
+                                    Manage Sellers
+                                </strong>
+
+                                <small>
+                                    Verify marketplace sellers
+                                </small>
+
+                            </div>
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </a>
+
+
+
+                        <a
+                            href="404-admin.html"
+                            class="quick-action"
+                        >
+
+                            <span>
+
+                                <i class="fa-solid fa-cart-shopping"></i>
+
+                            </span>
+
+                            <div>
+
+                                <strong>
+                                    View Orders
+                                </strong>
+
+                                <small>
+                                    Track marketplace orders
+                                </small>
+
+                            </div>
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </a>
+
+
+
+                        <a
+                            href="404-admin.html"
+                            class="quick-action"
+                        >
+
+                            <span>
+
+                                <i class="fa-solid fa-clipboard-check"></i>
+
+                            </span>
+
+                            <div>
+
+                                <strong>
+                                    Pending Requests
+                                </strong>
+
+                                <small>
+                                    8 requests need attention
+                                </small>
+
+                            </div>
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- =========================================================
+     MARKETPLACE PERFORMANCE
+========================================================== -->
+
+<div class="dashboard-card performance-card">
+
+
+<div class="card-header">
+
+    <div>
+
+        <span class="card-label">
+            PERFORMANCE
+        </span>
+
+        <h3>
+            Marketplace Overview
+        </h3>
+
+    </div>
+
+    <a
+        href="404-admin.html"
+        class="view-all"
+    >
+
+        View Reports
+
+        <i class="fa-solid fa-arrow-right"></i>
+
+    </a>
+
+</div>
+
+
+<div class="performance-content">
+
+
+    <!-- =================================================
+         PERFORMANCE STAT
+    ================================================== -->
+
+    <div class="performance-stat">
+
+        <div class="performance-stat-top">
+
+            <div class="performance-icon green">
+                <i class="fa-solid fa-chart-line"></i>
+            </div>
+
+            <span class="performance-growth">
+                +18.6%
+            </span>
+
+        </div>
+
+        <span class="performance-label">
+            Monthly Sales
+        </span>
+
+        <strong class="performance-value">
+            ₹48.6L
+        </strong>
+
+        <small>
+            Compared with last month
+        </small>
+
+    </div>
+
+
+    <!-- =================================================
+         PERFORMANCE STAT
+    ================================================== -->
+
+    <div class="performance-stat">
+
+        <div class="performance-stat-top">
+
+            <div class="performance-icon blue">
+                <i class="fa-solid fa-users"></i>
+            </div>
+
+            <span class="performance-growth">
+                +12.4%
+            </span>
+
+        </div>
+
+        <span class="performance-label">
+            Active Customers
+        </span>
+
+        <strong class="performance-value">
+            2,846
+        </strong>
+
+        <small>
+            New customers this month
+        </small>
+
+    </div>
+
+
+    <!-- =================================================
+         PERFORMANCE STAT
+    ================================================== -->
+
+    <div class="performance-stat">
+
+        <div class="performance-stat-top">
+
+            <div class="performance-icon gold">
+                <i class="fa-solid fa-store"></i>
+            </div>
+
+            <span class="performance-growth">
+                +8.2%
+            </span>
+
+        </div>
+
+        <span class="performance-label">
+            Active Sellers
+        </span>
+
+        <strong class="performance-value">
+            486
+        </strong>
+
+        <small>
+            Verified marketplace sellers
+        </small>
+
+    </div>
+
+
+    <!-- =================================================
+         PERFORMANCE STAT
+    ================================================== -->
+
+    <div class="performance-stat">
+
+        <div class="performance-stat-top">
+
+            <div class="performance-icon orange">
+                <i class="fa-solid fa-cart-shopping"></i>
+            </div>
+
+            <span class="performance-growth">
+                +15.8%
+            </span>
+
+        </div>
+
+        <span class="performance-label">
+            Completed Orders
+        </span>
+
+        <strong class="performance-value">
+            1,284
+        </strong>
+
+        <small>
+            Orders completed this month
+        </small>
+
+    </div>
+
+</div>
+
+
+<!-- =================================================
+     SALES PROGRESS
+================================================== -->
+
+<div class="performance-progress-section">
+
+    <div class="progress-heading">
+
+        <div>
+
+            <span>
+                SALES TARGET
+            </span>
+
+            <strong>
+                Monthly Revenue Goal
+            </strong>
+
+        </div>
+
+        <b>
+            82%
+        </b>
+
+    </div>
+
+
+    <div class="progress-bar">
+
+        <span
+            style="width:82%;"
+        ></span>
+
+    </div>
+
+
+    <div class="progress-footer">
+
+        <span>
+            ₹48.6L achieved
+        </span>
+
+        <span>
+            Target ₹60L
+        </span>
+
+    </div>
+
+</div>
+
+
+</div>
+
+
+            </section>
+
+            
+
+        </main>
+
+    </div>
+
+
+
+    <!-- =========================================================
+         JAVASCRIPT
+    ========================================================== -->
+
+    <script src="admin.js"></script>
+
+</body>
+
+</html>

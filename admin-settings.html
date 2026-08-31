@@ -1,0 +1,1344 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Stackly Farm Equipment Marketplace Admin Dashboard"
+    >
+
+    <title>
+        Stackly | Admin Dashboard
+    </title>
+
+
+    <!-- =========================================================
+         GOOGLE FONTS
+    ========================================================== -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <!-- =========================================================
+         FONT AWESOME
+    ========================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    >
+
+
+    <!-- =========================================================
+         CSS
+    ========================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="admin.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================================================
+         MOBILE OVERLAY
+    ========================================================== -->
+
+    <div
+        class="sidebar-overlay"
+        id="sidebarOverlay"
+    ></div>
+
+
+
+    <!-- =========================================================
+         ADMIN LAYOUT
+    ========================================================== -->
+
+    <div class="admin-layout">
+
+
+        <!-- =====================================================
+             SIDEBAR
+        ====================================================== -->
+
+        <aside
+            class="admin-sidebar"
+            id="adminSidebar"
+        >
+
+
+            <!-- LOGO -->
+
+            <div class="sidebar-logo">
+
+                <a
+                    href="admin.html"
+                    class="admin-logo"
+                >
+
+                    <img
+                        src="Stackly-logo-Blue.webp"
+                        alt="Stackly Logo"
+                    >
+
+                </a>
+
+
+                <!-- MOBILE CLOSE -->
+
+                <button
+    type="button"
+    class="sidebar-close"
+    id="sidebarClose"
+    aria-label="Close menu"
+>
+    <i class="fa-solid fa-xmark"></i>
+</button>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 ADMIN PROFILE
+            ================================================== -->
+
+            <div class="admin-profile">
+
+                <div class="admin-avatar">
+
+                    <i class="fa-solid fa-user-shield"></i>
+
+                </div>
+
+                <div>
+
+                    <strong>
+                        Administrator
+                    </strong>
+
+                    <span>
+                        Marketplace Admin
+                    </span>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 SIDEBAR NAVIGATION
+            ================================================== -->
+
+            <nav class="sidebar-nav">
+
+
+                <p class="nav-title">
+                    MAIN MENU
+                </p>
+
+
+                <a
+                    href="admin.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-chart-pie"></i>
+
+                    </span>
+
+                    <span>
+                        Dashboard
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="admin-equipment.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-tractor"></i>
+
+                    </span>
+
+                    <span>
+                        Equipment
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="admin-sellers.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-store"></i>
+
+                    </span>
+
+                    <span>
+                        Sellers
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="admin-clients.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-users"></i>
+
+                    </span>
+
+                    <span>
+                        Clients
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="admin-orders.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-cart-shopping"></i>
+
+                    </span>
+
+                    <span>
+                        Orders
+                    </span>
+
+                </a>
+
+ 
+                <p class="nav-title second-title">
+                    MANAGEMENT
+                </p>
+
+
+                <a
+                    href="admin-requests.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-clipboard-list"></i>
+
+                    </span>
+
+                    <span>
+                        Requests
+                    </span>
+
+                    <span class="nav-badge">
+                        8
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="admin-notifications.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-regular fa-bell"></i>
+
+                    </span>
+
+                    <span>
+                        Notifications
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="admin-settings.html"
+                    class="sidebar-link active"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-gear"></i>
+
+                    </span>
+
+                    <span>
+                        Settings
+                    </span>
+
+                </a>
+
+            </nav>
+
+
+
+            <!-- =================================================
+                 SIDEBAR BOTTOM
+            ================================================== -->
+
+            <div class="sidebar-bottom">
+
+                <!-- EXIT -->
+
+                <button
+                    type="button"
+                    class="sidebar-exit"
+                    id="logoutButton"
+                >
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    <span>
+                        Logout
+                    </span>
+
+                </button>
+
+            </div>
+
+        </aside>
+
+
+
+        <!-- =====================================================
+             MAIN CONTENT
+        ====================================================== -->
+
+        <main class="admin-main">
+
+
+            <!-- =================================================
+                 TOPBAR
+            ================================================== -->
+
+            <header class="admin-topbar">
+
+
+                <!-- MOBILE HAMBURGER -->
+
+                <button
+    type="button"
+    class="hamburger"
+    id="hamburger"
+    aria-label="Open menu"
+>
+    <i class="fa-solid fa-bars"></i>
+</button>
+
+
+                <!-- PAGE TITLE -->
+
+                <div class="topbar-title">
+
+                    <span>
+                        FARM EQUIPMENT MARKETPLACE
+                    </span>
+
+                    <h1>
+                        Admin Dashboard
+                    </h1>
+
+                </div>
+
+
+
+                <!-- =================================================
+                     TOP RIGHT
+                ================================================== -->
+
+                <div class="topbar-right">
+
+
+                    <!-- NOTIFICATION -->
+
+                    <a
+    href="404-admin.html"
+    class="topbar-icon"
+    title="Notifications"
+>
+    <i class="fa-regular fa-bell"></i>
+    <span class="notification-dot"></span>
+</a>
+
+
+
+                    <!-- EMAIL -->
+
+                    <div class="user-email">
+
+                        <div class="email-avatar">
+
+                            <i class="fa-regular fa-user"></i>
+
+                        </div>
+
+                        <div class="email-info">
+
+                            <span>
+                                Logged in as
+                            </span>
+
+                            <strong
+                                id="adminEmail"
+                            >
+                                admin@example.com
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+
+
+<section class="admin-settings-page">
+
+
+    <!-- =====================================================
+         SETTINGS HERO
+    ====================================================== -->
+
+    <div class="admin-settings-hero">
+
+        <div class="admin-settings-hero-content">
+
+            <span class="admin-settings-label">
+
+                <i class="fa-solid fa-sliders"></i>
+
+                ADMIN SETTINGS
+
+            </span>
+
+            <h1>
+                Manage your
+                <strong>notification preferences.</strong>
+            </h1>
+
+            <p>
+                Control marketplace alerts, email updates, system
+                notifications and important activity from one place.
+            </p>
+
+        </div>
+
+        <div class="admin-settings-hero-icon">
+
+            <i class="fa-solid fa-gear"></i>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =====================================================
+         SETTINGS OVERVIEW
+    ====================================================== -->
+
+    <div class="admin-settings-overview">
+
+
+        <div class="admin-settings-overview-card">
+
+            <div class="admin-settings-overview-icon settings-green">
+
+                <i class="fa-solid fa-bell"></i>
+
+            </div>
+
+            <div>
+
+                <span>ACTIVE ALERTS</span>
+
+                <strong>18</strong>
+
+                <small>Currently enabled</small>
+
+            </div>
+
+        </div>
+
+
+        <div class="admin-settings-overview-card">
+
+            <div class="admin-settings-overview-icon settings-yellow">
+
+                <i class="fa-solid fa-envelope"></i>
+
+            </div>
+
+            <div>
+
+                <span>EMAIL ALERTS</span>
+
+                <strong>12</strong>
+
+                <small>Notification types</small>
+
+            </div>
+
+        </div>
+
+
+        <div class="admin-settings-overview-card">
+
+            <div class="admin-settings-overview-icon settings-blue">
+
+                <i class="fa-solid fa-mobile-screen"></i>
+
+            </div>
+
+            <div>
+
+                <span>PUSH ALERTS</span>
+
+                <strong>08</strong>
+
+                <small>Mobile notifications</small>
+
+            </div>
+
+        </div>
+
+
+        <div class="admin-settings-overview-card">
+
+            <div class="admin-settings-overview-icon settings-red">
+
+                <i class="fa-solid fa-shield-halved"></i>
+
+            </div>
+
+            <div>
+
+                <span>SECURITY ALERTS</span>
+
+                <strong>04</strong>
+
+                <small>Critical notifications</small>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+
+
+    <!-- =====================================================
+         MAIN SETTINGS GRID
+    ====================================================== -->
+
+    <div class="admin-settings-main-grid">
+
+
+        <!-- =================================================
+             NOTIFICATION PREFERENCES
+        ================================================== -->
+
+        <div class="admin-settings-card">
+
+            <div class="admin-settings-card-header">
+
+                <div>
+
+                    <span class="admin-settings-card-label">
+                        NOTIFICATION PREFERENCES
+                    </span>
+
+                    <h2>
+                        Alert Categories
+                    </h2>
+
+                </div>
+
+                <div class="admin-settings-header-icon">
+
+                    <i class="fa-solid fa-bell"></i>
+
+                </div>
+
+            </div>
+
+
+            <div class="admin-settings-option-list">
+
+
+                <div class="admin-settings-option">
+
+                    <div class="admin-settings-option-icon settings-green">
+
+                        <i class="fa-solid fa-tractor"></i>
+
+                    </div>
+
+                    <div class="admin-settings-option-content">
+
+                        <strong>
+                            Equipment Updates
+                        </strong>
+
+                        <span>
+                            Get alerts for equipment approvals,
+                            listings and verification.
+                        </span>
+
+                    </div>
+
+                    <label class="admin-settings-switch">
+
+                        <input type="checkbox" checked>
+
+                        <span></span>
+
+                    </label>
+
+                </div>
+
+
+
+                <div class="admin-settings-option">
+
+                    <div class="admin-settings-option-icon settings-blue">
+
+                        <i class="fa-solid fa-store"></i>
+
+                    </div>
+
+                    <div class="admin-settings-option-content">
+
+                        <strong>
+                            Seller Activity
+                        </strong>
+
+                        <span>
+                            Receive notifications for seller
+                            applications and approvals.
+                        </span>
+
+                    </div>
+
+                    <label class="admin-settings-switch">
+
+                        <input type="checkbox" checked>
+
+                        <span></span>
+
+                    </label>
+
+                </div>
+
+
+
+                <div class="admin-settings-option">
+
+                    <div class="admin-settings-option-icon settings-yellow">
+
+                        <i class="fa-solid fa-cart-shopping"></i>
+
+                    </div>
+
+                    <div class="admin-settings-option-content">
+
+                        <strong>
+                            Order Updates
+                        </strong>
+
+                        <span>
+                            Get notified about new orders,
+                            cancellations and status changes.
+                        </span>
+
+                    </div>
+
+                    <label class="admin-settings-switch">
+
+                        <input type="checkbox" checked>
+
+                        <span></span>
+
+                    </label>
+
+                </div>
+
+
+
+                <div class="admin-settings-option">
+
+                    <div class="admin-settings-option-icon settings-red">
+
+                        <i class="fa-solid fa-triangle-exclamation"></i>
+
+                    </div>
+
+                    <div class="admin-settings-option-content">
+
+                        <strong>
+                            Critical Alerts
+                        </strong>
+
+                        <span>
+                            Receive immediate alerts for urgent
+                            marketplace events.
+                        </span>
+
+                    </div>
+
+                    <label class="admin-settings-switch">
+
+                        <input type="checkbox" checked>
+
+                        <span></span>
+
+                    </label>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+
+
+        <!-- =================================================
+             DELIVERY CHANNELS
+        ================================================== -->
+
+        <div class="admin-settings-card">
+
+            <div class="admin-settings-card-header">
+
+                <div>
+
+                    <span class="admin-settings-card-label">
+                        DELIVERY CHANNELS
+                    </span>
+
+                    <h2>
+                        Notification Methods
+                    </h2>
+
+                </div>
+
+                <div class="admin-settings-header-icon">
+
+                    <i class="fa-solid fa-paper-plane"></i>
+
+                </div>
+
+            </div>
+
+
+            <div class="admin-settings-channel-list">
+
+
+                <div class="admin-settings-channel">
+
+                    <div class="admin-settings-channel-icon settings-green">
+
+                        <i class="fa-solid fa-envelope"></i>
+
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            Email Notifications
+                        </strong>
+
+                        <span>
+                            admin@stackly.com
+                        </span>
+
+                    </div>
+
+                    <label class="admin-settings-switch">
+
+                        <input type="checkbox" checked>
+
+                        <span></span>
+
+                    </label>
+
+                </div>
+
+
+
+                <div class="admin-settings-channel">
+
+                    <div class="admin-settings-channel-icon settings-blue">
+
+                        <i class="fa-solid fa-mobile-screen"></i>
+
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            Push Notifications
+                        </strong>
+
+                        <span>
+                            Browser and mobile alerts
+                        </span>
+
+                    </div>
+
+                    <label class="admin-settings-switch">
+
+                        <input type="checkbox" checked>
+
+                        <span></span>
+
+                    </label>
+
+                </div>
+
+
+
+                <div class="admin-settings-channel">
+
+                    <div class="admin-settings-channel-icon settings-yellow">
+
+                        <i class="fa-solid fa-comment-sms"></i>
+
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            SMS Notifications
+                        </strong>
+
+                        <span>
+                            Important alerts only
+                        </span>
+
+                    </div>
+
+                    <label class="admin-settings-switch">
+
+                        <input type="checkbox">
+
+                        <span></span>
+
+                    </label>
+
+                </div>
+
+
+
+                <div class="admin-settings-channel">
+
+                    <div class="admin-settings-channel-icon settings-red">
+
+                        <i class="fa-solid fa-phone"></i>
+
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            Emergency Alerts
+                        </strong>
+
+                        <span>
+                            Critical marketplace events
+                        </span>
+
+                    </div>
+
+                    <label class="admin-settings-switch">
+
+                        <input type="checkbox" checked>
+
+                        <span></span>
+
+                    </label>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =====================================================
+         MARKETPLACE ALERT SETTINGS
+    ====================================================== -->
+
+    <div class="admin-settings-card admin-settings-full-card">
+
+        <div class="admin-settings-card-header">
+
+            <div>
+
+                <span class="admin-settings-card-label">
+                    MARKETPLACE MANAGEMENT
+                </span>
+
+                <h2>
+                    Marketplace Alert Settings
+                </h2>
+
+            </div>
+
+            <div class="admin-settings-header-icon">
+
+                <i class="fa-solid fa-store"></i>
+
+            </div>
+
+        </div>
+
+
+        <div class="admin-settings-alert-grid">
+
+
+            <div class="admin-settings-alert-box">
+
+                <div class="admin-settings-alert-box-icon settings-green">
+
+                    <i class="fa-solid fa-user-plus"></i>
+
+                </div>
+
+                <div>
+
+                    <strong>
+                        New Customer Registration
+                    </strong>
+
+                    <span>
+                        Notify administrators when a new
+                        customer joins the marketplace.
+                    </span>
+
+                </div>
+
+                <label class="admin-settings-switch">
+
+                    <input type="checkbox" checked>
+
+                    <span></span>
+
+                </label>
+
+            </div>
+
+
+
+            <div class="admin-settings-alert-box">
+
+                <div class="admin-settings-alert-box-icon settings-blue">
+
+                    <i class="fa-solid fa-file-circle-check"></i>
+
+                </div>
+
+                <div>
+
+                    <strong>
+                        Seller Verification
+                    </strong>
+
+                    <span>
+                        Receive alerts when seller documents
+                        require verification.
+                    </span>
+
+                </div>
+
+                <label class="admin-settings-switch">
+
+                    <input type="checkbox" checked>
+
+                    <span></span>
+
+                </label>
+
+            </div>
+
+
+
+            <div class="admin-settings-alert-box">
+
+                <div class="admin-settings-alert-box-icon settings-yellow">
+
+                    <i class="fa-solid fa-credit-card"></i>
+
+                </div>
+
+                <div>
+
+                    <strong>
+                        Payment Updates
+                    </strong>
+
+                    <span>
+                        Get notifications for successful,
+                        failed and pending payments.
+                    </span>
+
+                </div>
+
+                <label class="admin-settings-switch">
+
+                    <input type="checkbox" checked>
+
+                    <span></span>
+
+                </label>
+
+            </div>
+
+
+
+            <div class="admin-settings-alert-box">
+
+                <div class="admin-settings-alert-box-icon settings-red">
+
+                    <i class="fa-solid fa-headset"></i>
+
+                </div>
+
+                <div>
+
+                    <strong>
+                        Support Requests
+                    </strong>
+
+                    <span>
+                        Notify administrators about new
+                        customer support requests.
+                    </span>
+
+                </div>
+
+                <label class="admin-settings-switch">
+
+                    <input type="checkbox">
+
+                    <span></span>
+
+                </label>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =====================================================
+         EMAIL DIGEST SETTINGS
+    ====================================================== -->
+
+    <div class="admin-settings-main-grid">
+
+
+        <div class="admin-settings-card">
+
+            <div class="admin-settings-card-header">
+
+                <div>
+
+                    <span class="admin-settings-card-label">
+                        EMAIL MANAGEMENT
+                    </span>
+
+                    <h2>
+                        Email Digest
+                    </h2>
+
+                </div>
+
+                <div class="admin-settings-header-icon">
+
+                    <i class="fa-solid fa-envelope-open-text"></i>
+
+                </div>
+
+            </div>
+
+
+            <div class="admin-settings-form-group">
+
+                <label>
+                    Digest Frequency
+                </label>
+
+                <select>
+
+                    <option>Every day</option>
+
+                    <option>Every week</option>
+
+                    <option>Every month</option>
+
+                    <option>Never</option>
+
+                </select>
+
+            </div>
+
+
+            <div class="admin-settings-form-group">
+
+                <label>
+                    Delivery Time
+                </label>
+
+                <select>
+
+                    <option>09:00 AM</option>
+
+                    <option>12:00 PM</option>
+
+                    <option>06:00 PM</option>
+
+                    <option>09:00 PM</option>
+
+                </select>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- =================================================
+             QUIET HOURS
+        ================================================== -->
+
+        <div class="admin-settings-card">
+
+            <div class="admin-settings-card-header">
+
+                <div>
+
+                    <span class="admin-settings-card-label">
+                        SCHEDULE
+                    </span>
+
+                    <h2>
+                        Quiet Hours
+                    </h2>
+
+                </div>
+
+                <div class="admin-settings-header-icon">
+
+                    <i class="fa-solid fa-moon"></i>
+
+                </div>
+
+            </div>
+
+
+            <div class="admin-settings-quiet-box">
+
+                <div>
+
+                    <strong>
+                        Enable Quiet Hours
+                    </strong>
+
+                    <span>
+                        Pause non-critical notifications
+                        during selected hours.
+                    </span>
+
+                </div>
+
+                <label class="admin-settings-switch">
+
+                    <input type="checkbox">
+
+                    <span></span>
+
+                </label>
+
+            </div>
+
+
+            <div class="admin-settings-time-row">
+
+                <div>
+
+                    <label>
+                        Start
+                    </label>
+
+                    <input
+                        type="time"
+                        value="10:00"
+                    >
+
+                </div>
+
+                <div>
+
+                    <label>
+                        End
+                    </label>
+
+                    <input
+                        type="time"
+                        value="07:00"
+                    >
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =====================================================
+         SECURITY SETTINGS
+    ====================================================== -->
+
+    <div class="admin-settings-security-card">
+
+        <div class="admin-settings-security-icon">
+
+            <i class="fa-solid fa-shield-halved"></i>
+
+        </div>
+
+        <div class="admin-settings-security-content">
+
+            <span class="admin-settings-card-label">
+                SECURITY
+            </span>
+
+            <h2>
+                Protect important marketplace alerts.
+            </h2>
+
+            <p>
+                Critical security and administrator alerts
+                cannot be disabled. These notifications help
+                protect your marketplace activity.
+            </p>
+
+        </div>
+
+        <div class="admin-settings-security-status">
+
+            <i class="fa-solid fa-circle-check"></i>
+
+            Protected
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =====================================================
+         SETTINGS ACTIONS
+    ====================================================== -->
+
+    <div class="admin-settings-actions">
+
+        <button
+            type="button"
+            class="admin-settings-reset-btn"
+        >
+
+            <i class="fa-solid fa-rotate-left"></i>
+
+            Reset Defaults
+
+        </button>
+
+
+        <button
+            type="button"
+            class="admin-settings-save-btn"
+        >
+
+            <i class="fa-solid fa-check"></i>
+
+            Save Changes
+
+        </button>
+
+    </div>
+
+
+</section>
+
+        </main>
+
+    </div>
+
+
+
+    <!-- =========================================================
+         JAVASCRIPT
+    ========================================================== -->
+
+    <script src="admin.js"></script>
+
+</body>
+
+</html>

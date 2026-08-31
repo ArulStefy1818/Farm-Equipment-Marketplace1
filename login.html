@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Stackly Farm Equipment Marketplace Login and Signup"
+    >
+
+    <title>
+        Stackly | Login & Signup
+    </title>
+
+
+    <!-- =========================================================
+         GOOGLE FONTS
+    ========================================================== -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <!-- =========================================================
+         FONT AWESOME
+    ========================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    >
+
+
+    <!-- =========================================================
+         CSS
+    ========================================================== -->
+
+     <link rel="stylesheet" href="login.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================================================
+         AUTH WRAPPER
+    ========================================================== -->
+
+    <main class="auth-wrapper">
+
+
+        <!-- =====================================================
+             LEFT BRAND PANEL
+        ====================================================== -->
+
+        <section class="auth-brand-panel">
+
+
+            <div class="brand-content">
+
+
+                <!-- LOGO -->
+
+                <a
+                    href="index.html"
+                    class="auth-logo"
+                >
+
+                    <img
+                        src="Stackly-logo-Blue.webp"
+                        alt="Stackly Logo"
+                    >
+
+                </a>
+
+
+                <h1>
+
+                    Farm smarter.
+                    <br>
+
+                    <span>Grow better.</span>
+
+                </h1>
+
+
+                <p>
+
+                    Connect with trusted sellers and discover
+                    quality agricultural equipment for every
+                    farming operation.
+
+                </p>
+
+            </div>
+
+
+            <!-- FEATURES -->
+
+            <div class="brand-features">
+
+
+                <div class="brand-feature">
+
+                    <i class="fa-solid fa-shield-halved"></i>
+
+                    <span>
+                        Trusted equipment marketplace
+                    </span>
+
+                </div>
+
+
+                <div class="brand-feature">
+
+                    <i class="fa-solid fa-tractor"></i>
+
+                    <span>
+                        Quality farm machinery
+                    </span>
+
+                </div>
+
+
+                <div class="brand-feature">
+
+                    <i class="fa-solid fa-handshake"></i>
+
+                    <span>
+                        Connect with reliable sellers
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             RIGHT FORM PANEL
+        ====================================================== -->
+
+        <section class="auth-form-panel">
+
+
+            <!-- BACK HOME -->
+
+            <a
+                href="index.html"
+                class="back-home"
+            >
+
+                <i class="fa-solid fa-arrow-left"></i>
+
+                Back to Home
+
+            </a>
+
+
+            <!-- =================================================
+                 HEADING
+            ================================================== -->
+
+            <div class="form-heading">
+
+                <h2 id="formTitle">
+                    Welcome Back
+                </h2>
+
+                <p id="formSubtitle">
+                    Login to continue to your marketplace account.
+                </p>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 TABS
+            ================================================== -->
+
+            <div class="auth-tabs">
+
+                <button
+                    type="button"
+                    class="auth-tab active"
+                    id="loginTab"
+                >
+                    Login
+                </button>
+
+                <button
+                    type="button"
+                    class="auth-tab"
+                    id="signupTab"
+                >
+                    Sign Up
+                </button>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 MESSAGE
+            ================================================== -->
+
+            <div
+                class="form-message"
+                id="formMessage"
+            ></div>
+
+
+
+            <!-- =================================================
+                 LOGIN FORM
+            ================================================== -->
+
+            <form
+                class="auth-form active"
+                id="loginForm"
+            >
+
+
+                <!-- ROLE -->
+
+                <!-- =========================================================
+     ROLE DROPDOWN
+========================================================= -->
+
+<div class="form-group">
+
+    <label>
+        Login As
+    </label>
+
+    <div class="custom-dropdown" id="loginRoleDropdown">
+
+        <!-- SELECTED VALUE -->
+
+        <button
+            type="button"
+            class="dropdown-selected"
+            id="loginRoleSelected"
+        >
+
+            <span class="dropdown-selected-content">
+
+                <i class="fa-solid fa-user-tag"></i>
+
+                <span id="loginRoleText">
+                    Select Role
+                </span>
+
+            </span>
+
+            <i class="fa-solid fa-chevron-down dropdown-arrow"></i>
+
+        </button>
+
+
+        <!-- DROPDOWN OPTIONS -->
+
+        <div
+            class="dropdown-options"
+            id="loginRoleOptions"
+        >
+
+            <button
+                type="button"
+                class="dropdown-option"
+                data-value="client"
+            >
+
+                <span class="dropdown-option-icon client-icon">
+
+                    <i class="fa-solid fa-user"></i>
+
+                </span>
+
+                <span class="dropdown-option-content">
+
+                    <strong>
+                        Client
+                    </strong>
+
+                    <small>
+                        Access marketplace
+                    </small>
+
+                </span>
+
+                <i class="fa-solid fa-check option-check"></i>
+
+            </button>
+
+
+            <button
+                type="button"
+                class="dropdown-option"
+                data-value="admin"
+            >
+
+                <span class="dropdown-option-icon admin-icon">
+
+                    <i class="fa-solid fa-user-shield"></i>
+
+                </span>
+
+                <span class="dropdown-option-content">
+
+                    <strong>
+                        Admin
+                    </strong>
+
+                    <small>
+                        Manage marketplace
+                    </small>
+
+                </span>
+
+                <i class="fa-solid fa-check option-check"></i>
+
+            </button>
+
+        </div>
+
+
+        <!-- HIDDEN VALUE -->
+
+        <input
+            type="hidden"
+            id="loginRole"
+            name="loginRole"
+            value=""
+        >
+
+    </div>
+
+</div>
+
+
+                <!-- EMAIL -->
+
+                <div class="form-group">
+
+                    <label for="loginEmail">
+                        Email Address
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <i class="fa-regular fa-envelope"></i>
+
+                        <input
+                            type="email"
+                            class="form-control"
+                            id="loginEmail"
+                            placeholder="Enter your email"
+                            autocomplete="email"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- PASSWORD -->
+
+                <div class="form-group">
+
+                    <label for="loginPassword">
+                        Password
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <i class="fa-solid fa-lock"></i>
+
+                        <input
+                            type="password"
+                            class="form-control"
+                            id="loginPassword"
+                            placeholder="Enter your password"
+                            autocomplete="current-password"
+                            required
+                        >
+
+                        <button
+                            type="button"
+                            class="password-toggle"
+                            data-target="loginPassword"
+                            aria-label="Show password"
+                        >
+
+                            <i class="fa-regular fa-eye"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- OPTIONS -->
+
+                <div class="form-options">
+
+                    <label class="remember">
+
+                        <input
+                            type="checkbox"
+                            id="rememberMe"
+                        >
+
+                        Remember me
+
+                    </label>
+
+
+                    <a
+                        href="404.html"
+                        class="forgot-password"
+                    >
+
+                        Forgot Password?
+
+                    </a>
+
+                </div>
+
+
+
+                <!-- LOGIN BUTTON -->
+
+                <button
+                    type="submit"
+                    class="submit-btn"
+                >
+
+                    Login to Account
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </button>
+
+
+                <!-- SWITCH -->
+
+                <div class="switch-account">
+
+                    Don't have an account?
+
+                    <button
+                        type="button"
+                        id="switchSignup"
+                    >
+                        Create Account
+                    </button>
+
+                </div>
+
+            </form>
+
+
+
+            <!-- =================================================
+                 SIGNUP FORM
+            ================================================== -->
+
+            <form
+                class="auth-form"
+                id="signupForm"
+            >
+
+
+                <!-- ROLE -->
+
+                <!-- =================================================
+     ACCOUNT TYPE - CUSTOM JS DROPDOWN
+================================================== -->
+
+<div class="form-group">
+
+    <label for="signupRole">
+        Account Type
+    </label>
+
+    <div class="custom-dropdown" id="signupRoleDropdown">
+
+        <!-- SELECTED VALUE -->
+
+        <button
+            type="button"
+            class="dropdown-selected"
+            id="signupRoleSelected"
+        >
+
+            <span class="dropdown-selected-content">
+
+                <i class="fa-solid fa-user-tag"></i>
+
+                <span id="signupRoleText">
+                    Select Role
+                </span>
+
+            </span>
+
+            <i class="fa-solid fa-chevron-down dropdown-arrow"></i>
+
+        </button>
+
+
+        <!-- DROPDOWN OPTIONS -->
+
+        <div class="dropdown-options">
+
+            <button
+                type="button"
+                class="dropdown-option"
+                data-value="client"
+            >
+
+                <i class="fa-solid fa-user"></i>
+
+                <span>
+                    Client
+                </span>
+
+            </button>
+
+
+            <button
+                type="button"
+                class="dropdown-option"
+                data-value="admin"
+            >
+
+                <i class="fa-solid fa-user-shield"></i>
+
+                <span>
+                    Admin
+                </span>
+
+            </button>
+
+        </div>
+
+
+        <!-- HIDDEN VALUE FOR FORM -->
+
+        <input
+            type="hidden"
+            id="signupRole"
+            name="signupRole"
+            required
+        >
+
+    </div>
+
+</div>
+
+
+
+                <!-- FULL NAME -->
+
+                <div class="form-group">
+
+                    <label for="signupName">
+                        Full Name
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <i class="fa-regular fa-user"></i>
+
+                        <input
+                            type="text"
+                            class="form-control"
+                            id="signupName"
+                            placeholder="Enter your full name"
+                            autocomplete="name"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- EMAIL -->
+
+                <div class="form-group">
+
+                    <label for="signupEmail">
+                        Email Address
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <i class="fa-regular fa-envelope"></i>
+
+                        <input
+                            type="email"
+                            class="form-control"
+                            id="signupEmail"
+                            placeholder="Enter your email"
+                            autocomplete="email"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- PASSWORD -->
+
+                <div class="form-group">
+
+                    <label for="signupPassword">
+                        Password
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <i class="fa-solid fa-lock"></i>
+
+                        <input
+                            type="password"
+                            class="form-control"
+                            id="signupPassword"
+                            placeholder="Create a password"
+                            autocomplete="new-password"
+                            required
+                        >
+
+                        <button
+                            type="button"
+                            class="password-toggle"
+                            data-target="signupPassword"
+                            aria-label="Show password"
+                        >
+
+                            <i class="fa-regular fa-eye"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- CONFIRM PASSWORD -->
+
+                <div class="form-group">
+
+                    <label for="confirmPassword">
+                        Confirm Password
+                    </label>
+
+                    <div class="input-wrapper">
+
+                        <i class="fa-solid fa-lock"></i>
+
+                        <input
+                            type="password"
+                            class="form-control"
+                            id="confirmPassword"
+                            placeholder="Confirm your password"
+                            autocomplete="new-password"
+                            required
+                        >
+
+                        <button
+                            type="button"
+                            class="password-toggle"
+                            data-target="confirmPassword"
+                            aria-label="Show password"
+                        >
+
+                            <i class="fa-regular fa-eye"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- TERMS -->
+
+                <label class="terms">
+
+                    <input
+                        type="checkbox"
+                        id="terms"
+                        required
+                    >
+
+                    <span>
+
+                        I agree to the
+
+                        <a href="404.html">
+                            Terms & Conditions
+                        </a>
+
+                        and
+
+                        <a href="404.html">
+                            Privacy Policy
+                        </a>
+
+                        of Stackly.
+
+                    </span>
+
+                </label>
+
+
+
+                <!-- SIGNUP BUTTON -->
+
+                <button
+                    type="submit"
+                    class="submit-btn"
+                >
+
+                    Create Account
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </button>
+
+
+                <!-- SWITCH -->
+
+                <div class="switch-account">
+
+                    Already have an account?
+
+                    <button
+                        type="button"
+                        id="switchLogin"
+                    >
+                        Login Here
+                    </button>
+
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- =========================================================
+         JAVASCRIPT
+    ========================================================== -->
+
+     <script src="login.js"></script>
+
+</body>
+
+</html>
+

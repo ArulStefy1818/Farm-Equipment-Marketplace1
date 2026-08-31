@@ -1,0 +1,2895 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Stackly Farm Equipment Marketplace - Buy, sell and discover premium agricultural equipment."
+    >
+
+    <title>
+        Stackly | Farm Equipment Marketplace
+    </title>
+
+
+    <!-- =========================================================
+         GOOGLE FONTS
+    ========================================================== -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <!-- =========================================================
+         AOS
+    ========================================================== -->
+
+    <link
+        href="https://unpkg.com/aos@2.3.1/dist/aos.css"
+        rel="stylesheet"
+    >
+
+
+    <!-- =========================================================
+         FONT AWESOME
+    ========================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    >
+
+
+    <!-- =========================================================
+         CSS
+    ========================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="index.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+
+<body>
+
+    <!-- =========================================================
+         HEADER
+    ========================================================== -->
+
+    <header class="market-header" id="marketHeader">
+
+        <div class="header-container">
+
+
+            <!-- LOGO -->
+
+            <a
+                href="index.html"
+                class="stackly-logo"
+            >
+
+                <img
+                    src="Stackly-logo-Blue.webp"
+                    alt="Stackly Logo"
+                >
+
+            </a>
+
+
+            <!-- DESKTOP NAVIGATION -->
+
+            <nav class="desktop-nav">
+
+                <a
+                    href="index.html"
+                    class="nav-link"
+                >
+                    Home
+                </a>
+
+                <a
+                    href="services.html"
+                    class="nav-link"
+                >
+                    Services
+                </a>
+
+                <a
+                    href="equipment.html"
+                    class="nav-link"
+                >
+                    Equipment
+                </a>
+
+                <a
+                    href="about.html"
+                    class="nav-link"
+                >
+                    About
+                </a>
+
+                <a
+                    href="blog.html"
+                    class="nav-link"
+                >
+                    Blog
+                </a>
+
+                <a
+                    href="contact.html"
+                    class="nav-link"
+                >
+                    Contact
+                </a>
+
+            </nav>
+
+
+            <!-- HEADER ACTIONS -->
+
+            <div class="header-actions">
+
+                <a
+                    href="login.html"
+                    class="login-btn"
+                >
+
+                    Login
+
+                </a>
+
+            </div>
+
+
+            <!-- HAMBURGER -->
+
+            <button
+                class="hamburger"
+                id="hamburger"
+                aria-label="Open Menu"
+            >
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =========================================================
+         MOBILE MENU
+    ========================================================== -->
+
+    <div
+        class="mobile-menu"
+        id="mobileMenu"
+    >
+
+        <div class="mobile-menu-top">
+
+            <a
+                href="index.html"
+                class="mobile-logo"
+            >
+
+                <img
+                    src="Stackly-logo-Blue.webp"
+                    alt="Stackly"
+                >
+
+            </a>
+
+
+            <!-- EXIT -->
+
+            <button
+                class="mobile-exit"
+                id="mobileExit"
+                aria-label="Close Menu"
+            >
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+        </div>
+
+
+        <nav class="mobile-nav">
+
+            <a
+                href="index.html"
+                class="mobile-link"
+            >
+                <i class="fa-solid fa-house"></i>
+                Home
+            </a>
+
+            <a
+                href="services.html"
+                class="mobile-link"
+            >
+                <i class="fa-solid fa-store"></i>
+                Services
+            </a>
+
+            <a
+                href="equipment.html"
+                class="mobile-link"
+            >
+                <i class="fa-solid fa-layer-group"></i>
+                Equipment
+            </a>
+
+            <a
+                href="about.html"
+                class="mobile-link"
+            >
+                <i class="fa-solid fa-circle-info"></i>
+                About
+            </a>
+
+            <a
+                href="blog.html"
+                class="mobile-link"
+            >
+                <i class="fa-solid fa-circle-info"></i>
+                Blog
+            </a>
+
+            <a
+                href="contact.html"
+                class="mobile-link"
+            >
+                <i class="fa-solid fa-envelope"></i>
+                Contact
+            </a>
+
+        </nav>
+
+
+        <div class="mobile-menu-bottom">
+
+            <a
+                href="login.html"
+                class="mobile-login"
+            >
+
+                Login
+
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- =========================================================
+     EQUIPMENT PAGE HERO
+========================================================== -->
+
+<section class="equipment-page-hero">
+
+
+<!-- BACKGROUND OVERLAY -->
+
+<div class="equipment-page-hero-overlay"></div>
+
+
+<!-- HERO CONTAINER -->
+
+<div class="equipment-page-hero-container">
+
+
+    <!-- =====================================================
+         BREADCRUMB
+    ====================================================== -->
+
+    <div
+        class="equipment-page-breadcrumb"
+        data-aos="fade-down"
+        data-aos-duration="800"
+    >
+
+        <a href="index.html">
+            Home
+        </a>
+
+        <span>
+            /
+        </span>
+
+        <span>
+            Equipment
+        </span>
+
+    </div>
+
+
+    <!-- =====================================================
+         HEADING
+    ====================================================== -->
+
+    <div
+        class="equipment-page-heading"
+        data-aos="fade-up"
+        data-aos-duration="1000"
+    >
+
+        <span class="equipment-page-label">
+
+            <span></span>
+
+            FARM EQUIPMENT
+
+            <span></span>
+
+        </span>
+
+
+        <h1>
+
+            Powerful Equipment
+
+            <br>
+
+            <strong>
+                Built For Better Farming
+            </strong>
+
+        </h1>
+
+
+        <p>
+
+            Explore dependable tractors, harvesters, implements
+            and modern agricultural machinery designed to improve
+            productivity and make every farming operation more efficient.
+
+        </p>
+
+    </div>
+
+
+    <!-- =====================================================
+         HERO STATS
+    ====================================================== -->
+
+    <div
+        class="equipment-page-stats"
+        data-aos="fade-up"
+        data-aos-delay="250"
+        data-aos-duration="1000"
+    >
+
+        <div class="equipment-page-stat">
+
+            <strong>
+                500+
+            </strong>
+
+            <span>
+                Equipment Listings
+            </span>
+
+        </div>
+
+
+        <div class="equipment-page-stat-divider"></div>
+
+
+        <div class="equipment-page-stat">
+
+            <strong>
+                50+
+            </strong>
+
+            <span>
+                Trusted Sellers
+            </span>
+
+        </div>
+
+
+        <div class="equipment-page-stat-divider"></div>
+
+
+        <div class="equipment-page-stat">
+
+            <strong>
+                20+
+            </strong>
+
+            <span>
+                Equipment Categories
+            </span>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+</section>
+
+<!-- =====================================================
+             MARKETPLACE
+        ====================================================== -->
+
+        <section
+            class="marketplace-section section-space"
+            id="marketplace"
+        >
+
+            <div class="container">
+
+
+                <div
+                    class="section-heading"
+                    data-aos="fade-up"
+                >
+
+                    <div class="section-label">
+
+                        <span></span>
+
+                        MARKETPLACE
+
+                    </div>
+
+                    <h2>
+                        Find the right equipment
+                        <span>
+                            for every job.
+                        </span>
+                    </h2>
+
+                    <p>
+                        Explore quality machinery from verified dealers
+                        and private sellers.
+                    </p>
+
+                </div>
+
+
+                 
+
+                <!-- EQUIPMENT GRID -->
+
+                <div class="equipment-grid">
+
+
+                    <article
+                        class="equipment-card"
+                        data-aos="fade-up"
+                    >
+
+                        <div class="equipment-image">
+
+                            <img
+                                src="farm tractor.webp"
+                                alt="Farm Tractor"
+                            >
+
+                            <span class="condition">
+                                Excellent
+                            </span>
+
+                            <button class="favorite">
+
+                                <i class="fa-regular fa-heart"></i>
+
+                            </button>
+
+                        </div>
+
+
+                        <div class="equipment-content">
+
+                            <div class="equipment-category">
+                                TRACTORS
+                            </div>
+
+                            <h3>
+                                Massey Ferguson 5711
+                            </h3>
+
+                            <div class="equipment-meta">
+
+                                <span>
+                                    <i class="fa-solid fa-gauge"></i>
+                                    1,240 hrs
+                                </span>
+
+                                <span>
+                                    <i class="fa-regular fa-calendar"></i>
+                                    2023
+                                </span>
+
+                            </div>
+
+                            <div class="equipment-location">
+
+                                <i class="fa-solid fa-location-dot"></i>
+
+                                Coimbatore, TN
+
+                            </div>
+
+
+                            <div class="equipment-footer">
+
+                                <strong>
+                                    ₹18,50,000
+                                </strong>
+
+                                <a href="404.html">
+                                    View
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+
+                    <article
+                        class="equipment-card"
+                        data-aos="fade-up"
+                        data-aos-delay="100"
+                    >
+
+                        <div class="equipment-image">
+
+                            <img
+                                src="combine harvester.webp"
+                                alt="Combine Harvester"
+                            >
+
+                            <span class="condition">
+                                Like New
+                            </span>
+
+                            <button class="favorite">
+
+                                <i class="fa-regular fa-heart"></i>
+
+                            </button>
+
+                        </div>
+
+
+                        <div class="equipment-content">
+
+                            <div class="equipment-category">
+                                HARVESTERS
+                            </div>
+
+                            <h3>
+                                New Holland TC5.30
+                            </h3>
+
+                            <div class="equipment-meta">
+
+                                <span>
+                                    <i class="fa-solid fa-gauge"></i>
+                                    580 hrs
+                                </span>
+
+                                <span>
+                                    <i class="fa-regular fa-calendar"></i>
+                                    2024
+                                </span>
+
+                            </div>
+
+                            <div class="equipment-location">
+
+                                <i class="fa-solid fa-location-dot"></i>
+
+                                Salem, TN
+
+                            </div>
+
+
+                            <div class="equipment-footer">
+
+                                <strong>
+                                    ₹32,75,000
+                                </strong>
+
+                                <a href="404.html">
+                                    View
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+
+                    <article
+                        class="equipment-card"
+                        data-aos="fade-up"
+                        data-aos-delay="200"
+                    >
+
+                        <div class="equipment-image">
+
+                            <img
+                                src="rotary tiller.webp"
+                                alt="Rotary Tiller"
+                            >
+
+                            <span class="condition">
+                                Good
+                            </span>
+
+                            <button class="favorite">
+
+                                <i class="fa-regular fa-heart"></i>
+
+                            </button>
+
+                        </div>
+
+
+                        <div class="equipment-content">
+
+                            <div class="equipment-category">
+                                TILLAGE
+                            </div>
+
+                            <h3>
+                                Heavy Duty Rotary Tiller
+                            </h3>
+
+                            <div class="equipment-meta">
+
+                                <span>
+                                    <i class="fa-solid fa-gears"></i>
+                                    7 Feet
+                                </span>
+
+                                <span>
+                                    <i class="fa-regular fa-calendar"></i>
+                                    2025
+                                </span>
+
+                            </div>
+
+                            <div class="equipment-location">
+
+                                <i class="fa-solid fa-location-dot"></i>
+
+                                Madurai, TN
+
+                            </div>
+
+
+                            <div class="equipment-footer">
+
+                                <strong>
+                                    ₹1,85,000
+                                </strong>
+
+                                <a href="404.html">
+                                    View
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+                <div class="center-button">
+
+                    <a
+                        href="404.html"
+                        class="outline-btn"
+                    >
+
+                        View All Equipment
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================================
+     EQUIPMENT SHOWCASE SECTION
+========================================================== -->
+
+<section
+    class="farm-showcase-section"
+    id="equipment-showcase"
+>
+
+    <div class="farm-showcase-container">
+
+
+        <!-- =====================================================
+             SECTION HEADING
+        ====================================================== -->
+
+        <div
+            class="farm-showcase-heading"
+            data-aos="fade-up"
+            data-aos-duration="900"
+        >
+
+            <div class="farm-showcase-label">
+
+                <span></span>
+
+                FEATURED EQUIPMENT
+
+            </div>
+
+
+            <h2>
+
+                Explore premium
+                <span>
+                    farm equipment.
+                </span>
+
+            </h2>
+
+
+            <p>
+
+                Discover carefully selected tractors, harvesters,
+                tillage machines and agricultural equipment from
+                trusted sellers.
+
+            </p>
+
+        </div>
+
+
+
+        <!-- =====================================================
+             SHOWCASE GRID
+        ====================================================== -->
+
+        <div class="farm-showcase-grid">
+
+
+            <!-- =================================================
+                 EQUIPMENT 01
+            ================================================== -->
+
+            <article
+                class="farm-showcase-card"
+                data-aos="fade-up"
+                data-aos-delay="0"
+            >
+
+                <!-- IMAGE -->
+
+                <div class="farm-showcase-image">
+
+                    <img
+                        src="farm tractor.webp"
+                        alt="Massey Ferguson Farm Tractor"
+                    >
+
+                    <span class="farm-showcase-condition">
+                        Excellent
+                    </span>
+
+
+                    <button
+                        class="farm-showcase-favorite"
+                        aria-label="Add tractor to favorites"
+                    >
+
+                        <i class="fa-regular fa-heart"></i>
+
+                    </button>
+
+
+                    <div class="farm-showcase-category">
+
+                        <i class="fa-solid fa-tractor"></i>
+
+                        TRACTOR
+
+                    </div>
+
+                </div>
+
+
+                <!-- CONTENT -->
+
+                <div class="farm-showcase-content">
+
+
+                    <div class="farm-showcase-top">
+
+                        <span class="farm-showcase-type">
+                            MASSEY FERGUSON
+                        </span>
+
+                        <span class="farm-showcase-verified">
+
+                            <i class="fa-solid fa-circle-check"></i>
+
+                            Verified
+
+                        </span>
+
+                    </div>
+
+
+                    <h3>
+                        Massey Ferguson 5711
+                    </h3>
+
+
+                    <!-- SPECIFICATIONS -->
+
+                    <div class="farm-showcase-specs">
+
+                        <div>
+
+                            <i class="fa-solid fa-gauge-high"></i>
+
+                            <span>
+                                1,240 hrs
+                            </span>
+
+                        </div>
+
+
+                        <div>
+
+                            <i class="fa-regular fa-calendar"></i>
+
+                            <span>
+                                2023
+                            </span>
+
+                        </div>
+
+
+                        <div>
+
+                            <i class="fa-solid fa-gears"></i>
+
+                            <span>
+                                110 HP
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- LOCATION -->
+
+                    <div class="farm-showcase-location">
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                        Coimbatore, Tamil Nadu
+
+                    </div>
+
+
+                    <!-- FOOTER -->
+
+                    <div class="farm-showcase-footer">
+
+                        <div>
+
+                            <small>
+                                Starting Price
+                            </small>
+
+                            <strong>
+                                ₹18,50,000
+                            </strong>
+
+                        </div>
+
+
+                        <a
+                            href="404.html"
+                            class="farm-showcase-view"
+                        >
+
+                            View Details
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- =================================================
+                 EQUIPMENT 02
+            ================================================== -->
+
+            <article
+                class="farm-showcase-card"
+                data-aos="fade-up"
+                data-aos-delay="100"
+            >
+
+                <div class="farm-showcase-image">
+
+                    <img
+                        src="combine harvester.webp"
+                        alt="New Holland Combine Harvester"
+                    >
+
+                    <span class="farm-showcase-condition">
+                        Like New
+                    </span>
+
+
+                    <button
+                        class="farm-showcase-favorite"
+                        aria-label="Add harvester to favorites"
+                    >
+
+                        <i class="fa-regular fa-heart"></i>
+
+                    </button>
+
+
+                    <div class="farm-showcase-category">
+
+                        <i class="fa-solid fa-wheat-awn"></i>
+
+                        HARVESTER
+
+                    </div>
+
+                </div>
+
+
+                <div class="farm-showcase-content">
+
+
+                    <div class="farm-showcase-top">
+
+                        <span class="farm-showcase-type">
+                            NEW HOLLAND
+                        </span>
+
+                        <span class="farm-showcase-verified">
+
+                            <i class="fa-solid fa-circle-check"></i>
+
+                            Verified
+
+                        </span>
+
+                    </div>
+
+
+                    <h3>
+                        New Holland TC5.30
+                    </h3>
+
+
+                    <div class="farm-showcase-specs">
+
+                        <div>
+
+                            <i class="fa-solid fa-gauge-high"></i>
+
+                            <span>
+                                580 hrs
+                            </span>
+
+                        </div>
+
+
+                        <div>
+
+                            <i class="fa-regular fa-calendar"></i>
+
+                            <span>
+                                2024
+                            </span>
+
+                        </div>
+
+
+                        <div>
+
+                            <i class="fa-solid fa-gears"></i>
+
+                            <span>
+                                180 HP
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="farm-showcase-location">
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                        Salem, Tamil Nadu
+
+                    </div>
+
+
+                    <div class="farm-showcase-footer">
+
+                        <div>
+
+                            <small>
+                                Starting Price
+                            </small>
+
+                            <strong>
+                                ₹32,75,000
+                            </strong>
+
+                        </div>
+
+
+                        <a
+                            href="404.html"
+                            class="farm-showcase-view"
+                        >
+
+                            View Details
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- =================================================
+                 EQUIPMENT 03
+            ================================================== -->
+
+            <article
+                class="farm-showcase-card"
+                data-aos="fade-up"
+                data-aos-delay="200"
+            >
+
+                <div class="farm-showcase-image">
+
+                    <img
+                        src="rotary tiller.webp"
+                        alt="Heavy Duty Rotary Tiller"
+                    >
+
+                    <span class="farm-showcase-condition">
+                        Good
+                    </span>
+
+
+                    <button
+                        class="farm-showcase-favorite"
+                        aria-label="Add rotary tiller to favorites"
+                    >
+
+                        <i class="fa-regular fa-heart"></i>
+
+                    </button>
+
+
+                    <div class="farm-showcase-category">
+
+                        <i class="fa-solid fa-screwdriver-wrench"></i>
+
+                        TILLAGE
+
+                    </div>
+
+                </div>
+
+
+                <div class="farm-showcase-content">
+
+
+                    <div class="farm-showcase-top">
+
+                        <span class="farm-showcase-type">
+                            AGRICULTURAL
+                        </span>
+
+                        <span class="farm-showcase-verified">
+
+                            <i class="fa-solid fa-circle-check"></i>
+
+                            Verified
+
+                        </span>
+
+                    </div>
+
+
+                    <h3>
+                        Heavy Duty Rotary Tiller
+                    </h3>
+
+
+                    <div class="farm-showcase-specs">
+
+                        <div>
+
+                            <i class="fa-solid fa-ruler-horizontal"></i>
+
+                            <span>
+                                7 Feet
+                            </span>
+
+                        </div>
+
+
+                        <div>
+
+                            <i class="fa-regular fa-calendar"></i>
+
+                            <span>
+                                2025
+                            </span>
+
+                        </div>
+
+
+                        <div>
+
+                            <i class="fa-solid fa-gears"></i>
+
+                            <span>
+                                50 HP
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="farm-showcase-location">
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                        Madurai, Tamil Nadu
+
+                    </div>
+
+
+                    <div class="farm-showcase-footer">
+
+                        <div>
+
+                            <small>
+                                Starting Price
+                            </small>
+
+                            <strong>
+                                ₹1,85,000
+                            </strong>
+
+                        </div>
+
+
+                        <a
+                            href="404.html"
+                            class="farm-showcase-view"
+                        >
+
+                            View Details
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- =================================================
+                 EQUIPMENT 04
+            ================================================== -->
+
+            <article
+                class="farm-showcase-card"
+                data-aos="fade-up"
+                data-aos-delay="300"
+            >
+
+                <div class="farm-showcase-image">
+
+                    <img
+                        src="irrigation equipment.webp"
+                        alt="Modern Irrigation Equipment"
+                    >
+
+                    <span class="farm-showcase-condition">
+                        New
+                    </span>
+
+
+                    <button
+                        class="farm-showcase-favorite"
+                        aria-label="Add irrigation equipment to favorites"
+                    >
+
+                        <i class="fa-regular fa-heart"></i>
+
+                    </button>
+
+
+                    <div class="farm-showcase-category">
+
+                        <i class="fa-solid fa-droplet"></i>
+
+                        IRRIGATION
+
+                    </div>
+
+                </div>
+
+
+                <div class="farm-showcase-content">
+
+
+                    <div class="farm-showcase-top">
+
+                        <span class="farm-showcase-type">
+                            SMART FARMING
+                        </span>
+
+                        <span class="farm-showcase-verified">
+
+                            <i class="fa-solid fa-circle-check"></i>
+
+                            Verified
+
+                        </span>
+
+                    </div>
+
+
+                    <h3>
+                        Smart Irrigation System
+                    </h3>
+
+
+                    <div class="farm-showcase-specs">
+
+                        <div>
+
+                            <i class="fa-solid fa-droplet"></i>
+
+                            <span>
+                                5 Acres
+                            </span>
+
+                        </div>
+
+
+                        <div>
+
+                            <i class="fa-regular fa-calendar"></i>
+
+                            <span>
+                                2025
+                            </span>
+
+                        </div>
+
+
+                        <div>
+
+                            <i class="fa-solid fa-bolt"></i>
+
+                            <span>
+                                Automatic
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="farm-showcase-location">
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                        Erode, Tamil Nadu
+
+                    </div>
+
+
+                    <div class="farm-showcase-footer">
+
+                        <div>
+
+                            <small>
+                                Starting Price
+                            </small>
+
+                            <strong>
+                                ₹95,000
+                            </strong>
+
+                        </div>
+
+
+                        <a
+                            href="404.html"
+                            class="farm-showcase-view"
+                        >
+
+                            View Details
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+        
+<!-- =================================================
+     EQUIPMENT 05 - FARM TOOLS
+================================================== -->
+
+<article
+    class="farm-showcase-card"
+    data-aos="fade-up"
+    data-aos-delay="0"
+>
+
+    <div class="farm-showcase-image">
+
+        <img
+            src="farm tools.webp"
+            alt="Professional Farm Tools"
+        >
+
+        <span class="farm-showcase-condition">
+            New
+        </span>
+
+        <button
+            class="farm-showcase-favorite"
+            aria-label="Add farm tools to favorites"
+        >
+
+            <i class="fa-regular fa-heart"></i>
+
+        </button>
+
+        <div class="farm-showcase-category">
+
+            <i class="fa-solid fa-screwdriver-wrench"></i>
+
+            FARM TOOLS
+
+        </div>
+
+    </div>
+
+
+    <div class="farm-showcase-content">
+
+        <div class="farm-showcase-top">
+
+            <span class="farm-showcase-type">
+                PROFESSIONAL TOOLS
+            </span>
+
+            <span class="farm-showcase-verified">
+
+                <i class="fa-solid fa-circle-check"></i>
+
+                Verified
+
+            </span>
+
+        </div>
+
+
+        <h3>
+            Professional Farm Tool Kit
+        </h3>
+
+
+        <div class="farm-showcase-specs">
+
+            <div>
+
+                <i class="fa-solid fa-screwdriver-wrench"></i>
+
+                <span>
+                    25 Tools
+                </span>
+
+            </div>
+
+            <div>
+
+                <i class="fa-regular fa-calendar"></i>
+
+                <span>
+                    2025
+                </span>
+
+            </div>
+
+            <div>
+
+                <i class="fa-solid fa-shield-halved"></i>
+
+                <span>
+                    Heavy Duty
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <div class="farm-showcase-location">
+
+            <i class="fa-solid fa-location-dot"></i>
+
+            Tiruchirappalli, Tamil Nadu
+
+        </div>
+
+
+        <div class="farm-showcase-footer">
+
+            <div>
+
+                <small>
+                    Starting Price
+                </small>
+
+                <strong>
+                    ₹48,500
+                </strong>
+
+            </div>
+
+
+            <a
+                href="404.html"
+                class="farm-showcase-view"
+            >
+
+                View Details
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</article>
+
+
+
+<!-- =================================================
+     EQUIPMENT 06 - SEEDER
+================================================== -->
+
+<article
+    class="farm-showcase-card"
+    data-aos="fade-up"
+    data-aos-delay="100"
+>
+
+    <div class="farm-showcase-image">
+
+        <img
+            src="seed drill.webp"
+            alt="Agricultural Seed Drill Machine"
+        >
+
+        <span class="farm-showcase-condition">
+            Excellent
+        </span>
+
+        <button
+            class="farm-showcase-favorite"
+            aria-label="Add seed drill to favorites"
+        >
+
+            <i class="fa-regular fa-heart"></i>
+
+        </button>
+
+        <div class="farm-showcase-category">
+
+            <i class="fa-solid fa-seedling"></i>
+
+            SEEDING
+
+        </div>
+
+    </div>
+
+
+    <div class="farm-showcase-content">
+
+        <div class="farm-showcase-top">
+
+            <span class="farm-showcase-type">
+                JOHN DEERE
+            </span>
+
+            <span class="farm-showcase-verified">
+
+                <i class="fa-solid fa-circle-check"></i>
+
+                Verified
+
+            </span>
+
+        </div>
+
+
+        <h3>
+            Precision Seed Drill
+        </h3>
+
+
+        <div class="farm-showcase-specs">
+
+            <div>
+
+                <i class="fa-solid fa-ruler-horizontal"></i>
+
+                <span>
+                    9 Feet
+                </span>
+
+            </div>
+
+            <div>
+
+                <i class="fa-regular fa-calendar"></i>
+
+                <span>
+                    2024
+                </span>
+
+            </div>
+
+            <div>
+
+                <i class="fa-solid fa-gears"></i>
+
+                <span>
+                    75 HP
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <div class="farm-showcase-location">
+
+            <i class="fa-solid fa-location-dot"></i>
+
+            Thanjavur, Tamil Nadu
+
+        </div>
+
+
+        <div class="farm-showcase-footer">
+
+            <div>
+
+                <small>
+                    Starting Price
+                </small>
+
+                <strong>
+                    ₹2,45,000
+                </strong>
+
+            </div>
+
+
+            <a
+                href="404.html"
+                class="farm-showcase-view"
+            >
+
+                View Details
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</article>
+
+
+
+<!-- =================================================
+     EQUIPMENT 07 - SPRAYER
+================================================== -->
+
+<article
+    class="farm-showcase-card"
+    data-aos="fade-up"
+    data-aos-delay="200"
+>
+
+    <div class="farm-showcase-image">
+
+        <img
+            src="agricultural sprayer.webp"
+            alt="Agricultural Crop Sprayer"
+        >
+
+        <span class="farm-showcase-condition">
+            Like New
+        </span>
+
+        <button
+            class="farm-showcase-favorite"
+            aria-label="Add crop sprayer to favorites"
+        >
+
+            <i class="fa-regular fa-heart"></i>
+
+        </button>
+
+        <div class="farm-showcase-category">
+
+            <i class="fa-solid fa-spray-can-sparkles"></i>
+
+            SPRAYERS
+
+        </div>
+
+    </div>
+
+
+    <div class="farm-showcase-content">
+
+        <div class="farm-showcase-top">
+
+            <span class="farm-showcase-type">
+                SMART AGRICULTURE
+            </span>
+
+            <span class="farm-showcase-verified">
+
+                <i class="fa-solid fa-circle-check"></i>
+
+                Verified
+
+            </span>
+
+        </div>
+
+
+        <h3>
+            Hydraulic Crop Sprayer
+        </h3>
+
+
+        <div class="farm-showcase-specs">
+
+            <div>
+
+                <i class="fa-solid fa-droplet"></i>
+
+                <span>
+                    600 Litres
+                </span>
+
+            </div>
+
+            <div>
+
+                <i class="fa-regular fa-calendar"></i>
+
+                <span>
+                    2025
+                </span>
+
+            </div>
+
+            <div>
+
+                <i class="fa-solid fa-gauge-high"></i>
+
+                <span>
+                    High Pressure
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <div class="farm-showcase-location">
+
+            <i class="fa-solid fa-location-dot"></i>
+
+            Dindigul, Tamil Nadu
+
+        </div>
+
+
+        <div class="farm-showcase-footer">
+
+            <div>
+
+                <small>
+                    Starting Price
+                </small>
+
+                <strong>
+                    ₹1,25,000
+                </strong>
+
+            </div>
+
+
+            <a
+                href="404.html"
+                class="farm-showcase-view"
+            >
+
+                View Details
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</article>
+
+
+
+<!-- =================================================
+     EQUIPMENT 08 - PLOUGH
+================================================== -->
+
+<article
+    class="farm-showcase-card"
+    data-aos="fade-up"
+    data-aos-delay="300"
+>
+
+    <div class="farm-showcase-image">
+
+        <img
+            src="farm plough.webp"
+            alt="Heavy Duty Farm Plough"
+        >
+
+        <span class="farm-showcase-condition">
+            Excellent
+        </span>
+
+        <button
+            class="farm-showcase-favorite"
+            aria-label="Add farm plough to favorites"
+        >
+
+            <i class="fa-regular fa-heart"></i>
+
+        </button>
+
+        <div class="farm-showcase-category">
+
+            <i class="fa-solid fa-wheat-awn"></i>
+
+            PLOUGHS
+
+        </div>
+
+    </div>
+
+
+    <div class="farm-showcase-content">
+
+        <div class="farm-showcase-top">
+
+            <span class="farm-showcase-type">
+                HEAVY DUTY
+            </span>
+
+            <span class="farm-showcase-verified">
+
+                <i class="fa-solid fa-circle-check"></i>
+
+                Verified
+
+            </span>
+
+        </div>
+
+
+        <h3>
+            Heavy Duty Disc Plough
+        </h3>
+
+
+        <div class="farm-showcase-specs">
+
+            <div>
+
+                <i class="fa-solid fa-layer-group"></i>
+
+                <span>
+                    3 Bottom
+                </span>
+
+            </div>
+
+            <div>
+
+                <i class="fa-regular fa-calendar"></i>
+
+                <span>
+                    2024
+                </span>
+
+            </div>
+
+            <div>
+
+                <i class="fa-solid fa-gears"></i>
+
+                <span>
+                    60 HP
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <div class="farm-showcase-location">
+
+            <i class="fa-solid fa-location-dot"></i>
+
+            Namakkal, Tamil Nadu
+
+        </div>
+
+
+        <div class="farm-showcase-footer">
+
+            <div>
+
+                <small>
+                    Starting Price
+                </small>
+
+                <strong>
+                    ₹1,15,000
+                </strong>
+
+            </div>
+
+
+            <a
+                href="404.html"
+                class="farm-showcase-view"
+            >
+
+                View Details
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</article>
+
+        </div>
+
+
+
+        <!-- =====================================================
+             SHOWCASE BOTTOM
+        ====================================================== -->
+
+        <div
+            class="farm-showcase-bottom"
+            data-aos="fade-up"
+            data-aos-delay="150"
+        >
+
+            <div class="farm-showcase-bottom-content">
+
+                <span>
+                    <i class="fa-solid fa-layer-group"></i>
+                    12,000+ LISTINGS
+                </span>
+
+                <h3>
+                    Looking for something specific?
+                </h3>
+
+                <p>
+                    Explore our complete equipment marketplace and
+                    find machinery that matches your farming needs.
+                </p>
+
+            </div>
+
+
+            <a
+                href="404.html"
+                class="farm-showcase-button"
+            >
+
+                Browse All Equipment
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================================================
+     EQUIPMENT CATEGORIES SECTION
+========================================================== -->
+
+<section
+    class="farm-category-section"
+    id="equipment-categories"
+>
+
+    <div class="farm-category-container">
+
+
+        <!-- =====================================================
+             SECTION HEADING
+        ====================================================== -->
+
+        <div
+            class="farm-category-heading"
+            data-aos="fade-up"
+            data-aos-duration="900"
+        >
+
+            <div class="farm-category-label">
+
+                <span></span>
+
+                EQUIPMENT CATEGORIES
+
+                <span></span>
+
+            </div>
+
+
+            <h2>
+
+                Find equipment for
+                <strong>every farming need.</strong>
+
+            </h2>
+
+
+            <p>
+
+                Browse equipment by category and discover reliable
+                machinery designed to support every stage of farming.
+
+            </p>
+
+        </div>
+
+
+
+        <!-- =====================================================
+             CATEGORY GRID
+        ====================================================== -->
+
+        <div class="farm-category-grid">
+
+
+            <!-- CATEGORY 01 -->
+
+            <a
+                href="404.html"
+                class="farm-category-card"
+                data-aos="fade-up"
+                data-aos-delay="0"
+            >
+
+                <div class="farm-category-icon">
+
+                    <i class="fa-solid fa-tractor"></i>
+
+                </div>
+
+
+                <div class="farm-category-content">
+
+                    <span>
+                        120+ Listings
+                    </span>
+
+                    <h3>
+                        Tractors
+                    </h3>
+
+                    <p>
+                        Powerful tractors for ploughing,
+                        hauling and everyday farm operations.
+                    </p>
+
+                </div>
+
+
+                <div class="farm-category-arrow">
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </div>
+
+            </a>
+
+
+
+            <!-- CATEGORY 02 -->
+
+            <a
+                href="404.html"
+                class="farm-category-card"
+                data-aos="fade-up"
+                data-aos-delay="100"
+            >
+
+                <div class="farm-category-icon">
+
+                    <i class="fa-solid fa-wheat-awn"></i>
+
+                </div>
+
+
+                <div class="farm-category-content">
+
+                    <span>
+                        85+ Listings
+                    </span>
+
+                    <h3>
+                        Harvesters
+                    </h3>
+
+                    <p>
+                        Modern harvesting machines built for
+                        faster and more efficient crop collection.
+                    </p>
+
+                </div>
+
+
+                <div class="farm-category-arrow">
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </div>
+
+            </a>
+
+
+
+            <!-- CATEGORY 03 -->
+
+            <a
+                href="404.html"
+                class="farm-category-card"
+                data-aos="fade-up"
+                data-aos-delay="200"
+            >
+
+                <div class="farm-category-icon">
+
+                    <i class="fa-solid fa-screwdriver-wrench"></i>
+
+                </div>
+
+
+                <div class="farm-category-content">
+
+                    <span>
+                        150+ Listings
+                    </span>
+
+                    <h3>
+                        Implements
+                    </h3>
+
+                    <p>
+                        Reliable implements for tillage,
+                        seeding, cultivation and field preparation.
+                    </p>
+
+                </div>
+
+
+                <div class="farm-category-arrow">
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </div>
+
+            </a>
+
+
+
+            <!-- CATEGORY 04 -->
+
+            <a
+                href="404.html"
+                class="farm-category-card"
+                data-aos="fade-up"
+                data-aos-delay="300"
+            >
+
+                <div class="farm-category-icon">
+
+                    <i class="fa-solid fa-droplet"></i>
+
+                </div>
+
+
+                <div class="farm-category-content">
+
+                    <span>
+                        70+ Listings
+                    </span>
+
+                    <h3>
+                        Irrigation
+                    </h3>
+
+                    <p>
+                        Smart irrigation solutions for better
+                        water management and healthier crops.
+                    </p>
+
+                </div>
+
+
+                <div class="farm-category-arrow">
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </div>
+
+            </a>
+
+
+
+            <!-- CATEGORY 05 -->
+
+            <a
+                href="404.html"
+                class="farm-category-card"
+                data-aos="fade-up"
+                data-aos-delay="100"
+            >
+
+                <div class="farm-category-icon">
+
+                    <i class="fa-solid fa-seedling"></i>
+
+                </div>
+
+
+                <div class="farm-category-content">
+
+                    <span>
+                        60+ Listings
+                    </span>
+
+                    <h3>
+                        Seeders
+                    </h3>
+
+                    <p>
+                        Precision seeding equipment designed
+                        for accurate and consistent crop planting.
+                    </p>
+
+                </div>
+
+
+                <div class="farm-category-arrow">
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </div>
+
+            </a>
+
+
+
+            <!-- CATEGORY 06 -->
+
+            <a
+                href="404.html"
+                class="farm-category-card"
+                data-aos="fade-up"
+                data-aos-delay="200"
+            >
+
+                <div class="farm-category-icon">
+
+                    <i class="fa-solid fa-spray-can-sparkles"></i>
+
+                </div>
+
+
+                <div class="farm-category-content">
+
+                    <span>
+                        45+ Listings
+                    </span>
+
+                    <h3>
+                        Sprayers
+                    </h3>
+
+                    <p>
+                        Efficient crop spraying equipment for
+                        precise and reliable field treatment.
+                    </p>
+
+                </div>
+
+
+                <div class="farm-category-arrow">
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </div>
+
+            </a>
+
+
+
+            <!-- CATEGORY 07 -->
+
+            <a
+                href="404.html"
+                class="farm-category-card"
+                data-aos="fade-up"
+                data-aos-delay="300"
+            >
+
+                <div class="farm-category-icon">
+
+                    <i class="fa-solid fa-wheat-awn"></i>
+
+                </div>
+
+
+                <div class="farm-category-content">
+
+                    <span>
+                        55+ Listings
+                    </span>
+
+                    <h3>
+                        Ploughs
+                    </h3>
+
+                    <p>
+                        Heavy-duty ploughs for soil preparation,
+                        cultivation and field conditioning.
+                    </p>
+
+                </div>
+
+
+                <div class="farm-category-arrow">
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </div>
+
+            </a>
+
+
+
+            <!-- CATEGORY 08 -->
+
+            <a
+                href="404.html"
+                class="farm-category-card"
+                data-aos="fade-up"
+                data-aos-delay="400"
+            >
+
+                <div class="farm-category-icon">
+
+                    <i class="fa-solid fa-toolbox"></i>
+
+                </div>
+
+
+                <div class="farm-category-content">
+
+                    <span>
+                        90+ Listings
+                    </span>
+
+                    <h3>
+                        Farm Tools
+                    </h3>
+
+                    <p>
+                        Essential professional tools for
+                        maintenance, repair and daily farm work.
+                    </p>
+
+                </div>
+
+
+                <div class="farm-category-arrow">
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </div>
+
+            </a>
+
+        </div>
+
+
+
+        <!-- =====================================================
+             CATEGORY CTA
+        ====================================================== -->
+
+        <div
+            class="farm-category-bottom"
+            data-aos="fade-up"
+            data-aos-delay="150"
+        >
+
+            <div class="farm-category-bottom-icon">
+
+                <i class="fa-solid fa-layer-group"></i>
+
+            </div>
+
+
+            <div class="farm-category-bottom-content">
+
+                <span>
+                    EXPLORE THE MARKETPLACE
+                </span>
+
+                <h3>
+                    Can't find the equipment you need?
+                </h3>
+
+                <p>
+                    Explore our complete marketplace to discover
+                    more machinery, tools and agricultural solutions.
+                </p>
+
+            </div>
+
+
+            <a
+                href="404.html"
+                class="farm-category-button"
+            >
+
+                Explore All
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================================================
+     FARM EQUIPMENT MARKETPLACE FOOTER
+========================================================== -->
+
+<footer class="farm-footer">
+
+     
+    <!-- =====================================================
+         MAIN FOOTER
+    ====================================================== -->
+
+    <div class="farm-footer-main">
+
+        <div class="farm-footer-container">
+
+            <div class="farm-footer-grid">
+
+
+                <!-- =================================================
+                     BRAND COLUMN
+                ================================================== -->
+
+                <div class="farm-footer-brand" 
+                data-aos="fade-up" 
+                data-aos-delay="0" > 
+                    <a href="index.html" 
+                    class="farm-footer-logo" > 
+                        <img src="Stackly-logo-Blue.webp" 
+                        alt="FarmEquip Marketplace Logo" 
+                        class="farm-footer-logo-image" > 
+                    </a>
+
+
+                    <p>
+                        A trusted marketplace connecting farmers with
+                        quality agricultural equipment, machinery,
+                        tools and reliable sellers.
+                    </p>
+
+
+                    <!-- SOCIAL LINKS -->
+
+                    <div class="farm-footer-socials">
+
+                        <a
+                            href="404.html"
+                            aria-label="Facebook"
+                        >
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+
+                        <a
+                            href="404.html"
+                            aria-label="Instagram"
+                        >
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+
+                        <a
+                            href="404.html"
+                            aria-label="LinkedIn"
+                        >
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+
+                        <a
+                            href="404.html"
+                            aria-label="YouTube"
+                        >
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- =================================================
+                     COMPANY
+                ================================================== -->
+
+                <div
+                    class="farm-footer-column"
+                    data-aos="fade-up"
+                    data-aos-delay="400"
+                >
+
+                    <h3>
+                        Quick Link
+                    </h3>
+
+                    <ul>
+
+                        <li>
+                            <a href="index.html">
+                                <i class="fa-solid fa-angle-right"></i>
+                                Home
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="services.html">
+                                <i class="fa-solid fa-angle-right"></i>
+                                Services
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="equipment.html">
+                                <i class="fa-solid fa-angle-right"></i>
+                                Equipment
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="about.html">
+                                <i class="fa-solid fa-angle-right"></i>
+                                About
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="blog.html">
+                                <i class="fa-solid fa-angle-right"></i>
+                                Blog
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="contact.html">
+                                <i class="fa-solid fa-angle-right"></i>
+                                Contact
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+
+
+                <!-- =================================================
+                     MARKETPLACE
+                ================================================== -->
+
+                <div
+                    class="farm-footer-column"
+                    data-aos="fade-up"
+                    data-aos-delay="100"
+                >
+
+                    <h3>
+                        Marketplace
+                    </h3>
+
+                    <ul>
+
+                        <li>
+                            <a href="404.html">
+                                <i class="fa-solid fa-angle-right"></i>
+                                Browse Equipment
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="404.html">
+                                <i class="fa-solid fa-angle-right"></i>
+                                Tractors
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="404.html">
+                                <i class="fa-solid fa-angle-right"></i>
+                                Harvesters
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="404.html">
+                                <i class="fa-solid fa-angle-right"></i>
+                                Implements
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="404.html">
+                                <i class="fa-solid fa-angle-right"></i>
+                                Farm Tools
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="404.html">
+                                <i class="fa-solid fa-angle-right"></i>
+                                Used Equipment
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+        
+<!-- =================================================
+     CONTACT / ADDRESS
+================================================== -->
+
+<div
+    class="farm-footer-column farm-footer-contact"
+    data-aos="fade-up"
+    data-aos-delay="200"
+>
+
+    <h3>
+        Contact Us
+    </h3>
+
+    <ul>
+
+        <li>
+            <a>
+                <i class="fa-solid fa-location-dot"></i>
+
+                <span>
+                    123 Greenfield Road,<br>
+                    Chennai, Tamil Nadu,<br>
+                    India - 600001
+                </span>
+            </a>
+        </li>
+
+        <li>
+            <a >
+                <i class="fa-solid fa-phone"></i>
+
+                <span>
+                    +91 98765 43210
+                </span>
+            </a>
+        </li>
+
+        <li>
+            <a>
+                <i class="fa-solid fa-envelope"></i>
+
+                <span>
+                    info@stackly.com
+                </span>
+            </a>
+        </li>
+
+        <li>
+            <a >
+                <i class="fa-regular fa-clock"></i>
+
+                <span>
+                    Mon - Sat: 9:00 AM - 6:00 PM
+                </span>
+            </a>
+        </li>
+
+    </ul>
+
+</div>
+
+
+
+            </div>
+
+
+            <!-- =====================================================
+                 NEWSLETTER
+            ====================================================== -->
+
+            <div
+                class="farm-footer-newsletter"
+                data-aos="fade-up"
+            >
+
+                <div class="farm-footer-newsletter-content">
+
+                    <div class="farm-footer-newsletter-icon">
+
+                        <i class="fa-regular fa-envelope"></i>
+
+                    </div>
+
+                    <div>
+
+                        <span>
+                            FARMING UPDATES
+                        </span>
+
+                        <h3>
+                            Stay informed. Grow smarter.
+                        </h3>
+
+                        <p>
+                            Get the latest equipment insights,
+                            marketplace updates and farming tips.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <form
+                    class="farm-footer-newsletter-form"
+                >
+
+                    <div class="farm-footer-input">
+
+                        <i class="fa-regular fa-envelope"></i>
+
+                        <input
+                            type="email"
+                            placeholder="Enter your email address"
+                            aria-label="Email address"
+                            required
+                        >
+
+                    </div>
+
+                    <button
+                        type="submit"
+                    >
+
+                        Subscribe
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </form>
+
+            </div>
+
+
+
+            <!-- =====================================================
+                 FOOTER BOTTOM
+            ====================================================== -->
+
+            <div class="farm-footer-bottom">
+
+                <p>
+                    © 2026 Stackly Marketplace.
+                    All rights reserved.
+                </p>
+
+
+                <div class="farm-footer-legal">
+
+                    <a href="404.html">
+                        Privacy Policy
+                    </a>
+
+                    <span></span>
+
+                    <a href="404.html">
+                        Terms & Conditions
+                    </a>
+
+                    <span></span>
+
+                    <a href="404.html">
+                        Cookie Policy
+                    </a>
+
+                </div>
+
+
+                <a
+                    href="#"
+                    class="farm-footer-top"
+                    aria-label="Back to top"
+                >
+
+                    <i class="fa-solid fa-arrow-up"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+    <!-- =========================================================
+         AOS
+    ========================================================== -->
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+
+    <!-- =========================================================
+         JS
+    ========================================================== -->
+
+    <script src="index.js"></script>
+
+</body>
+
+</html>

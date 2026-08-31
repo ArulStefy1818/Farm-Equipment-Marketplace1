@@ -1,0 +1,1705 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Stackly Farm Equipment Marketplace Admin Dashboard"
+    >
+
+    <title>
+        Stackly | Admin Dashboard
+    </title>
+
+
+    <!-- =========================================================
+         GOOGLE FONTS
+    ========================================================== -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <!-- =========================================================
+         FONT AWESOME
+    ========================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    >
+
+
+    <!-- =========================================================
+         CSS
+    ========================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="admin.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================================================
+         MOBILE OVERLAY
+    ========================================================== -->
+
+    <div
+        class="sidebar-overlay"
+        id="sidebarOverlay"
+    ></div>
+
+
+
+    <!-- =========================================================
+         ADMIN LAYOUT
+    ========================================================== -->
+
+    <div class="admin-layout">
+
+
+        <!-- =====================================================
+             SIDEBAR
+        ====================================================== -->
+
+        <aside
+            class="admin-sidebar"
+            id="adminSidebar"
+        >
+
+
+            <!-- LOGO -->
+
+            <div class="sidebar-logo">
+
+                <a
+                    href="admin.html"
+                    class="admin-logo"
+                >
+
+                    <img
+                        src="Stackly-logo-Blue.webp"
+                        alt="Stackly Logo"
+                    >
+
+                </a>
+
+
+                <!-- MOBILE CLOSE -->
+
+                <button
+    type="button"
+    class="sidebar-close"
+    id="sidebarClose"
+    aria-label="Close menu"
+>
+    <i class="fa-solid fa-xmark"></i>
+</button>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 ADMIN PROFILE
+            ================================================== -->
+
+            <div class="admin-profile">
+
+                <div class="admin-avatar">
+
+                    <i class="fa-solid fa-user-shield"></i>
+
+                </div>
+
+                <div>
+
+                    <strong>
+                        Administrator
+                    </strong>
+
+                    <span>
+                        Marketplace Admin
+                    </span>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 SIDEBAR NAVIGATION
+            ================================================== -->
+
+            <nav class="sidebar-nav">
+
+
+                <p class="nav-title">
+                    MAIN MENU
+                </p>
+
+
+                <a
+                    href="admin.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-chart-pie"></i>
+
+                    </span>
+
+                    <span>
+                        Dashboard
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="admin-equipment.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-tractor"></i>
+
+                    </span>
+
+                    <span>
+                        Equipment
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="admin-sellers.html"
+                    class="sidebar-link active"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-store"></i>
+
+                    </span>
+
+                    <span>
+                        Sellers
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="admin-clients.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-users"></i>
+
+                    </span>
+
+                    <span>
+                        Clients
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="admin-orders.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-cart-shopping"></i>
+
+                    </span>
+
+                    <span>
+                        Orders
+                    </span>
+
+                </a>
+
+ 
+                <p class="nav-title second-title">
+                    MANAGEMENT
+                </p>
+
+
+                <a
+                    href="admin-requests.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-clipboard-list"></i>
+
+                    </span>
+
+                    <span>
+                        Requests
+                    </span>
+
+                    <span class="nav-badge">
+                        8
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="admin-notifications.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-regular fa-bell"></i>
+
+                    </span>
+
+                    <span>
+                        Notifications
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="admin-settings.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-gear"></i>
+
+                    </span>
+
+                    <span>
+                        Settings
+                    </span>
+
+                </a>
+
+            </nav>
+
+
+
+            <!-- =================================================
+                 SIDEBAR BOTTOM
+            ================================================== -->
+
+            <div class="sidebar-bottom">
+
+                <!-- EXIT -->
+
+                <button
+                    type="button"
+                    class="sidebar-exit"
+                    id="logoutButton"
+                >
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    <span>
+                        Logout
+                    </span>
+
+                </button>
+
+            </div>
+
+        </aside>
+
+
+
+        <!-- =====================================================
+             MAIN CONTENT
+        ====================================================== -->
+
+        <main class="admin-main">
+
+
+            <!-- =================================================
+                 TOPBAR
+            ================================================== -->
+
+            <header class="admin-topbar">
+
+
+                <!-- MOBILE HAMBURGER -->
+
+                <button
+    type="button"
+    class="hamburger"
+    id="hamburger"
+    aria-label="Open menu"
+>
+    <i class="fa-solid fa-bars"></i>
+</button>
+
+
+                <!-- PAGE TITLE -->
+
+                <div class="topbar-title">
+
+                    <span>
+                        FARM EQUIPMENT MARKETPLACE
+                    </span>
+
+                    <h1>
+                        Admin Dashboard
+                    </h1>
+
+                </div>
+
+
+
+                <!-- =================================================
+                     TOP RIGHT
+                ================================================== -->
+
+                <div class="topbar-right">
+
+
+                    <!-- NOTIFICATION -->
+
+                    <a
+    href="404-admin.html"
+    class="topbar-icon"
+    title="Notifications"
+>
+    <i class="fa-regular fa-bell"></i>
+    <span class="notification-dot"></span>
+</a>
+
+
+
+                    <!-- EMAIL -->
+
+                    <div class="user-email">
+
+                        <div class="email-avatar">
+
+                            <i class="fa-regular fa-user"></i>
+
+                        </div>
+
+                        <div class="email-info">
+
+                            <span>
+                                Logged in as
+                            </span>
+
+                            <strong
+                                id="adminEmail"
+                            >
+                                admin@example.com
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+<!-- =========================================================
+     SELLERS PAGE CONTENT
+========================================================= -->
+
+<section class="sellers-page-content">
+
+
+    <!-- =====================================================
+         SELLER PAGE HERO
+    ====================================================== -->
+
+    <div
+        class="seller-hero"
+        data-aos="fade-up"
+    >
+
+        <div class="seller-hero-content">
+
+            <span class="section-label">
+
+                <i class="fa-solid fa-store"></i>
+
+                SELLER MANAGEMENT
+
+            </span>
+
+            <h2>
+
+                Grow and manage your
+                <strong>seller network.</strong>
+
+            </h2>
+
+            <p>
+
+                Monitor seller performance, verification status,
+                marketplace activity and business growth from one
+                centralized dashboard.
+
+            </p>
+
+        </div>
+
+
+        <div class="seller-hero-actions">
+
+            <a
+                href="404-admin.html"
+                class="primary-btn"
+            >
+
+                <i class="fa-solid fa-user-plus"></i>
+
+                Add Seller
+
+            </a>
+
+            <a
+                href="404-admin.html"
+                class="secondary-btn"
+            >
+
+                <i class="fa-solid fa-download"></i>
+
+                Export Report
+
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- =====================================================
+         SELLER HEALTH + VERIFICATION
+    ====================================================== -->
+
+    <div class="seller-overview-grid">
+
+
+        <!-- =================================================
+             SELLER HEALTH
+        ================================================== -->
+
+        <div
+            class="seller-panel seller-health-card"
+            data-aos="fade-up"
+        >
+
+            <div class="card-header">
+
+                <div>
+
+                    <span class="card-label">
+                        SELLER HEALTH
+                    </span>
+
+                    <h3>
+                        Marketplace Seller Health
+                    </h3>
+
+                </div>
+
+                <a
+                    href="404-admin.html"
+                    class="view-all"
+                >
+
+                    Details
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+            </div>
+
+
+            <div class="seller-health-content">
+
+
+                <div class="health-score">
+
+                    <div class="health-circle">
+
+                        <strong>
+                            86%
+                        </strong>
+
+                        <span>
+                            Healthy
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="health-details">
+
+                    <div class="health-item">
+
+                        <div>
+
+                            <span>
+                                Active Sellers
+                            </span>
+
+                            <strong>
+                                364
+                            </strong>
+
+                        </div>
+
+                        <div class="health-progress">
+
+                            <span style="width:75%;"></span>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="health-item">
+
+                        <div>
+
+                            <span>
+                                Verified Sellers
+                            </span>
+
+                            <strong>
+                                412
+                            </strong>
+
+                        </div>
+
+                        <div class="health-progress">
+
+                            <span style="width:85%;"></span>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="health-item">
+
+                        <div>
+
+                            <span>
+                                Profile Completion
+                            </span>
+
+                            <strong>
+                                91%
+                            </strong>
+
+                        </div>
+
+                        <div class="health-progress">
+
+                            <span style="width:91%;"></span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- =================================================
+             VERIFICATION PIPELINE
+        ================================================== -->
+
+        <div
+            class="seller-panel verification-card"
+            data-aos="fade-up"
+            data-aos-delay="100"
+        >
+
+            <div class="card-header">
+
+                <div>
+
+                    <span class="card-label">
+                        VERIFICATION
+                    </span>
+
+                    <h3>
+                        Seller Pipeline
+                    </h3>
+
+                </div>
+
+            </div>
+
+
+            <div class="verification-pipeline">
+
+
+                <div class="pipeline-item">
+
+                    <div class="pipeline-icon blue">
+
+                        <i class="fa-solid fa-user-plus"></i>
+
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            New Applications
+                        </strong>
+
+                        <span>
+                            24 sellers
+                        </span>
+
+                    </div>
+
+                    <b>
+                        24
+                    </b>
+
+                </div>
+
+
+
+                <div class="pipeline-item">
+
+                    <div class="pipeline-icon gold">
+
+                        <i class="fa-solid fa-file-circle-check"></i>
+
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            Documents Review
+                        </strong>
+
+                        <span>
+                            Awaiting verification
+                        </span>
+
+                    </div>
+
+                    <b>
+                        38
+                    </b>
+
+                </div>
+
+
+
+                <div class="pipeline-item">
+
+                    <div class="pipeline-icon green">
+
+                        <i class="fa-solid fa-circle-check"></i>
+
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            Verified Sellers
+                        </strong>
+
+                        <span>
+                            Successfully verified
+                        </span>
+
+                    </div>
+
+                    <b>
+                        412
+                    </b>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =====================================================
+         SELLER DIRECTORY
+    ====================================================== -->
+
+    <div
+        class="seller-directory-card"
+        data-aos="fade-up"
+    >
+
+        <div class="card-header">
+
+            <div>
+
+                <span class="card-label">
+                    SELLER DIRECTORY
+                </span>
+
+                <h3>
+                    Marketplace Sellers
+                </h3>
+
+            </div>
+
+            <a
+                href="404-admin.html"
+                class="view-all"
+            >
+
+                View All
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </a>
+
+        </div>
+
+        <!-- SELLER LIST -->
+
+        <div class="seller-list">
+
+
+            <!-- SELLER 1 -->
+
+            <div class="seller-row">
+
+                <div class="seller-company">
+
+                    <div class="seller-avatar green">
+
+                        GV
+
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            Green Valley Farms
+                        </strong>
+
+                        <span>
+                            Seller ID · SEL-20481
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="seller-location">
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    Chennai
+
+                </div>
+
+
+                <div class="seller-equipment">
+
+                    <strong>
+                        86
+                    </strong>
+
+                    <span>
+                        Listings
+                    </span>
+
+                </div>
+
+
+                <div class="seller-sales">
+
+                    <strong>
+                        ₹42.8L
+                    </strong>
+
+                    <span>
+                        Sales
+                    </span>
+
+                </div>
+
+
+                <span class="seller-status verified">
+                    Verified
+                </span>
+
+
+                <a
+                    href="404-admin.html"
+                    class="table-action"
+                    title="View seller"
+                >
+
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                </a>
+
+            </div>
+
+
+
+            <!-- SELLER 2 -->
+
+            <div class="seller-row">
+
+                <div class="seller-company">
+
+                    <div class="seller-avatar blue">
+
+                        TA
+
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            Tamil Agro Machines
+                        </strong>
+
+                        <span>
+                            Seller ID · SEL-20472
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="seller-location">
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    Coimbatore
+
+                </div>
+
+
+                <div class="seller-equipment">
+
+                    <strong>
+                        64
+                    </strong>
+
+                    <span>
+                        Listings
+                    </span>
+
+                </div>
+
+
+                <div class="seller-sales">
+
+                    <strong>
+                        ₹36.4L
+                    </strong>
+
+                    <span>
+                        Sales
+                    </span>
+
+                </div>
+
+
+                <span class="seller-status pending">
+                    Pending
+                </span>
+
+
+                <a
+                    href="404-admin.html"
+                    class="table-action"
+                    title="View seller"
+                >
+
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                </a>
+
+            </div>
+
+
+
+            <!-- SELLER 3 -->
+
+            <div class="seller-row">
+
+                <div class="seller-company">
+
+                    <div class="seller-avatar gold">
+
+                        CA
+
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            Cauvery Agro
+                        </strong>
+
+                        <span>
+                            Seller ID · SEL-20463
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="seller-location">
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    Thanjavur
+
+                </div>
+
+
+                <div class="seller-equipment">
+
+                    <strong>
+                        52
+                    </strong>
+
+                    <span>
+                        Listings
+                    </span>
+
+                </div>
+
+
+                <div class="seller-sales">
+
+                    <strong>
+                        ₹31.7L
+                    </strong>
+
+                    <span>
+                        Sales
+                    </span>
+
+                </div>
+
+
+                <span class="seller-status verified">
+                    Verified
+                </span>
+
+
+                <a
+                    href="404-admin.html"
+                    class="table-action"
+                    title="View seller"
+                >
+
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                </a>
+
+            </div>
+
+
+
+            <!-- SELLER 4 -->
+
+            <div class="seller-row">
+
+                <div class="seller-company">
+
+                    <div class="seller-avatar orange">
+
+                        FT
+
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            FarmTech India
+                        </strong>
+
+                        <span>
+                            Seller ID · SEL-20451
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="seller-location">
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    Madurai
+
+                </div>
+
+
+                <div class="seller-equipment">
+
+                    <strong>
+                        41
+                    </strong>
+
+                    <span>
+                        Listings
+                    </span>
+
+                </div>
+
+
+                <div class="seller-sales">
+
+                    <strong>
+                        ₹24.6L
+                    </strong>
+
+                    <span>
+                        Sales
+                    </span>
+
+                </div>
+
+
+                <span class="seller-status review">
+                    Review
+                </span>
+
+
+                <a
+                    href="404-admin.html"
+                    class="table-action"
+                    title="View seller"
+                >
+
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                </a>
+
+            </div>
+
+
+
+            <!-- SELLER 5 -->
+
+            <div class="seller-row">
+
+                <div class="seller-company">
+
+                    <div class="seller-avatar purple">
+
+                        SF
+
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            Southern Farm Works
+                        </strong>
+
+                        <span>
+                            Seller ID · SEL-20442
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="seller-location">
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    Salem
+
+                </div>
+
+
+                <div class="seller-equipment">
+
+                    <strong>
+                        35
+                    </strong>
+
+                    <span>
+                        Listings
+                    </span>
+
+                </div>
+
+
+                <div class="seller-sales">
+
+                    <strong>
+                        ₹19.8L
+                    </strong>
+
+                    <span>
+                        Sales
+                    </span>
+
+                </div>
+
+
+                <span class="seller-status verified">
+                    Verified
+                </span>
+
+
+                <a
+                    href="404-admin.html"
+                    class="table-action"
+                    title="View seller"
+                >
+
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =====================================================
+         BOTTOM ANALYTICS GRID
+    ====================================================== -->
+
+    <div class="seller-bottom-grid">
+
+
+        <!-- =================================================
+             TOP PERFORMING SELLERS
+        ================================================== -->
+
+        <div
+            class="seller-panel top-sellers-card"
+            data-aos="fade-up"
+        >
+
+            <div class="card-header">
+
+                <div>
+
+                    <span class="card-label">
+                        PERFORMANCE
+                    </span>
+
+                    <h3>
+                        Top Performing Sellers
+                    </h3>
+
+                </div>
+
+                <a
+                    href="404-admin.html"
+                    class="view-all"
+                >
+                    Reports
+                </a>
+
+            </div>
+
+
+            <div class="top-seller-list">
+
+
+                <div class="top-seller-item">
+
+                    <span class="seller-rank">
+                        01
+                    </span>
+
+                    <div class="seller-avatar green">
+                        GV
+                    </div>
+
+                    <div class="top-seller-info">
+
+                        <strong>
+                            Green Valley Farms
+                        </strong>
+
+                        <span>
+                            86 active listings
+                        </span>
+
+                    </div>
+
+                    <div class="top-seller-value">
+
+                        <strong>
+                            ₹42.8L
+                        </strong>
+
+                        <span>
+                            Revenue
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="top-seller-item">
+
+                    <span class="seller-rank">
+                        02
+                    </span>
+
+                    <div class="seller-avatar blue">
+                        TA
+                    </div>
+
+                    <div class="top-seller-info">
+
+                        <strong>
+                            Tamil Agro Machines
+                        </strong>
+
+                        <span>
+                            64 active listings
+                        </span>
+
+                    </div>
+
+                    <div class="top-seller-value">
+
+                        <strong>
+                            ₹36.4L
+                        </strong>
+
+                        <span>
+                            Revenue
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="top-seller-item">
+
+                    <span class="seller-rank">
+                        03
+                    </span>
+
+                    <div class="seller-avatar gold">
+                        CA
+                    </div>
+
+                    <div class="top-seller-info">
+
+                        <strong>
+                            Cauvery Agro
+                        </strong>
+
+                        <span>
+                            52 active listings
+                        </span>
+
+                    </div>
+
+                    <div class="top-seller-value">
+
+                        <strong>
+                            ₹31.7L
+                        </strong>
+
+                        <span>
+                            Revenue
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="top-seller-item">
+
+                    <span class="seller-rank">
+                        04
+                    </span>
+
+                    <div class="seller-avatar orange">
+                        FT
+                    </div>
+
+                    <div class="top-seller-info">
+
+                        <strong>
+                            FarmTech India
+                        </strong>
+
+                        <span>
+                            41 active listings
+                        </span>
+
+                    </div>
+
+                    <div class="top-seller-value">
+
+                        <strong>
+                            ₹24.6L
+                        </strong>
+
+                        <span>
+                            Revenue
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- =================================================
+             RECENT SELLER ACTIVITY
+        ================================================== -->
+
+        <div
+            class="seller-panel seller-activity-card"
+            data-aos="fade-up"
+            data-aos-delay="100"
+        >
+
+            <div class="card-header">
+
+                <div>
+
+                    <span class="card-label">
+                        LIVE ACTIVITY
+                    </span>
+
+                    <h3>
+                        Recent Seller Activity
+                    </h3>
+
+                </div>
+
+            </div>
+
+
+            <div class="seller-activity-list">
+
+
+                <div class="seller-activity-item">
+
+                    <div class="activity-icon green">
+
+                        <i class="fa-solid fa-user-check"></i>
+
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            Seller verified
+                        </strong>
+
+                        <span>
+                            Green Valley Farms
+                        </span>
+
+                        <small>
+                            8 minutes ago
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="seller-activity-item">
+
+                    <div class="activity-icon blue">
+
+                        <i class="fa-solid fa-store"></i>
+
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            New seller registered
+                        </strong>
+
+                        <span>
+                            Kaveri Farm Solutions
+                        </span>
+
+                        <small>
+                            24 minutes ago
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="seller-activity-item">
+
+                    <div class="activity-icon gold">
+
+                        <i class="fa-solid fa-file-circle-check"></i>
+
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            Documents submitted
+                        </strong>
+
+                        <span>
+                            Tamil Agro Machines
+                        </span>
+
+                        <small>
+                            42 minutes ago
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="seller-activity-item">
+
+                    <div class="activity-icon orange">
+
+                        <i class="fa-solid fa-tractor"></i>
+
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            New equipment added
+                        </strong>
+
+                        <span>
+                            Cauvery Agro · 4 listings
+                        </span>
+
+                        <small>
+                            1 hour ago
+                        </small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =====================================================
+         SELLER GROWTH SECTION
+    ====================================================== -->
+
+    <div
+        class="seller-growth-card"
+        data-aos="fade-up"
+    >
+
+        <div class="card-header">
+
+            <div>
+
+                <span class="card-label">
+                    SELLER GROWTH
+                </span>
+
+                <h3>
+                    Marketplace Seller Growth
+                </h3>
+
+            </div>
+
+            <a
+                href="404-admin.html"
+                class="view-all"
+            >
+
+                View Analytics
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </a>
+
+        </div>
+
+
+        <div class="growth-metrics">
+
+
+            <div class="growth-metric">
+
+                <span>
+                    NEW SELLERS
+                </span>
+
+                <strong>
+                    +64
+                </strong>
+
+                <small>
+                    <i class="fa-solid fa-arrow-up"></i>
+                    18.6% vs last month
+                </small>
+
+            </div>
+
+
+
+            <div class="growth-metric">
+
+                <span>
+                    SELLER REVENUE
+                </span>
+
+                <strong>
+                    ₹1.84Cr
+                </strong>
+
+                <small>
+                    <i class="fa-solid fa-arrow-up"></i>
+                    14.2% vs last month
+                </small>
+
+            </div>
+
+
+
+            <div class="growth-metric">
+
+                <span>
+                    ACTIVE LISTINGS
+                </span>
+
+                <strong>
+                    1,248
+                </strong>
+
+                <small>
+                    <i class="fa-solid fa-arrow-up"></i>
+                    11.8% this month
+                </small>
+
+            </div>
+
+
+
+            <div class="growth-metric">
+
+                <span>
+                    AVG. SELLER RATING
+                </span>
+
+                <strong>
+                    4.8/5
+                </strong>
+
+                <small>
+                    <i class="fa-solid fa-star"></i>
+                    Excellent marketplace score
+                </small>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+</section>
+    
+
+        </main>
+
+    </div>
+
+
+
+    <!-- =========================================================
+         JAVASCRIPT
+    ========================================================== -->
+
+    <script src="admin.js"></script>
+
+</body>
+
+</html>

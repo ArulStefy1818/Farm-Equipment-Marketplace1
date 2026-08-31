@@ -1,0 +1,1799 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Stackly Farm Equipment Marketplace Admin Dashboard"
+    >
+
+    <title>
+        Stackly | Admin Dashboard
+    </title>
+
+
+    <!-- =========================================================
+         GOOGLE FONTS
+    ========================================================== -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <!-- =========================================================
+         FONT AWESOME
+    ========================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    >
+
+
+    <!-- =========================================================
+         CSS
+    ========================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="admin.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================================================
+         MOBILE OVERLAY
+    ========================================================== -->
+
+    <div
+        class="sidebar-overlay"
+        id="sidebarOverlay"
+    ></div>
+
+
+
+    <!-- =========================================================
+         ADMIN LAYOUT
+    ========================================================== -->
+
+    <div class="admin-layout">
+
+
+        <!-- =====================================================
+             SIDEBAR
+        ====================================================== -->
+
+        <aside
+            class="admin-sidebar"
+            id="adminSidebar"
+        >
+
+
+            <!-- LOGO -->
+
+            <div class="sidebar-logo">
+
+                <a
+                    href="admin.html"
+                    class="admin-logo"
+                >
+
+                    <img
+                        src="Stackly-logo-Blue.webp"
+                        alt="Stackly Logo"
+                    >
+
+                </a>
+
+
+                <!-- MOBILE CLOSE -->
+
+                <button
+    type="button"
+    class="sidebar-close"
+    id="sidebarClose"
+    aria-label="Close menu"
+>
+    <i class="fa-solid fa-xmark"></i>
+</button>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 ADMIN PROFILE
+            ================================================== -->
+
+            <div class="admin-profile">
+
+                <div class="admin-avatar">
+
+                    <i class="fa-solid fa-user-shield"></i>
+
+                </div>
+
+                <div>
+
+                    <strong>
+                        Administrator
+                    </strong>
+
+                    <span>
+                        Marketplace Admin
+                    </span>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 SIDEBAR NAVIGATION
+            ================================================== -->
+
+            <nav class="sidebar-nav">
+
+
+                <p class="nav-title">
+                    MAIN MENU
+                </p>
+
+
+                <a
+                    href="admin.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-chart-pie"></i>
+
+                    </span>
+
+                    <span>
+                        Dashboard
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="admin-equipment.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-tractor"></i>
+
+                    </span>
+
+                    <span>
+                        Equipment
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="admin-sellers.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-store"></i>
+
+                    </span>
+
+                    <span>
+                        Sellers
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="admin-clients.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-users"></i>
+
+                    </span>
+
+                    <span>
+                        Clients
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="admin-orders.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-cart-shopping"></i>
+
+                    </span>
+
+                    <span>
+                        Orders
+                    </span>
+
+                </a>
+
+ 
+                <p class="nav-title second-title">
+                    MANAGEMENT
+                </p>
+
+
+                <a
+                    href="admin-requests.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-clipboard-list"></i>
+
+                    </span>
+
+                    <span>
+                        Requests
+                    </span>
+
+                    <span class="nav-badge">
+                        8
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="admin-notifications.html"
+                    class="sidebar-link active"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-regular fa-bell"></i>
+
+                    </span>
+
+                    <span>
+                        Notifications
+                    </span>
+
+                </a>
+
+
+                <a
+                    href="admin-settings.html"
+                    class="sidebar-link"
+                >
+
+                    <span class="nav-icon">
+
+                        <i class="fa-solid fa-gear"></i>
+
+                    </span>
+
+                    <span>
+                        Settings
+                    </span>
+
+                </a>
+
+            </nav>
+
+
+
+            <!-- =================================================
+                 SIDEBAR BOTTOM
+            ================================================== -->
+
+            <div class="sidebar-bottom">
+
+                <!-- EXIT -->
+
+                <button
+                    type="button"
+                    class="sidebar-exit"
+                    id="logoutButton"
+                >
+
+                    <i class="fa-solid fa-right-from-bracket"></i>
+
+                    <span>
+                        Logout
+                    </span>
+
+                </button>
+
+            </div>
+
+        </aside>
+
+
+
+        <!-- =====================================================
+             MAIN CONTENT
+        ====================================================== -->
+
+        <main class="admin-main">
+
+
+            <!-- =================================================
+                 TOPBAR
+            ================================================== -->
+
+            <header class="admin-topbar">
+
+
+                <!-- MOBILE HAMBURGER -->
+
+                <button
+    type="button"
+    class="hamburger"
+    id="hamburger"
+    aria-label="Open menu"
+>
+    <i class="fa-solid fa-bars"></i>
+</button>
+
+
+                <!-- PAGE TITLE -->
+
+                <div class="topbar-title">
+
+                    <span>
+                        FARM EQUIPMENT MARKETPLACE
+                    </span>
+
+                    <h1>
+                        Admin Dashboard
+                    </h1>
+
+                </div>
+
+
+
+                <!-- =================================================
+                     TOP RIGHT
+                ================================================== -->
+
+                <div class="topbar-right">
+
+
+                    <!-- NOTIFICATION -->
+
+                    <a
+    href="404-admin.html"
+    class="topbar-icon"
+    title="Notifications"
+>
+    <i class="fa-regular fa-bell"></i>
+    <span class="notification-dot"></span>
+</a>
+
+
+
+                    <!-- EMAIL -->
+
+                    <div class="user-email">
+
+                        <div class="email-avatar">
+
+                            <i class="fa-regular fa-user"></i>
+
+                        </div>
+
+                        <div class="email-info">
+
+                            <span>
+                                Logged in as
+                            </span>
+
+                            <strong
+                                id="adminEmail"
+                            >
+                                admin@example.com
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+
+<!-- =========================================================
+     NOTIFICATIONS PAGE CONTENT
+========================================================== -->
+
+
+<section class="admin-alert-page">
+
+
+    <!-- =====================================================
+         NOTIFICATION HERO
+    ====================================================== -->
+
+    <div
+        class="admin-alert-hero"
+        data-aos="fade-up"
+        data-aos-duration="900"
+    >
+
+        <div class="admin-alert-hero-content">
+
+            <span class="admin-alert-label">
+
+                <i class="fa-regular fa-bell"></i>
+
+                NOTIFICATION CENTER
+
+            </span>
+
+            <h2>
+
+                Stay informed about
+                <strong>every marketplace update.</strong>
+
+            </h2>
+
+            <p>
+
+                Monitor equipment activity, seller approvals,
+                customer requests, orders, payments and important
+                marketplace alerts from one central workspace.
+
+            </p>
+
+        </div>
+
+
+        <div class="admin-alert-hero-actions">
+
+            <button
+                type="button"
+                class="admin-alert-primary-btn"
+                id="markAllRead"
+            >
+
+                <i class="fa-solid fa-check-double"></i>
+
+                Mark All Read
+
+            </button>
+
+            <a
+                href="404-admin.html"
+                class="admin-alert-secondary-btn"
+            >
+
+                <i class="fa-solid fa-gear"></i>
+
+                Notification Settings
+
+            </a>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =====================================================
+         NOTIFICATION STATISTICS
+    ====================================================== -->
+
+    <div class="admin-alert-stats-grid">
+
+
+        <!-- TOTAL -->
+
+        <div
+            class="admin-alert-stat-card"
+            data-aos="fade-up"
+        >
+
+            <div class="admin-alert-stat-icon alert-green">
+
+                <i class="fa-regular fa-bell"></i>
+
+            </div>
+
+            <div class="admin-alert-stat-content">
+
+                <span>
+                    TOTAL NOTIFICATIONS
+                </span>
+
+                <strong>
+                    1,284
+                </strong>
+
+                <small>
+
+                    <i class="fa-solid fa-arrow-up"></i>
+
+                    12.8% this month
+
+                </small>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- UNREAD -->
+
+        <div
+            class="admin-alert-stat-card"
+            data-aos="fade-up"
+            data-aos-delay="80"
+        >
+
+            <div class="admin-alert-stat-icon alert-yellow">
+
+                <i class="fa-solid fa-envelope"></i>
+
+            </div>
+
+            <div class="admin-alert-stat-content">
+
+                <span>
+                    UNREAD
+                </span>
+
+                <strong>
+                    28
+                </strong>
+
+                <small>
+                    Requires attention
+                </small>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- URGENT -->
+
+        <div
+            class="admin-alert-stat-card"
+            data-aos="fade-up"
+            data-aos-delay="160"
+        >
+
+            <div class="admin-alert-stat-icon alert-red">
+
+                <i class="fa-solid fa-triangle-exclamation"></i>
+
+            </div>
+
+            <div class="admin-alert-stat-content">
+
+                <span>
+                    URGENT ALERTS
+                </span>
+
+                <strong>
+                    6
+                </strong>
+
+                <small>
+
+                    <i class="fa-solid fa-bolt"></i>
+
+                    Immediate action
+
+                </small>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- TODAY -->
+
+        <div
+            class="admin-alert-stat-card"
+            data-aos="fade-up"
+            data-aos-delay="240"
+        >
+
+            <div class="admin-alert-stat-icon alert-green">
+
+                <i class="fa-solid fa-calendar-day"></i>
+
+            </div>
+
+            <div class="admin-alert-stat-content">
+
+                <span>
+                    TODAY
+                </span>
+
+                <strong>
+                    84
+                </strong>
+
+                <small>
+                    New notifications
+                </small>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =====================================================
+         NOTIFICATION CONTROL BAR
+    ====================================================== -->
+
+    <div
+        class="admin-alert-control"
+        data-aos="fade-up"
+    >
+
+        <div class="admin-alert-tabs">
+
+            <button
+                type="button"
+                class="admin-alert-tab active"
+                data-filter="all"
+            >
+
+                <i class="fa-solid fa-layer-group"></i>
+
+                All
+
+                <span>
+                    84
+                </span>
+
+            </button>
+
+
+            <button
+                type="button"
+                class="admin-alert-tab"
+                data-filter="unread"
+            >
+
+                <i class="fa-solid fa-envelope"></i>
+
+                Unread
+
+                <span>
+                    28
+                </span>
+
+            </button>
+
+
+            <button
+                type="button"
+                class="admin-alert-tab"
+                data-filter="urgent"
+            >
+
+                <i class="fa-solid fa-bolt"></i>
+
+                Urgent
+
+                <span>
+                    6
+                </span>
+
+            </button>
+
+
+            <button
+                type="button"
+                class="admin-alert-tab"
+                data-filter="system"
+            >
+
+                <i class="fa-solid fa-server"></i>
+
+                System
+
+            </button>
+
+        </div>
+
+
+         
+
+    </div>
+
+
+
+    <!-- =====================================================
+         MAIN NOTIFICATION GRID
+    ====================================================== -->
+
+    <div class="admin-alert-main-grid">
+
+
+        <!-- =================================================
+             NOTIFICATION FEED
+        ================================================== -->
+
+        <div
+            class="admin-alert-feed-card"
+            data-aos="fade-up"
+        >
+
+            <div class="admin-alert-card-header">
+
+                <div>
+
+                    <span class="admin-alert-card-label">
+                        LIVE UPDATES
+                    </span>
+
+                    <h3>
+                        Recent Notifications
+                    </h3>
+
+                </div>
+
+                 
+            </div>
+
+
+
+            <!-- TODAY -->
+
+            <div class="admin-alert-day">
+
+                <span>
+                    TODAY
+                </span>
+
+            </div>
+
+
+
+            <!-- NOTIFICATION 1 -->
+
+            <div
+                class="admin-alert-item unread urgent"
+                data-type="urgent"
+            >
+
+                <div class="admin-alert-item-icon alert-red">
+
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+
+                </div>
+
+                <div class="admin-alert-item-content">
+
+                    <div class="admin-alert-item-title">
+
+                        <strong>
+                            Urgent equipment verification required
+                        </strong>
+
+                        <span class="admin-alert-unread-dot"></span>
+
+                    </div>
+
+                    <p>
+
+                        Equipment request
+                        <b>#REQ-9284</b>
+                        for John Deere 5075E requires immediate
+                        verification.
+
+                    </p>
+
+                    <small>
+
+                        <i class="fa-regular fa-clock"></i>
+
+                        12 minutes ago
+
+                    </small>
+
+                </div>
+
+                <a
+                    href="404-admin.html"
+                    class="admin-alert-open"
+                >
+
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                </a>
+
+            </div>
+
+
+
+            <!-- NOTIFICATION 2 -->
+
+            <div
+                class="admin-alert-item unread"
+                data-type="unread"
+            >
+
+                <div class="admin-alert-item-icon alert-green">
+
+                    <i class="fa-solid fa-store"></i>
+
+                </div>
+
+                <div class="admin-alert-item-content">
+
+                    <div class="admin-alert-item-title">
+
+                        <strong>
+                            New seller application received
+                        </strong>
+
+                        <span class="admin-alert-unread-dot"></span>
+
+                    </div>
+
+                    <p>
+
+                        GreenField Machinery has submitted
+                        documents for seller verification.
+
+                    </p>
+
+                    <small>
+
+                        <i class="fa-regular fa-clock"></i>
+
+                        28 minutes ago
+
+                    </small>
+
+                </div>
+
+                <a
+                    href="404-admin.html"
+                    class="admin-alert-open"
+                >
+
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                </a>
+
+            </div>
+
+
+
+            <!-- NOTIFICATION 3 -->
+
+            <div
+                class="admin-alert-item unread"
+                data-type="unread"
+            >
+
+                <div class="admin-alert-item-icon alert-yellow">
+
+                    <i class="fa-solid fa-cart-shopping"></i>
+
+                </div>
+
+                <div class="admin-alert-item-content">
+
+                    <div class="admin-alert-item-title">
+
+                        <strong>
+                            New marketplace order received
+                        </strong>
+
+                        <span class="admin-alert-unread-dot"></span>
+
+                    </div>
+
+                    <p>
+
+                        Order <b>#ORD-7418</b> has been successfully
+                        placed for a Mahindra 575 DI tractor.
+
+                    </p>
+
+                    <small>
+
+                        <i class="fa-regular fa-clock"></i>
+
+                        42 minutes ago
+
+                    </small>
+
+                </div>
+
+                <a
+                    href="404-admin.html"
+                    class="admin-alert-open"
+                >
+
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                </a>
+
+            </div>
+
+
+
+            <!-- NOTIFICATION 4 -->
+
+            <div
+                class="admin-alert-item"
+                data-type="system"
+            >
+
+                <div class="admin-alert-item-icon alert-green">
+
+                    <i class="fa-solid fa-circle-check"></i>
+
+                </div>
+
+                <div class="admin-alert-item-content">
+
+                    <div class="admin-alert-item-title">
+
+                        <strong>
+                            Seller verification completed
+                        </strong>
+
+                    </div>
+
+                    <p>
+
+                        GreenFarm Agricultural Solutions has been
+                        successfully verified.
+
+                    </p>
+
+                    <small>
+
+                        <i class="fa-regular fa-clock"></i>
+
+                        1 hour ago
+
+                    </small>
+
+                </div>
+
+                <a
+                    href="404-admin.html"
+                    class="admin-alert-open"
+                >
+
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                </a>
+
+            </div>
+
+
+
+            <!-- NOTIFICATION 5 -->
+
+            <div
+                class="admin-alert-item"
+                data-type="system"
+            >
+
+                <div class="admin-alert-item-icon alert-green">
+
+                    <i class="fa-solid fa-truck-fast"></i>
+
+                </div>
+
+                <div class="admin-alert-item-content">
+
+                    <div class="admin-alert-item-title">
+
+                        <strong>
+                            Delivery status updated
+                        </strong>
+
+                    </div>
+
+                    <p>
+
+                        Order <b>#ORD-7402</b> has been dispatched
+                        and is currently in transit.
+
+                    </p>
+
+                    <small>
+
+                        <i class="fa-regular fa-clock"></i>
+
+                        1 hour ago
+
+                    </small>
+
+                </div>
+
+                <a
+                    href="404-admin.html"
+                    class="admin-alert-open"
+                >
+
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                </a>
+
+            </div>
+
+
+
+            <!-- NOTIFICATION 6 -->
+
+            <div
+                class="admin-alert-item"
+                data-type="system"
+            >
+
+                <div class="admin-alert-item-icon alert-green">
+
+                    <i class="fa-solid fa-user-plus"></i>
+
+                </div>
+
+                <div class="admin-alert-item-content">
+
+                    <div class="admin-alert-item-title">
+
+                        <strong>
+                            New client registered
+                        </strong>
+
+                    </div>
+
+                    <p>
+
+                        A new customer from Thanjavur has created
+                        a marketplace account.
+
+                    </p>
+
+                    <small>
+
+                        <i class="fa-regular fa-clock"></i>
+
+                        2 hours ago
+
+                    </small>
+
+                </div>
+
+                <a
+                    href="404-admin.html"
+                    class="admin-alert-open"
+                >
+
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                </a>
+
+            </div>
+
+
+
+            <!-- YESTERDAY -->
+
+            <div class="admin-alert-day">
+
+                <span>
+                    YESTERDAY
+                </span>
+
+            </div>
+
+
+
+            <!-- NOTIFICATION 7 -->
+
+            <div
+                class="admin-alert-item"
+                data-type="system"
+            >
+
+                <div class="admin-alert-item-icon alert-yellow">
+
+                    <i class="fa-solid fa-credit-card"></i>
+
+                </div>
+
+                <div class="admin-alert-item-content">
+
+                    <div class="admin-alert-item-title">
+
+                        <strong>
+                            Payment confirmation received
+                        </strong>
+
+                    </div>
+
+                    <p>
+
+                        Payment for order <b>#ORD-7388</b> has been
+                        successfully confirmed.
+
+                    </p>
+
+                    <small>
+
+                        <i class="fa-regular fa-clock"></i>
+
+                        Yesterday · 6:42 PM
+
+                    </small>
+
+                </div>
+
+                <a
+                    href="404-admin.html"
+                    class="admin-alert-open"
+                >
+
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                </a>
+
+            </div>
+
+
+
+            <!-- NOTIFICATION 8 -->
+
+            <div
+                class="admin-alert-item"
+                data-type="system"
+            >
+
+                <div class="admin-alert-item-icon alert-red">
+
+                    <i class="fa-solid fa-box-open"></i>
+
+                </div>
+
+                <div class="admin-alert-item-content">
+
+                    <div class="admin-alert-item-title">
+
+                        <strong>
+                            Equipment listing needs review
+                        </strong>
+
+                    </div>
+
+                    <p>
+
+                        A newly submitted equipment listing is
+                        waiting for administrator approval.
+
+                    </p>
+
+                    <small>
+
+                        <i class="fa-regular fa-clock"></i>
+
+                        Yesterday · 4:18 PM
+
+                    </small>
+
+                </div>
+
+                <a
+                    href="404-admin.html"
+                    class="admin-alert-open"
+                >
+
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- =================================================
+             RIGHT SIDEBAR
+        ================================================== -->
+
+        <div class="admin-alert-side-column">
+
+
+            <!-- ALERT SUMMARY -->
+
+            <div
+                class="admin-alert-alert-card"
+                data-aos="fade-up"
+                data-aos-delay="100"
+            >
+
+                <div class="admin-alert-card-header">
+
+                    <div>
+
+                        <span class="admin-alert-card-label">
+                            PRIORITY MONITOR
+                        </span>
+
+                        <h3>
+                            Attention Required
+                        </h3>
+
+                    </div>
+
+                </div>
+
+
+                <div class="admin-alert-alert-list">
+
+
+                    <div class="admin-alert-alert-item">
+
+                        <div class="admin-alert-alert-icon alert-red">
+
+                            <i class="fa-solid fa-bolt"></i>
+
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                6 Urgent Alerts
+                            </strong>
+
+                            <span>
+                                Need immediate action
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="admin-alert-alert-item">
+
+                        <div class="admin-alert-alert-icon alert-yellow">
+
+                            <i class="fa-solid fa-clock"></i>
+
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                12 Pending
+                            </strong>
+
+                            <span>
+                                Awaiting review
+                            </span>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="admin-alert-alert-item">
+
+                        <div class="admin-alert-alert-icon alert-green">
+
+                            <i class="fa-solid fa-file-circle-check"></i>
+
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                8 Documents
+                            </strong>
+
+                            <span>
+                                Need verification
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <a
+                    href="404-admin.html"
+                    class="admin-alert-view-all"
+                >
+
+                    View Priority Alerts
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+            </div>
+
+
+
+            <!-- NOTIFICATION TYPES -->
+
+            <div
+                class="admin-alert-type-card"
+                data-aos="fade-up"
+                data-aos-delay="180"
+            >
+
+                <div class="admin-alert-card-header">
+
+                    <div>
+
+                        <span class="admin-alert-card-label">
+                            ACTIVITY BREAKDOWN
+                        </span>
+
+                        <h3>
+                            Notification Types
+                        </h3>
+
+                    </div>
+
+                </div>
+
+
+                <div class="admin-alert-type-list">
+
+
+                    <div class="admin-alert-type-row">
+
+                        <div class="admin-alert-type-icon alert-green">
+
+                            <i class="fa-solid fa-tractor"></i>
+
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Equipment
+                            </strong>
+
+                            <span>
+                                38%
+                            </span>
+
+                        </div>
+
+                        <div class="admin-alert-type-bar">
+
+                            <span style="width:38%;"></span>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="admin-alert-type-row">
+
+                        <div class="admin-alert-type-icon alert-green">
+
+                            <i class="fa-solid fa-store"></i>
+
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Sellers
+                            </strong>
+
+                            <span>
+                                24%
+                            </span>
+
+                        </div>
+
+                        <div class="admin-alert-type-bar">
+
+                            <span style="width:24%;"></span>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="admin-alert-type-row">
+
+                        <div class="admin-alert-type-icon alert-yellow">
+
+                            <i class="fa-solid fa-cart-shopping"></i>
+
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Orders
+                            </strong>
+
+                            <span>
+                                21%
+                            </span>
+
+                        </div>
+
+                        <div class="admin-alert-type-bar">
+
+                            <span style="width:21%;"></span>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <div class="admin-alert-type-row">
+
+                        <div class="admin-alert-type-icon alert-green">
+
+                            <i class="fa-solid fa-headset"></i>
+
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Support
+                            </strong>
+
+                            <span>
+                                17%
+                            </span>
+
+                        </div>
+
+                        <div class="admin-alert-type-bar">
+
+                            <span style="width:17%;"></span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- QUICK ACTIONS -->
+
+            <div
+                class="admin-alert-action-card"
+                data-aos="fade-up"
+                data-aos-delay="260"
+            >
+
+                <div class="admin-alert-action-icon">
+
+                    <i class="fa-solid fa-bell-concierge"></i>
+
+                </div>
+
+                <div>
+
+                    <span class="admin-alert-card-label">
+                        QUICK ACTION
+                    </span>
+
+                    <h3>
+                        Notification Controls
+                    </h3>
+
+                    <p>
+                        Manage how your marketplace alerts
+                        and updates are delivered.
+                    </p>
+
+                </div>
+
+                <a
+                    href="404-admin.html"
+                    class="admin-alert-secondary-btn"
+                >
+
+                    Manage Preferences
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =====================================================
+         NOTIFICATION ACTIVITY TIMELINE
+    ====================================================== -->
+
+    <div
+        class="admin-alert-timeline-card"
+        data-aos="fade-up"
+    >
+
+        <div class="admin-alert-card-header">
+
+            <div>
+
+                <span class="admin-alert-card-label">
+                    ADMIN ACTIVITY
+                </span>
+
+                <h3>
+                    Notification Activity Timeline
+                </h3>
+
+            </div>
+
+            <a
+                href="404-admin.html"
+                class="admin-alert-view-link"
+            >
+
+                Full Activity
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </a>
+
+        </div>
+
+
+        <div class="admin-alert-timeline">
+
+
+            <div class="admin-alert-timeline-item">
+
+                <div class="admin-alert-timeline-icon alert-green">
+
+                    <i class="fa-solid fa-check"></i>
+
+                </div>
+
+                <div class="admin-alert-timeline-content">
+
+                    <strong>
+                        Notification marked as resolved
+                    </strong>
+
+                    <span>
+                        Equipment verification alert #REQ-9231
+                    </span>
+
+                    <small>
+                        4 minutes ago
+                    </small>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="admin-alert-timeline-item">
+
+                <div class="admin-alert-timeline-icon alert-green">
+
+                    <i class="fa-solid fa-user-check"></i>
+
+                </div>
+
+                <div class="admin-alert-timeline-content">
+
+                    <strong>
+                        Seller approval notification sent
+                    </strong>
+
+                    <span>
+                        GreenField Machinery
+                    </span>
+
+                    <small>
+                        18 minutes ago
+                    </small>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="admin-alert-timeline-item">
+
+                <div class="admin-alert-timeline-icon alert-yellow">
+
+                    <i class="fa-solid fa-bell"></i>
+
+                </div>
+
+                <div class="admin-alert-timeline-content">
+
+                    <strong>
+                        Order alert generated
+                    </strong>
+
+                    <span>
+                        New marketplace order #ORD-7418
+                    </span>
+
+                    <small>
+                        42 minutes ago
+                    </small>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="admin-alert-timeline-item">
+
+                <div class="admin-alert-timeline-icon alert-green">
+
+                    <i class="fa-solid fa-shield-halved"></i>
+
+                </div>
+
+                <div class="admin-alert-timeline-content">
+
+                    <strong>
+                        System security notification
+                    </strong>
+
+                    <span>
+                        Admin security verification completed
+                    </span>
+
+                    <small>
+                        1 hour ago
+                    </small>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =====================================================
+         NOTIFICATION PREFERENCE BANNER
+    ====================================================== -->
+
+    <div
+        class="admin-alert-banner"
+        data-aos="fade-up"
+    >
+
+        <div class="admin-alert-banner-icon">
+
+            <i class="fa-solid fa-shield-halved"></i>
+
+        </div>
+
+
+        <div class="admin-alert-banner-content">
+
+            <span class="admin-alert-card-label">
+                ADMIN ALERT MANAGEMENT
+            </span>
+
+            <h3>
+                Never miss an important marketplace event.
+            </h3>
+
+            <p>
+
+                Configure alerts for equipment approvals,
+                seller verification, orders, payments, support
+                requests and critical system events.
+
+            </p>
+
+        </div>
+
+
+        <div class="admin-alert-banner-actions">
+
+            <a
+                href="404-admin.html"
+                class="admin-alert-primary-btn"
+            >
+
+                <i class="fa-solid fa-sliders"></i>
+
+                Configure Alerts
+
+            </a>
+
+        </div>
+
+    </div>
+
+
+</section>
+
+
+
+
+    
+
+        </main>
+
+    </div>
+
+
+
+    <!-- =========================================================
+         JAVASCRIPT
+    ========================================================== -->
+
+    <script src="admin.js"></script>
+
+</body>
+
+</html>
